@@ -252,3 +252,17 @@ existing trend, or (b) a client is more likely to raise this month.
 - **`write_db` from a scheduled cloud run** is the one link not yet proven end-to-end. If it
   fails, capture the exact error and fall back to committing `.tmp/edition_<date>.json` to
   the repo for a manual publish.
+- **A full outage (both `read_db` and `write_db` fail) is worse than a write-only failure,
+  and needs to be detected early, not discovered mid-run.** On 2026-12-09, every
+  `ArtifactData` call against `.artifact_url` - the very first `get meta/latest` included -
+  returned `db read failed (invalid_argument): no such artifact, collection, or document
+  (or no access...)`, on first try and on an immediate retry. `Artifact list --scope all`
+  also showed no artifacts at all for the account, ruling out a stale-URL-pointing-elsewhere
+  case. Because this happened at step 2 (continuity load), the run proceeded with **no
+  memory of prior editions** (no threads, no recent-edition ledger) for the rest of the
+  build - every thread in that edition had to be opened fresh, with no way to tell which
+  storylines were genuinely new versus already-tracked. Lesson: do the `meta/latest` read
+  as a cheap canary *before* investing in the full discovery/synthesis pass, not after; if
+  it comes back "no such artifact" twice in a row, treat it as a full outage (not a
+  write-only one) in the final report and in `PUBLISH_FAILED.md`, and flag that the
+  edition's thread/trend calls were made without continuity data.
