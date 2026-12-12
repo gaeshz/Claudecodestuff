@@ -252,3 +252,16 @@ existing trend, or (b) a client is more likely to raise this month.
 - **`write_db` from a scheduled cloud run** is the one link not yet proven end-to-end. If it
   fails, capture the exact error and fall back to committing `.tmp/edition_<date>.json` to
   the repo for a manual publish.
+- **The Artifact itself can be unreachable, not just `write_db`.** On the 2026-12-12 run,
+  `Artifact read_db` on `meta/latest` and `ArtifactData get`/`set` on the same doc all
+  returned "no such artifact, collection, or document (or no access)" for *every* operation
+  (not just writes), and `Artifact list` (`scope: "mine"` and `scope: "all"`) showed zero
+  published artifacts for the account running the routine. This is a step earlier and harder
+  than the `write_db`-fails case the fallback above was written for: there is nothing to
+  retry, because the account has no visibility into the Artifact at all (deleted, or never
+  shared with this account/session). Confirm with one `Artifact read` and, if that fails,
+  one `ArtifactData get` before concluding this - don't retry more than once, the error
+  explicitly says the answer won't change. Treat it the same as a `write_db` failure for
+  fallback purposes (commit `.tmp/edition_<date>.json` + `PUBLISH_FAILED.md` and open a PR),
+  but say explicitly in `PUBLISH_FAILED.md` that this needs a human to re-share or re-create
+  the Artifact and update `.artifact_url` - re-running the routine won't fix it.
