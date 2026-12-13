@@ -252,3 +252,21 @@ existing trend, or (b) a client is more likely to raise this month.
 - **`write_db` from a scheduled cloud run** is the one link not yet proven end-to-end. If it
   fails, capture the exact error and fall back to committing `.tmp/edition_<date>.json` to
   the repo for a manual publish.
+- **The platform Artifact can disappear out from under the routine entirely** - not just a
+  transient `write_db` failure. On the 2026-12-13 run, both `Artifact action: "read"` and
+  `ArtifactData get meta/latest` returned "artifact not found" for the URL in
+  `.artifact_url`, and `Artifact action: "list"` showed **no published artifacts at all**
+  for the account. Treat this as more severe than a flaky write: it likely means the
+  historical `editions/*`/`threads/*` data is gone too, not just that today's publish
+  failed. Notify the user immediately (don't wait for the full run to finish) since a
+  rebuild of the Artifact also means updating `.artifact_url` and `CLAUDE.md`, and the
+  old thread history cannot be recovered from this repo (`.tmp/` is disposable and the
+  Artifact was the only durable store). Still run the rest of the pipeline and use the
+  git-branch fallback so the day's work isn't lost.
+- **WebSearch rarely returns items dated exactly "today."** On the 2026-12-13 run, nearly
+  all usable, well-sourced candidates were dated 1-14 days before the run date; the
+  default `--max-age-days 6` in `normalize_dedupe.py` dropped most of them as "too old."
+  When the shortlist looks thin after a normal run, re-run with a wider window (e.g.
+  `--max-age-days 30-45`) before concluding there's nothing to cover - don't force queries
+  to only return same-day results, since they mostly don't exist for this kind of
+  industry-analysis content anyway.
