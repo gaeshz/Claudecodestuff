@@ -1,0 +1,1633 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T12:20:40.671589+00:00",
+  "params": {
+    "similarity": 82,
+    "max_age_days": 400,
+    "limit": 70,
+    "per_section": 10
+  },
+  "counts": {
+    "input_items": 47,
+    "kept_items": 46,
+    "clusters": 46,
+    "shortlist": 46,
+    "dropped_already_seen": 0,
+    "dropped_too_old": 1,
+    "multi_source_clusters": 0
+  },
+  "shortlist": [
+    {
+      "cluster_id": "2026-12-14-c023",
+      "headline": "InformationWeek: the week of Dec 7-11, what happened, what matters",
+      "section_hint": "top_stories",
+      "sources": [
+        "InformationWeek"
+      ],
+      "corroboration": 1,
+      "age_hours": 84.3,
+      "score": 5.474,
+      "summary": "Weekly roundup covering Meta UK probe, Nscale pause, AI unemployment-system attacks, and Broadcom AI chip revenue surge as the week's defining CMT stories.",
+      "urls": [
+        "https://informationweek.com/machine-learning-ai/the-week-of-dec-7-11-what-happened-what-matters-what-s-next"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c002",
+      "headline": "AI attacks hit jobless benefit systems in 17 states; at least seven had to go dark",
+      "section_hint": "challenges_opportunities",
+      "sources": [
+        "AP via Digital Trends"
+      ],
+      "corroboration": 1,
+      "age_hours": 108.3,
+      "score": 5.466,
+      "summary": "AI-assisted attacks since Dec 4 hit unemployment-claims systems in at least 17 US states; 7 states took portals offline. DOL Inspector General investigating.",
+      "urls": [
+        "https://digitaltrends.com/computing/ai-attacks-hit-jobless-benefit-systems-in-17-states-at-least-seven-had-to-go-dark"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c003",
+      "headline": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
+      "section_hint": "datacenter_infra",
+      "sources": [
+        "The Standard"
+      ],
+      "corroboration": 1,
+      "age_hours": 108.3,
+      "score": 5.466,
+      "summary": "Nvidia had been negotiating a financing guarantee for the campus; terms not finalized. Nvidia warned neocloud partners may face delays raising capital.",
+      "urls": [
+        "https://www.thestandard.com.hk/finance/article/351035/Nvidia-backed-Nscale-halts-work-on-Anthropic-data-center-over-funding-crunch"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c015",
+      "headline": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+      "section_hint": "datacenter_infra",
+      "sources": [
+        "TechCrunch"
+      ],
+      "corroboration": 1,
+      "age_hours": 108.3,
+      "score": 5.466,
+      "summary": "Nscale pauses construction on its Monarch Compute Campus in West Virginia, the site behind its roughly $45B compute deal with Anthropic, after failing to complete financing. Expects to close financing Q1 2027.",
+      "urls": [
+        "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c000",
+      "headline": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp",
+      "section_hint": "challenges_opportunities",
+      "sources": [
+        "AP"
+      ],
+      "corroboration": 1,
+      "age_hours": 132.3,
+      "score": 5.459,
+      "summary": "UK CMA opens formal investigation into whether Meta breached the Competition Act 1998 by restricting rival AI agents' access to WhatsApp after launching its own agent Muse.",
+      "urls": [
+        "https://www.wftv.com/news/business/meta-faces-uk-probe/BTC7AU652Q6UJKJXUY4O276WQE/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c001",
+      "headline": "UK CMA weighs interim measures to stop Meta blocking rival AI assistants on WhatsApp",
+      "section_hint": "challenges_opportunities",
+      "sources": [
+        "Crypto Briefing"
+      ],
+      "corroboration": 1,
+      "age_hours": 132.3,
+      "score": 5.459,
+      "summary": "CMA minded to impose interim measures requiring Meta to restore prior access terms for rival AI agents while probe continues. EU already acted in June 2026 on similar grounds.",
+      "urls": [
+        "https://cryptobriefing.com/cma-interim-measures-meta-whatsapp-ai/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c005",
+      "headline": "Nscale puts Anthropic data centre project on hold amid financing set back",
+      "section_hint": "datacenter_infra",
+      "sources": [
+        "Express & Star"
+      ],
+      "corroboration": 1,
+      "age_hours": 132.3,
+      "score": 5.459,
+      "summary": "Nscale also called off its $1.65B all-stock purchase of Anyscale and delayed its IPO.",
+      "urls": [
+        "https://www.expressandstar.com/uk-news/nscale-puts-anthropic-data-centre-project-on-hold-amid-financing-set-back-9498005"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c012",
+      "headline": "Broadcom forecasts $38.7B quarter as AI chip revenue more than triples",
+      "section_hint": "semiconductors",
+      "sources": [
+        "StockAnalysis"
+      ],
+      "corroboration": 1,
+      "age_hours": 132.3,
+      "score": 5.459,
+      "summary": "Q1 FY27 total revenue guide ~$38.7B, up 100% YoY. Board authorized up to $20B buybacks through Dec 2027. Shares fell 11% on Nov 20 after report Google cut 2027 orders for a Broadcom-designed chip.",
+      "urls": [
+        "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c016",
+      "headline": "Report: AI-powered cyberattacks hit employment systems in 17 states",
+      "section_hint": "challenges_opportunities",
+      "sources": [
+        "GovTech"
+      ],
+      "corroboration": 1,
+      "age_hours": 132.3,
+      "score": 5.459,
+      "summary": "Attacks included fraudulent claims from deceased identities and altered banking details; unclear if linked to similar incidents in Canada/UK/CIA.",
+      "urls": [
+        "https://www.govtech.com/security/report-ai-powered-cyber-attacks-hit-employment-systems-in-17-states"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c018",
+      "headline": "Space42 and Viasat formally establish direct-to-device JV Equatys",
+      "section_hint": "comms_media",
+      "sources": [
+        "Light Reading"
+      ],
+      "corroboration": 1,
+      "age_hours": 132.3,
+      "score": 5.459,
+      "summary": "Equatys JV awards Viasat a $2.6B contract for first 160 mobile satellite-service satellites, part of a broader direct-to-device dealmaking wave including SpaceX, Amazon and Rocket Lab.",
+      "urls": [
+        "https://www.lightreading.com/satellite/satellite-d2d-dealmaking-spacex-amazon-rocket-lab-and-the-spectrum-they-re-after"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c024",
+      "headline": "It's business as usual for Broadcom as AI chip sales surge 245%",
+      "section_hint": "semiconductors",
+      "sources": [
+        "SiliconANGLE"
+      ],
+      "corroboration": 1,
+      "age_hours": 132.3,
+      "score": 5.459,
+      "summary": "Broadcom fiscal Q4: AI chip revenue $22.3B (+245% YoY), total revenue $35.4B (+97%). Raised FY27 AI revenue guidance to $125B from $115B. Main custom-chip customers: Google, Anthropic, Meta, OpenAI.",
+      "urls": [
+        "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c007",
+      "headline": "New York Times sues SpaceX's AI unit, alleging Grok copyright infringement",
+      "section_hint": "companies_moves",
+      "sources": [
+        "Axios"
+      ],
+      "corroboration": 1,
+      "age_hours": 156.3,
+      "score": 5.451,
+      "summary": "NYT v. SpaceX Super Intelligence LLC, filed Dec 7 in N.D. Cal., alleges Grok was trained on millions of Times articles without permission and bypassed paywalls; unit generates >half of SpaceX revenue; Times reportedly seeking billions in damages.",
+      "urls": [
+        "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c031",
+      "headline": "SpaceX plans second-generation direct-to-cell satellites",
+      "section_hint": "comms_media",
+      "sources": [
+        "SatNews"
+      ],
+      "corroboration": 1,
+      "age_hours": 156.3,
+      "score": 5.451,
+      "summary": "SpaceX's next-gen Starlink Direct to Cell satellites planned for next year; 800MHz spectrum intended to support indoor coverage via small rooftop cell sites.",
+      "urls": [
+        "https://satnews.com/2026/12/08/spacex-is-buying-its-way-into-wireless-carriers-say-few-will-pay-for-satellite-service/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c006",
+      "headline": "Amazon expected to build UK's biggest datacentre on old Redcar steel site",
+      "section_hint": "datacenter_infra",
+      "sources": [
+        "ITV News"
+      ],
+      "corroboration": 1,
+      "age_hours": 180.3,
+      "score": 5.444,
+      "summary": "Amazon reported preferred bidder for 220-acre former Redcar steelworks site in Teesside ahead of Google and OpenAI; site has 1.4GW power access by 2029, 3.2GW by 2032. AWS sources say not actively pursuing; Tees Valley Mayor distances himself from reports.",
+      "urls": [
+        "https://www.itv.com/news/2026-12-07/amazon-expected-to-build-uks-biggest-datacentre-on-old-redcar-steel-site"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c029",
+      "headline": "Navigating the 2026 Tech Talent Landscape: AI skills crisis",
+      "section_hint": "challenges_opportunities",
+      "sources": [
+        "Linux Foundation"
+      ],
+      "corroboration": 1,
+      "age_hours": 204.3,
+      "score": 5.436,
+      "summary": "Security/privacy concerns now the top AI-adoption barrier (48% vs 17% in 2024); 57% of orgs report capability gaps in AI security/risk management and AI ops/monitoring.",
+      "urls": [
+        "https://www.linuxfoundation.org/blog/navigating-the-2026-tech-talent-landscape-why-upskilling-is-our-best-answer-to-the-ai-skills-crisis"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c043",
+      "headline": "Analyzing TSMC's fab expansion roadmap",
+      "section_hint": "semiconductors",
+      "sources": [
+        "Tom's Hardware"
+      ],
+      "corroboration": 1,
+      "age_hours": 228.3,
+      "score": 5.429,
+      "summary": "TSMC's build pace roughly doubled in 2025-2026 to nine fab phases/year, up from four historically.",
+      "urls": [
+        "https://www.tomshardware.com/tech-industry/semiconductors/analyzing-tsmcs-fab-expansion-roadmap-multi-fab-n2-ramp-cowos-soic-and-uncorking-bottlenecks"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c033",
+      "headline": "TSMC to invest another $100B in US chip infrastructure",
+      "section_hint": "semiconductors",
+      "sources": [
+        "SiliconANGLE"
+      ],
+      "corroboration": 1,
+      "age_hours": 252.3,
+      "score": 5.421,
+      "summary": "TSMC breaks ground on fifth phase of Phoenix campus same day; total US commitment now near $265B per earlier reporting. Arizona expected to host ~30% of 2nm-and-beyond capacity.",
+      "urls": [
+        "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c013",
+      "headline": "Quantinuum's Helios runs fault-tolerant computation with NVIDIA GPU",
+      "section_hint": "ai_emerging",
+      "sources": [
+        "Quantinuum / trade press"
+      ],
+      "corroboration": 1,
+      "age_hours": 300.3,
+      "score": 5.406,
+      "summary": "98-qubit Helios processor ran a fault-tolerant computation using an error-correcting code encoding 8 logical qubits in 30 physical qubits, with NVIDIA GPU-assisted decoding. Follows back-to-back logical-fidelity records in Sept/Oct 2026.",
+      "urls": [
+        "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c019",
+      "headline": "SpaceX taps Bloom Energy fuel cells for $24B Texas AI data centre",
+      "section_hint": "datacenter_infra",
+      "sources": [
+        "Energy Connects"
+      ],
+      "corroboration": 1,
+      "age_hours": 300.3,
+      "score": 5.406,
+      "summary": "Texas regulator separately permitted 35 natural-gas turbines (750MW) on Nov 16 at the same site; fuel cells sit alongside turbines, not replacing them. Bloom shares jumped 17% on the report.",
+      "urls": [
+        "https://www.energyconnects.com/news/technology/2026/december/spacex-taps-bloom-energy-fuel-cells-for-24b-texas-ai-data-centre/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c030",
+      "headline": "SpaceX permit lists 4.3GW of Bloom fuel cells at Starbase",
+      "section_hint": "datacenter_infra",
+      "sources": [
+        "AI Weekly"
+      ],
+      "corroboration": 1,
+      "age_hours": 300.3,
+      "score": 5.406,
+      "summary": "SpaceX TCEQ permit filing (Nov 13) covers ~4.3GW of Bloom Energy solid-oxide fuel cells for a $24B Starbase, TX AI supercompute facility tied to the Starmind orbital data-center project.",
+      "urls": [
+        "https://aiweekly.co/alerts/spacex-permit-lists-43-gw-of-bloom-fuel-cells-at-starbase"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c028",
+      "headline": "KPMG AI Quarterly Pulse: active agent use grows to 26% in Q4",
+      "section_hint": "ai_emerging",
+      "sources": [
+        "KPMG"
+      ],
+      "corroboration": 1,
+      "age_hours": 468.3,
+      "score": 5.354,
+      "summary": "Active AI-agent use grew from 11% in Q1 2026 to >26% by Q4; system complexity cited as #1 deployment challenge. Deloitte separately finds only 15% have scaled multi-agent adoption.",
+      "urls": [
+        "https://kpmg.com/us/en/articles/2025/ai-quarterly-pulse-survey"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c045",
+      "headline": "AI's trillion dollar token reckoning",
+      "section_hint": "ai_emerging",
+      "sources": [
+        "TechRadar Pro"
+      ],
+      "corroboration": 1,
+      "age_hours": 588.3,
+      "score": 5.316,
+      "summary": "Gartner forecasts 2026 AI spend near $2.52T, up ~44% YoY; 2026 is the year inference spend overtakes training. FinOps Foundation: inference now 80-90% of AI spend; each agentic decision can chain 5-20 model calls.",
+      "urls": [
+        "https://www.techradar.com/au/pro/ais-trillion-dollar-token-reckoning"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c004",
+      "headline": "Google plans Gemini 4 release before year-end; Neon and Argon variants ship",
+      "section_hint": "ai_emerging",
+      "sources": [
+        "Constellation Research"
+      ],
+      "corroboration": 1,
+      "age_hours": 636.3,
+      "score": 5.301,
+      "summary": "Gemini 4 Argon (flagship, Sept 30) now live for AI Ultra/Pro users; API pricing $2/$10 per M tokens, scheduled to double Nov 30. Gemini 4 Neon (mid-tier) launched via AI Studio/API Nov 18.",
+      "urls": [
+        "https://www.constellationr.com/insights/news/google-launches-gemini-4-argon"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c026",
+      "headline": "Senators push FTC on AI 'talent acqui-hire' antitrust scrutiny",
+      "section_hint": "challenges_opportunities",
+      "sources": [
+        "Mayer Brown"
+      ],
+      "corroboration": 1,
+      "age_hours": 660.3,
+      "score": 5.294,
+      "summary": "Senators describe AI talent deals as 'de facto mergers' avoiding merger review; FTC Commissioner Meador's Jan 2026 keynote cites report that firms may acquire talent to preempt rivals rather than use it.",
+      "urls": [
+        "https://www.mayerbrown.com/en/insights/publications/2026/11/antitrust-at-scale-fall-2026"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c036",
+      "headline": "Robert Half: CIOs reveal top barriers to tech talent",
+      "section_hint": "challenges_opportunities",
+      "sources": [
+        "Robert Half"
+      ],
+      "corroboration": 1,
+      "age_hours": 708.3,
+      "score": 5.279,
+      "summary": "93% of tech leaders say teams lack staff/skills to hit 2026 priorities; 63% struggle specifically to hire specialized AI/data-science talent.",
+      "urls": [
+        "https://www.roberthalf.com/blog/compensation-and-benefits/cios-reveal-top-barriers-to-bringing-on-tech-talent"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c011",
+      "headline": "Samsung Electronics increases foundry investment in US and South Korea",
+      "section_hint": "semiconductors",
+      "sources": [
+        "Crypto Briefing"
+      ],
+      "corroboration": 1,
+      "age_hours": 828.3,
+      "score": 5.241,
+      "summary": "Samsung plans to begin construction of its second Taylor, TX fab in November 2026; 2nm mass-production capability there seen as critical to closing gap with TSMC.",
+      "urls": [
+        "https://cryptobriefing.com/samsung-foundry-investment-us-south-korea/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c008",
+      "headline": "Pentagon's tougher China mineral rules risk disrupting US weapons supply",
+      "section_hint": "supply_chain",
+      "sources": [
+        "South China Morning Post"
+      ],
+      "corroboration": 1,
+      "age_hours": 948.3,
+      "score": 5.204,
+      "summary": "More than 28,000 components across nearly 1,400 US weapons systems contain four critical minerals China dominates; stricter Pentagon sourcing rules could disrupt the defense supply chain.",
+      "urls": [
+        "https://scmp.com/news/china/military/article/3376715/friendly-fire-pentagons-tougher-china-mineral-rules-risk-disrupting-us-weapons-supply"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c034",
+      "headline": "Marvell to buy Lumentum in $115 billion all-stock deal",
+      "section_hint": "companies_moves",
+      "sources": [
+        "Tom's Hardware"
+      ],
+      "corroboration": 1,
+      "age_hours": 1020.3,
+      "score": 5.181,
+      "summary": "Marvell-Lumentum combination enterprise value ~$115B, implied premium 23.9%; lifts Marvell's addressable market to $550B; closing expected H1 2028, needs shareholder/regulatory approval. Lumentum CEO Hurlston joins Marvell board.",
+      "urls": [
+        "https://www.tomshardware.com/tech-industry/semiconductors/marvell-to-buy-lumentum-in-usd115-billion-all-stock-deal-combined-company-to-supply-scale-up-and-scale-in-optics-for-ai-data-centers"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c044",
+      "headline": "Marvell strikes $115B deal for Lumentum",
+      "section_hint": "companies_moves",
+      "sources": [
+        "Light Reading"
+      ],
+      "corroboration": 1,
+      "age_hours": 1020.3,
+      "score": 5.181,
+      "summary": "Deal combines Marvell's electrical/optical interconnect and custom XPU business with Lumentum's lasers, transceivers, optical circuit switches and indium phosphide manufacturing.",
+      "urls": [
+        "https://lightreading.com/ai-machine-learning/marvell-strikes-115b-deal-for-lumentum"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c037",
+      "headline": "Zapier AI agents survey: production use rises to 71%",
+      "section_hint": "ai_emerging",
+      "sources": [
+        "Zapier/Centiment"
+      ],
+      "corroboration": 1,
+      "age_hours": 1044.3,
+      "score": 5.174,
+      "summary": "n=513 enterprises surveyed Sept 2026; production AI-agent use 71%, testing fell to 17%; 90% plan to increase investment over next year, but most agents still need a human to finish the job.",
+      "urls": [
+        "https://zapier.com/blog/ai-agents-survey/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c038",
+      "headline": "The power challenge behind hyperscale AI expansion",
+      "section_hint": "datacenter_infra",
+      "sources": [
+        "Data Center Knowledge"
+      ],
+      "corroboration": 1,
+      "age_hours": 1044.3,
+      "score": 5.174,
+      "summary": "New data-center project announcements have run $400B+/month globally since April 2026, cumulative capex past $7T; GE Vernova, Mitsubishi Power and Siemens Energy sold out of large gas turbines through 2029, some orders into 2031.",
+      "urls": [
+        "https://datacenterknowledge.com/energy-power-supply/the-power-challenge-behind-hyperscale-ai-expansion"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c022",
+      "headline": "Gartner identifies the Top Strategic Technology Trends for 2027",
+      "section_hint": "research_thought_leadership",
+      "sources": [
+        "Gartner"
+      ],
+      "corroboration": 1,
+      "age_hours": 1332.3,
+      "score": 5.084,
+      "summary": "Three themes: leverage the nontextual AI frontier, govern the autonomous agent platform, architect durable agility. Trends include Large Quantitative Models, Autonomous Exposure Remediation, AI context platforms, sovereign tech.",
+      "urls": [
+        "https://www.gartner.com/en/newsroom/press-releases/2026-10-20-gartner-identifies-the-top-strategic-technology-trends-for-2027"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c017",
+      "headline": "GlobalFoundries eyes two New York fabs with Japan's $21B investment",
+      "section_hint": "semiconductors",
+      "sources": [
+        "TrendForce"
+      ],
+      "corroboration": 1,
+      "age_hours": 1452.3,
+      "score": 5.046,
+      "summary": "GlobalFoundries selected to operate two new fabs in Malta, NY under US-Japan Strategic Investment Initiative; initial $10B phase adds ~900,000 300mm wafers/yr capacity.",
+      "urls": [
+        "https://www.trendforce.com/news/2026/10/15/news-globalfoundries-eyes-two-new-york-fabs-with-japans-21b-investment-apple-renesas-reportedly-as-initial-customers/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c027",
+      "headline": "Google and Constellation announce 890MW nuclear energy deal",
+      "section_hint": "datacenter_infra",
+      "sources": [
+        "Sustainability Magazine"
+      ],
+      "corroboration": 1,
+      "age_hours": 1668.3,
+      "score": 4.979,
+      "summary": "Deal brings 890MW of new/reliable nuclear energy onto the PJM grid to power Google's AI data centers.",
+      "urls": [
+        "https://sustainabilitymag.com/news/google-and-constellation-announce-890-mw-nuclear-energy-deal"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c041",
+      "headline": "Dynatrace completes acquisition of Arize",
+      "section_hint": "high_tech",
+      "sources": [
+        "Dynatrace"
+      ],
+      "corroboration": 1,
+      "age_hours": 1788.3,
+      "score": 4.941,
+      "summary": "$915M deal closed Oct 1, combining Arize's AI evaluation tools with Dynatrace's production observability; takes an independent AI-observability vendor (Datadog had invested) off the market.",
+      "urls": [
+        "https://dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c035",
+      "headline": "AMD agrees to buy World Labs to fill out its AI stack",
+      "section_hint": "companies_moves",
+      "sources": [
+        "CIO.com"
+      ],
+      "corroboration": 1,
+      "age_hours": 1860.3,
+      "score": 4.919,
+      "summary": "AMD to acquire Fei-Fei Li's spatial-intelligence startup World Labs in all-stock deal valued ~$8.2B; Li becomes EVP/Chief Scientist reporting to CEO Lisa Su; expected to close by end of 2026 pending regulatory approval.",
+      "urls": [
+        "https://www.cio.com/article/4228261/amd-agrees-to-buy-world-labs-to-fill-out-its-ai-stack.html"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c039",
+      "headline": "The RAM pricing crisis has only just started",
+      "section_hint": "semiconductors",
+      "sources": [
+        "WCCFTech / Tom's Hardware"
+      ],
+      "corroboration": 1,
+      "age_hours": 2052.3,
+      "score": 4.859,
+      "summary": "Contract price for a 16Gb DDR5 chip rose from ~$8.70 (Oct 2025) to ~$48 (Sept 2026); TeamGroup CEO warns DRAM supply could become so constrained money won't guarantee allocation; one NAND supplier already sold out for 2026.",
+      "urls": [
+        "https://wccftech.com/teamgroup-ceo-warns-2027-ram-shortage-could-become-so-severe-that-even-money-wont-guarantee-supply/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c040",
+      "headline": "Mastercard: New Economics of AI white paper",
+      "section_hint": "research_thought_leadership",
+      "sources": [
+        "Mastercard"
+      ],
+      "corroboration": 1,
+      "age_hours": 2172.3,
+      "score": 4.821,
+      "summary": "Only 39% of organizations report any enterprise-level EBIT impact from AI despite record spend, framing inference economics as the key unresolved problem.",
+      "urls": [
+        "https://www.mastercard.com/content/dam/mccom/shared/news-and-trends/insights/2026/the-new-economics-of-ai/New-Economics-of-AI_WhitePaper.pdf"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c032",
+      "headline": "Google gives a 20-year lifeline to Nordic nuclear plant",
+      "section_hint": "datacenter_infra",
+      "sources": [
+        "Energy Connects"
+      ],
+      "corroboration": 1,
+      "age_hours": 2292.3,
+      "score": 4.784,
+      "summary": "Google-Fortum deal, first of its kind in Europe, unlocks ~€1B of investment to keep a Finnish nuclear plant running for data center power.",
+      "urls": [
+        "https://www.energyconnects.com/news/renewables/2026/september/google-gives-a-20-year-lifeline-to-nordic-nuclear-plant/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c042",
+      "headline": "McKinsey Technology Trends Outlook 2026",
+      "section_hint": "research_thought_leadership",
+      "sources": [
+        "McKinsey"
+      ],
+      "corroboration": 1,
+      "age_hours": 2508.3,
+      "score": 4.716,
+      "summary": "14 technology trends for 2026; adds agentic software development and AI for scientific discovery/engineering as new domains.",
+      "urls": [
+        "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-top-trends-in-tech"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c014",
+      "headline": "Tech giants call for collective cyber defense action amid AI threat",
+      "section_hint": "high_tech",
+      "sources": [
+        "World Economic Forum"
+      ],
+      "corroboration": 1,
+      "age_hours": 2604.3,
+      "score": 4.686,
+      "summary": "120+ organizations incl. OpenAI and Anthropic signed an open letter warning of a 'limited window' to prepare for sophisticated AI-driven cyberattacks, urging coordinated industry/government action.",
+      "urls": [
+        "https://www.weforum.org/stories/cybersecurity/tech-giants-call-for-collective-cyber-defense-action-and-other-cybersecurity-news/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c021",
+      "headline": "Deloitte: memory crisis worse than expected, lasting to 2029-2030",
+      "section_hint": "semiconductors",
+      "sources": [
+        "Deloitte via GamesBeat"
+      ],
+      "corroboration": 1,
+      "age_hours": 2916.3,
+      "score": 4.589,
+      "summary": "AI-server DRAM costs roughly doubled in Q1 2026; new supply not expected until 2029-2030 as capex shifts toward higher-margin HBM.",
+      "urls": [
+        "https://gamesbeat.com/ramageddon-why-the-memory-chip-crisis-is-worse-than-expected"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c025",
+      "headline": "US moves to deepen minerals supply chain in AI race with China",
+      "section_hint": "supply_chain",
+      "sources": [
+        "Mining.com"
+      ],
+      "corroboration": 1,
+      "age_hours": 4500.3,
+      "score": 4.094,
+      "summary": "US to seek agreements with eight allied nations on chip and critical-mineral supply chains for AI; Jan 2026 Section 232 critical-minerals proclamation requires a 180-day negotiation-status report.",
+      "urls": [
+        "https://www.mining.com/web/us-moves-to-deepen-critical-minerals-supply-chain-in-ai-race-with-china"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c010",
+      "headline": "Flex Q4 FY26: data center and industrial growth offset consumer weakness",
+      "section_hint": "manufacturing_ops",
+      "sources": [
+        "Barchart"
+      ],
+      "corroboration": 1,
+      "age_hours": 5460.3,
+      "score": 3.794,
+      "summary": "Revenue $7.5B (+17% YoY); plans to spin off Cloud and Power Infrastructure unit, expected to complete Q1 calendar 2027; guided FY27 revenue $32.3-33.8B.",
+      "urls": [
+        "https://www.barchart.com/story/news/39537/flex-q4-deep-dive-data-center-and-industrial-growth-offset-consumer-weakness"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c009",
+      "headline": "Paramount to buy Warner Bros Discovery in $110B deal as Netflix bows out",
+      "section_hint": "comms_media",
+      "sources": [
+        "CTV News/AP"
+      ],
+      "corroboration": 1,
+      "age_hours": 6996.3,
+      "score": 3.314,
+      "summary": "Equity value ~$81B (reported enterprise figures vary up to $110-111B); California AG says deal 'not done' and opening vigorous review; includes $7B reverse termination fee if regulators block it.",
+      "urls": [
+        "https://www.ctvnews.ca/entertainment/article/paramount-to-buy-warner-bros-discovery-in-us110-billion-deal-as-netflix-bows-out-of-race/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-14-c020",
+      "headline": "China accuses Netherlands of not working to fix Nexperia dispute",
+      "section_hint": "supply_chain",
+      "sources": [
+        "Reuters via Yahoo"
+      ],
+      "corroboration": 1,
+      "age_hours": 8364.3,
+      "score": 2.886,
+      "summary": "China's Commerce Ministry says Netherlands should 'immediately correct its mistake' over Nexperia; dispute originates from Sept 2025 Dutch seizure of the Wingtech-owned chipmaker. ~70% of Nexperia chips packaged in China; Malaysia plant planned to shift production by mid-2026.",
+      "urls": [
+        "https://www.yahoo.com/news/articles/china-accuses-netherlands-not-working-072232862.html"
+      ]
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "2026-12-14-c023",
+      "headline": "InformationWeek: the week of Dec 7-11, what happened, what matters",
+      "section_hint": "top_stories",
+      "urls": [
+        "https://informationweek.com/machine-learning-ai/the-week-of-dec-7-11-what-happened-what-matters-what-s-next"
+      ],
+      "sources": [
+        "InformationWeek"
+      ],
+      "titles": [
+        "InformationWeek: the week of Dec 7-11, what happened, what matters"
+      ],
+      "published": "2026-12-11",
+      "age_hours": 84.3,
+      "summary": "Weekly roundup covering Meta UK probe, Nscale pause, AI unemployment-system attacks, and Broadcom AI chip revenue surge as the week's defining CMT stories.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.474
+    },
+    {
+      "cluster_id": "2026-12-14-c002",
+      "headline": "AI attacks hit jobless benefit systems in 17 states; at least seven had to go dark",
+      "section_hint": "challenges_opportunities",
+      "urls": [
+        "https://digitaltrends.com/computing/ai-attacks-hit-jobless-benefit-systems-in-17-states-at-least-seven-had-to-go-dark"
+      ],
+      "sources": [
+        "AP via Digital Trends"
+      ],
+      "titles": [
+        "AI attacks hit jobless benefit systems in 17 states; at least seven had to go dark"
+      ],
+      "published": "2026-12-10",
+      "age_hours": 108.3,
+      "summary": "AI-assisted attacks since Dec 4 hit unemployment-claims systems in at least 17 US states; 7 states took portals offline. DOL Inspector General investigating.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.466
+    },
+    {
+      "cluster_id": "2026-12-14-c003",
+      "headline": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
+      "section_hint": "datacenter_infra",
+      "urls": [
+        "https://www.thestandard.com.hk/finance/article/351035/Nvidia-backed-Nscale-halts-work-on-Anthropic-data-center-over-funding-crunch"
+      ],
+      "sources": [
+        "The Standard"
+      ],
+      "titles": [
+        "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch"
+      ],
+      "published": "2026-12-10",
+      "age_hours": 108.3,
+      "summary": "Nvidia had been negotiating a financing guarantee for the campus; terms not finalized. Nvidia warned neocloud partners may face delays raising capital.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.466
+    },
+    {
+      "cluster_id": "2026-12-14-c015",
+      "headline": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+      "section_hint": "datacenter_infra",
+      "urls": [
+        "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+      ],
+      "sources": [
+        "TechCrunch"
+      ],
+      "titles": [
+        "Nscale's Anthropic data center on hold as Nvidia's austerity bites"
+      ],
+      "published": "2026-12-10",
+      "age_hours": 108.3,
+      "summary": "Nscale pauses construction on its Monarch Compute Campus in West Virginia, the site behind its roughly $45B compute deal with Anthropic, after failing to complete financing. Expects to close financing Q1 2027.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.466
+    },
+    {
+      "cluster_id": "2026-12-14-c000",
+      "headline": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp",
+      "section_hint": "challenges_opportunities",
+      "urls": [
+        "https://www.wftv.com/news/business/meta-faces-uk-probe/BTC7AU652Q6UJKJXUY4O276WQE/"
+      ],
+      "sources": [
+        "AP"
+      ],
+      "titles": [
+        "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp"
+      ],
+      "published": "2026-12-09",
+      "age_hours": 132.3,
+      "summary": "UK CMA opens formal investigation into whether Meta breached the Competition Act 1998 by restricting rival AI agents' access to WhatsApp after launching its own agent Muse.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.459
+    },
+    {
+      "cluster_id": "2026-12-14-c001",
+      "headline": "UK CMA weighs interim measures to stop Meta blocking rival AI assistants on WhatsApp",
+      "section_hint": "challenges_opportunities",
+      "urls": [
+        "https://cryptobriefing.com/cma-interim-measures-meta-whatsapp-ai/"
+      ],
+      "sources": [
+        "Crypto Briefing"
+      ],
+      "titles": [
+        "UK CMA weighs interim measures to stop Meta blocking rival AI assistants on WhatsApp"
+      ],
+      "published": "2026-12-09",
+      "age_hours": 132.3,
+      "summary": "CMA minded to impose interim measures requiring Meta to restore prior access terms for rival AI agents while probe continues. EU already acted in June 2026 on similar grounds.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.459
+    },
+    {
+      "cluster_id": "2026-12-14-c005",
+      "headline": "Nscale puts Anthropic data centre project on hold amid financing set back",
+      "section_hint": "datacenter_infra",
+      "urls": [
+        "https://www.expressandstar.com/uk-news/nscale-puts-anthropic-data-centre-project-on-hold-amid-financing-set-back-9498005"
+      ],
+      "sources": [
+        "Express & Star"
+      ],
+      "titles": [
+        "Nscale puts Anthropic data centre project on hold amid financing set back"
+      ],
+      "published": "2026-12-09",
+      "age_hours": 132.3,
+      "summary": "Nscale also called off its $1.65B all-stock purchase of Anyscale and delayed its IPO.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.459
+    },
+    {
+      "cluster_id": "2026-12-14-c012",
+      "headline": "Broadcom forecasts $38.7B quarter as AI chip revenue more than triples",
+      "section_hint": "semiconductors",
+      "urls": [
+        "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
+      ],
+      "sources": [
+        "StockAnalysis"
+      ],
+      "titles": [
+        "Broadcom forecasts $38.7B quarter as AI chip revenue more than triples"
+      ],
+      "published": "2026-12-09",
+      "age_hours": 132.3,
+      "summary": "Q1 FY27 total revenue guide ~$38.7B, up 100% YoY. Board authorized up to $20B buybacks through Dec 2027. Shares fell 11% on Nov 20 after report Google cut 2027 orders for a Broadcom-designed chip.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.459
+    },
+    {
+      "cluster_id": "2026-12-14-c016",
+      "headline": "Report: AI-powered cyberattacks hit employment systems in 17 states",
+      "section_hint": "challenges_opportunities",
+      "urls": [
+        "https://www.govtech.com/security/report-ai-powered-cyber-attacks-hit-employment-systems-in-17-states"
+      ],
+      "sources": [
+        "GovTech"
+      ],
+      "titles": [
+        "Report: AI-powered cyberattacks hit employment systems in 17 states"
+      ],
+      "published": "2026-12-09",
+      "age_hours": 132.3,
+      "summary": "Attacks included fraudulent claims from deceased identities and altered banking details; unclear if linked to similar incidents in Canada/UK/CIA.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.459
+    },
+    {
+      "cluster_id": "2026-12-14-c018",
+      "headline": "Space42 and Viasat formally establish direct-to-device JV Equatys",
+      "section_hint": "comms_media",
+      "urls": [
+        "https://www.lightreading.com/satellite/satellite-d2d-dealmaking-spacex-amazon-rocket-lab-and-the-spectrum-they-re-after"
+      ],
+      "sources": [
+        "Light Reading"
+      ],
+      "titles": [
+        "Space42 and Viasat formally establish direct-to-device JV Equatys"
+      ],
+      "published": "2026-12-09",
+      "age_hours": 132.3,
+      "summary": "Equatys JV awards Viasat a $2.6B contract for first 160 mobile satellite-service satellites, part of a broader direct-to-device dealmaking wave including SpaceX, Amazon and Rocket Lab.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.459
+    },
+    {
+      "cluster_id": "2026-12-14-c024",
+      "headline": "It's business as usual for Broadcom as AI chip sales surge 245%",
+      "section_hint": "semiconductors",
+      "urls": [
+        "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/"
+      ],
+      "sources": [
+        "SiliconANGLE"
+      ],
+      "titles": [
+        "It's business as usual for Broadcom as AI chip sales surge 245%"
+      ],
+      "published": "2026-12-09",
+      "age_hours": 132.3,
+      "summary": "Broadcom fiscal Q4: AI chip revenue $22.3B (+245% YoY), total revenue $35.4B (+97%). Raised FY27 AI revenue guidance to $125B from $115B. Main custom-chip customers: Google, Anthropic, Meta, OpenAI.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.459
+    },
+    {
+      "cluster_id": "2026-12-14-c007",
+      "headline": "New York Times sues SpaceX's AI unit, alleging Grok copyright infringement",
+      "section_hint": "companies_moves",
+      "urls": [
+        "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit"
+      ],
+      "sources": [
+        "Axios"
+      ],
+      "titles": [
+        "New York Times sues SpaceX's AI unit, alleging Grok copyright infringement"
+      ],
+      "published": "2026-12-08",
+      "age_hours": 156.3,
+      "summary": "NYT v. SpaceX Super Intelligence LLC, filed Dec 7 in N.D. Cal., alleges Grok was trained on millions of Times articles without permission and bypassed paywalls; unit generates >half of SpaceX revenue; Times reportedly seeking billions in damages.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.451
+    },
+    {
+      "cluster_id": "2026-12-14-c031",
+      "headline": "SpaceX plans second-generation direct-to-cell satellites",
+      "section_hint": "comms_media",
+      "urls": [
+        "https://satnews.com/2026/12/08/spacex-is-buying-its-way-into-wireless-carriers-say-few-will-pay-for-satellite-service/"
+      ],
+      "sources": [
+        "SatNews"
+      ],
+      "titles": [
+        "SpaceX plans second-generation direct-to-cell satellites"
+      ],
+      "published": "2026-12-08",
+      "age_hours": 156.3,
+      "summary": "SpaceX's next-gen Starlink Direct to Cell satellites planned for next year; 800MHz spectrum intended to support indoor coverage via small rooftop cell sites.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.451
+    },
+    {
+      "cluster_id": "2026-12-14-c006",
+      "headline": "Amazon expected to build UK's biggest datacentre on old Redcar steel site",
+      "section_hint": "datacenter_infra",
+      "urls": [
+        "https://www.itv.com/news/2026-12-07/amazon-expected-to-build-uks-biggest-datacentre-on-old-redcar-steel-site"
+      ],
+      "sources": [
+        "ITV News"
+      ],
+      "titles": [
+        "Amazon expected to build UK's biggest datacentre on old Redcar steel site"
+      ],
+      "published": "2026-12-07",
+      "age_hours": 180.3,
+      "summary": "Amazon reported preferred bidder for 220-acre former Redcar steelworks site in Teesside ahead of Google and OpenAI; site has 1.4GW power access by 2029, 3.2GW by 2032. AWS sources say not actively pursuing; Tees Valley Mayor distances himself from reports.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.444
+    },
+    {
+      "cluster_id": "2026-12-14-c029",
+      "headline": "Navigating the 2026 Tech Talent Landscape: AI skills crisis",
+      "section_hint": "challenges_opportunities",
+      "urls": [
+        "https://www.linuxfoundation.org/blog/navigating-the-2026-tech-talent-landscape-why-upskilling-is-our-best-answer-to-the-ai-skills-crisis"
+      ],
+      "sources": [
+        "Linux Foundation"
+      ],
+      "titles": [
+        "Navigating the 2026 Tech Talent Landscape: AI skills crisis"
+      ],
+      "published": "2026-12-06",
+      "age_hours": 204.3,
+      "summary": "Security/privacy concerns now the top AI-adoption barrier (48% vs 17% in 2024); 57% of orgs report capability gaps in AI security/risk management and AI ops/monitoring.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.436
+    },
+    {
+      "cluster_id": "2026-12-14-c043",
+      "headline": "Analyzing TSMC's fab expansion roadmap",
+      "section_hint": "semiconductors",
+      "urls": [
+        "https://www.tomshardware.com/tech-industry/semiconductors/analyzing-tsmcs-fab-expansion-roadmap-multi-fab-n2-ramp-cowos-soic-and-uncorking-bottlenecks"
+      ],
+      "sources": [
+        "Tom's Hardware"
+      ],
+      "titles": [
+        "Analyzing TSMC's fab expansion roadmap"
+      ],
+      "published": "2026-12-05",
+      "age_hours": 228.3,
+      "summary": "TSMC's build pace roughly doubled in 2025-2026 to nine fab phases/year, up from four historically.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.429
+    },
+    {
+      "cluster_id": "2026-12-14-c033",
+      "headline": "TSMC to invest another $100B in US chip infrastructure",
+      "section_hint": "semiconductors",
+      "urls": [
+        "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/"
+      ],
+      "sources": [
+        "SiliconANGLE"
+      ],
+      "titles": [
+        "TSMC to invest another $100B in US chip infrastructure"
+      ],
+      "published": "2026-12-04",
+      "age_hours": 252.3,
+      "summary": "TSMC breaks ground on fifth phase of Phoenix campus same day; total US commitment now near $265B per earlier reporting. Arizona expected to host ~30% of 2nm-and-beyond capacity.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.421
+    },
+    {
+      "cluster_id": "2026-12-14-c013",
+      "headline": "Quantinuum's Helios runs fault-tolerant computation with NVIDIA GPU",
+      "section_hint": "ai_emerging",
+      "urls": [
+        "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm"
+      ],
+      "sources": [
+        "Quantinuum / trade press"
+      ],
+      "titles": [
+        "Quantinuum's Helios runs fault-tolerant computation with NVIDIA GPU"
+      ],
+      "published": "2026-12-02",
+      "age_hours": 300.3,
+      "summary": "98-qubit Helios processor ran a fault-tolerant computation using an error-correcting code encoding 8 logical qubits in 30 physical qubits, with NVIDIA GPU-assisted decoding. Follows back-to-back logical-fidelity records in Sept/Oct 2026.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.406
+    },
+    {
+      "cluster_id": "2026-12-14-c019",
+      "headline": "SpaceX taps Bloom Energy fuel cells for $24B Texas AI data centre",
+      "section_hint": "datacenter_infra",
+      "urls": [
+        "https://www.energyconnects.com/news/technology/2026/december/spacex-taps-bloom-energy-fuel-cells-for-24b-texas-ai-data-centre/"
+      ],
+      "sources": [
+        "Energy Connects"
+      ],
+      "titles": [
+        "SpaceX taps Bloom Energy fuel cells for $24B Texas AI data centre"
+      ],
+      "published": "2026-12-02",
+      "age_hours": 300.3,
+      "summary": "Texas regulator separately permitted 35 natural-gas turbines (750MW) on Nov 16 at the same site; fuel cells sit alongside turbines, not replacing them. Bloom shares jumped 17% on the report.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.406
+    },
+    {
+      "cluster_id": "2026-12-14-c030",
+      "headline": "SpaceX permit lists 4.3GW of Bloom fuel cells at Starbase",
+      "section_hint": "datacenter_infra",
+      "urls": [
+        "https://aiweekly.co/alerts/spacex-permit-lists-43-gw-of-bloom-fuel-cells-at-starbase"
+      ],
+      "sources": [
+        "AI Weekly"
+      ],
+      "titles": [
+        "SpaceX permit lists 4.3GW of Bloom fuel cells at Starbase"
+      ],
+      "published": "2026-12-02",
+      "age_hours": 300.3,
+      "summary": "SpaceX TCEQ permit filing (Nov 13) covers ~4.3GW of Bloom Energy solid-oxide fuel cells for a $24B Starbase, TX AI supercompute facility tied to the Starmind orbital data-center project.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.406
+    },
+    {
+      "cluster_id": "2026-12-14-c028",
+      "headline": "KPMG AI Quarterly Pulse: active agent use grows to 26% in Q4",
+      "section_hint": "ai_emerging",
+      "urls": [
+        "https://kpmg.com/us/en/articles/2025/ai-quarterly-pulse-survey"
+      ],
+      "sources": [
+        "KPMG"
+      ],
+      "titles": [
+        "KPMG AI Quarterly Pulse: active agent use grows to 26% in Q4"
+      ],
+      "published": "2026-11-25",
+      "age_hours": 468.3,
+      "summary": "Active AI-agent use grew from 11% in Q1 2026 to >26% by Q4; system complexity cited as #1 deployment challenge. Deloitte separately finds only 15% have scaled multi-agent adoption.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.354
+    },
+    {
+      "cluster_id": "2026-12-14-c045",
+      "headline": "AI's trillion dollar token reckoning",
+      "section_hint": "ai_emerging",
+      "urls": [
+        "https://www.techradar.com/au/pro/ais-trillion-dollar-token-reckoning"
+      ],
+      "sources": [
+        "TechRadar Pro"
+      ],
+      "titles": [
+        "AI's trillion dollar token reckoning"
+      ],
+      "published": "2026-11-20",
+      "age_hours": 588.3,
+      "summary": "Gartner forecasts 2026 AI spend near $2.52T, up ~44% YoY; 2026 is the year inference spend overtakes training. FinOps Foundation: inference now 80-90% of AI spend; each agentic decision can chain 5-20 model calls.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.316
+    },
+    {
+      "cluster_id": "2026-12-14-c004",
+      "headline": "Google plans Gemini 4 release before year-end; Neon and Argon variants ship",
+      "section_hint": "ai_emerging",
+      "urls": [
+        "https://www.constellationr.com/insights/news/google-launches-gemini-4-argon"
+      ],
+      "sources": [
+        "Constellation Research"
+      ],
+      "titles": [
+        "Google plans Gemini 4 release before year-end; Neon and Argon variants ship"
+      ],
+      "published": "2026-11-18",
+      "age_hours": 636.3,
+      "summary": "Gemini 4 Argon (flagship, Sept 30) now live for AI Ultra/Pro users; API pricing $2/$10 per M tokens, scheduled to double Nov 30. Gemini 4 Neon (mid-tier) launched via AI Studio/API Nov 18.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.301
+    },
+    {
+      "cluster_id": "2026-12-14-c026",
+      "headline": "Senators push FTC on AI 'talent acqui-hire' antitrust scrutiny",
+      "section_hint": "challenges_opportunities",
+      "urls": [
+        "https://www.mayerbrown.com/en/insights/publications/2026/11/antitrust-at-scale-fall-2026"
+      ],
+      "sources": [
+        "Mayer Brown"
+      ],
+      "titles": [
+        "Senators push FTC on AI 'talent acqui-hire' antitrust scrutiny"
+      ],
+      "published": "2026-11-17",
+      "age_hours": 660.3,
+      "summary": "Senators describe AI talent deals as 'de facto mergers' avoiding merger review; FTC Commissioner Meador's Jan 2026 keynote cites report that firms may acquire talent to preempt rivals rather than use it.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.294
+    },
+    {
+      "cluster_id": "2026-12-14-c036",
+      "headline": "Robert Half: CIOs reveal top barriers to tech talent",
+      "section_hint": "challenges_opportunities",
+      "urls": [
+        "https://www.roberthalf.com/blog/compensation-and-benefits/cios-reveal-top-barriers-to-bringing-on-tech-talent"
+      ],
+      "sources": [
+        "Robert Half"
+      ],
+      "titles": [
+        "Robert Half: CIOs reveal top barriers to tech talent"
+      ],
+      "published": "2026-11-15",
+      "age_hours": 708.3,
+      "summary": "93% of tech leaders say teams lack staff/skills to hit 2026 priorities; 63% struggle specifically to hire specialized AI/data-science talent.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.279
+    },
+    {
+      "cluster_id": "2026-12-14-c011",
+      "headline": "Samsung Electronics increases foundry investment in US and South Korea",
+      "section_hint": "semiconductors",
+      "urls": [
+        "https://cryptobriefing.com/samsung-foundry-investment-us-south-korea/"
+      ],
+      "sources": [
+        "Crypto Briefing"
+      ],
+      "titles": [
+        "Samsung Electronics increases foundry investment in US and South Korea"
+      ],
+      "published": "2026-11-10",
+      "age_hours": 828.3,
+      "summary": "Samsung plans to begin construction of its second Taylor, TX fab in November 2026; 2nm mass-production capability there seen as critical to closing gap with TSMC.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.241
+    },
+    {
+      "cluster_id": "2026-12-14-c008",
+      "headline": "Pentagon's tougher China mineral rules risk disrupting US weapons supply",
+      "section_hint": "supply_chain",
+      "urls": [
+        "https://scmp.com/news/china/military/article/3376715/friendly-fire-pentagons-tougher-china-mineral-rules-risk-disrupting-us-weapons-supply"
+      ],
+      "sources": [
+        "South China Morning Post"
+      ],
+      "titles": [
+        "Pentagon's tougher China mineral rules risk disrupting US weapons supply"
+      ],
+      "published": "2026-11-05",
+      "age_hours": 948.3,
+      "summary": "More than 28,000 components across nearly 1,400 US weapons systems contain four critical minerals China dominates; stricter Pentagon sourcing rules could disrupt the defense supply chain.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.204
+    },
+    {
+      "cluster_id": "2026-12-14-c034",
+      "headline": "Marvell to buy Lumentum in $115 billion all-stock deal",
+      "section_hint": "companies_moves",
+      "urls": [
+        "https://www.tomshardware.com/tech-industry/semiconductors/marvell-to-buy-lumentum-in-usd115-billion-all-stock-deal-combined-company-to-supply-scale-up-and-scale-in-optics-for-ai-data-centers"
+      ],
+      "sources": [
+        "Tom's Hardware"
+      ],
+      "titles": [
+        "Marvell to buy Lumentum in $115 billion all-stock deal"
+      ],
+      "published": "2026-11-02",
+      "age_hours": 1020.3,
+      "summary": "Marvell-Lumentum combination enterprise value ~$115B, implied premium 23.9%; lifts Marvell's addressable market to $550B; closing expected H1 2028, needs shareholder/regulatory approval. Lumentum CEO Hurlston joins Marvell board.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.181
+    },
+    {
+      "cluster_id": "2026-12-14-c044",
+      "headline": "Marvell strikes $115B deal for Lumentum",
+      "section_hint": "companies_moves",
+      "urls": [
+        "https://lightreading.com/ai-machine-learning/marvell-strikes-115b-deal-for-lumentum"
+      ],
+      "sources": [
+        "Light Reading"
+      ],
+      "titles": [
+        "Marvell strikes $115B deal for Lumentum"
+      ],
+      "published": "2026-11-02",
+      "age_hours": 1020.3,
+      "summary": "Deal combines Marvell's electrical/optical interconnect and custom XPU business with Lumentum's lasers, transceivers, optical circuit switches and indium phosphide manufacturing.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.181
+    },
+    {
+      "cluster_id": "2026-12-14-c037",
+      "headline": "Zapier AI agents survey: production use rises to 71%",
+      "section_hint": "ai_emerging",
+      "urls": [
+        "https://zapier.com/blog/ai-agents-survey/"
+      ],
+      "sources": [
+        "Zapier/Centiment"
+      ],
+      "titles": [
+        "Zapier AI agents survey: production use rises to 71%"
+      ],
+      "published": "2026-11-01",
+      "age_hours": 1044.3,
+      "summary": "n=513 enterprises surveyed Sept 2026; production AI-agent use 71%, testing fell to 17%; 90% plan to increase investment over next year, but most agents still need a human to finish the job.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.174
+    },
+    {
+      "cluster_id": "2026-12-14-c038",
+      "headline": "The power challenge behind hyperscale AI expansion",
+      "section_hint": "datacenter_infra",
+      "urls": [
+        "https://datacenterknowledge.com/energy-power-supply/the-power-challenge-behind-hyperscale-ai-expansion"
+      ],
+      "sources": [
+        "Data Center Knowledge"
+      ],
+      "titles": [
+        "The power challenge behind hyperscale AI expansion"
+      ],
+      "published": "2026-11-01",
+      "age_hours": 1044.3,
+      "summary": "New data-center project announcements have run $400B+/month globally since April 2026, cumulative capex past $7T; GE Vernova, Mitsubishi Power and Siemens Energy sold out of large gas turbines through 2029, some orders into 2031.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.174
+    },
+    {
+      "cluster_id": "2026-12-14-c022",
+      "headline": "Gartner identifies the Top Strategic Technology Trends for 2027",
+      "section_hint": "research_thought_leadership",
+      "urls": [
+        "https://www.gartner.com/en/newsroom/press-releases/2026-10-20-gartner-identifies-the-top-strategic-technology-trends-for-2027"
+      ],
+      "sources": [
+        "Gartner"
+      ],
+      "titles": [
+        "Gartner identifies the Top Strategic Technology Trends for 2027"
+      ],
+      "published": "2026-10-20",
+      "age_hours": 1332.3,
+      "summary": "Three themes: leverage the nontextual AI frontier, govern the autonomous agent platform, architect durable agility. Trends include Large Quantitative Models, Autonomous Exposure Remediation, AI context platforms, sovereign tech.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.084
+    },
+    {
+      "cluster_id": "2026-12-14-c017",
+      "headline": "GlobalFoundries eyes two New York fabs with Japan's $21B investment",
+      "section_hint": "semiconductors",
+      "urls": [
+        "https://www.trendforce.com/news/2026/10/15/news-globalfoundries-eyes-two-new-york-fabs-with-japans-21b-investment-apple-renesas-reportedly-as-initial-customers/"
+      ],
+      "sources": [
+        "TrendForce"
+      ],
+      "titles": [
+        "GlobalFoundries eyes two New York fabs with Japan's $21B investment"
+      ],
+      "published": "2026-10-15",
+      "age_hours": 1452.3,
+      "summary": "GlobalFoundries selected to operate two new fabs in Malta, NY under US-Japan Strategic Investment Initiative; initial $10B phase adds ~900,000 300mm wafers/yr capacity.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.046
+    },
+    {
+      "cluster_id": "2026-12-14-c027",
+      "headline": "Google and Constellation announce 890MW nuclear energy deal",
+      "section_hint": "datacenter_infra",
+      "urls": [
+        "https://sustainabilitymag.com/news/google-and-constellation-announce-890-mw-nuclear-energy-deal"
+      ],
+      "sources": [
+        "Sustainability Magazine"
+      ],
+      "titles": [
+        "Google and Constellation announce 890MW nuclear energy deal"
+      ],
+      "published": "2026-10-06",
+      "age_hours": 1668.3,
+      "summary": "Deal brings 890MW of new/reliable nuclear energy onto the PJM grid to power Google's AI data centers.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.979
+    },
+    {
+      "cluster_id": "2026-12-14-c041",
+      "headline": "Dynatrace completes acquisition of Arize",
+      "section_hint": "high_tech",
+      "urls": [
+        "https://dynatrace.com/news/blog/dynatrace-completes-acquisition-of-arize"
+      ],
+      "sources": [
+        "Dynatrace"
+      ],
+      "titles": [
+        "Dynatrace completes acquisition of Arize"
+      ],
+      "published": "2026-10-01",
+      "age_hours": 1788.3,
+      "summary": "$915M deal closed Oct 1, combining Arize's AI evaluation tools with Dynatrace's production observability; takes an independent AI-observability vendor (Datadog had invested) off the market.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.941
+    },
+    {
+      "cluster_id": "2026-12-14-c035",
+      "headline": "AMD agrees to buy World Labs to fill out its AI stack",
+      "section_hint": "companies_moves",
+      "urls": [
+        "https://www.cio.com/article/4228261/amd-agrees-to-buy-world-labs-to-fill-out-its-ai-stack.html"
+      ],
+      "sources": [
+        "CIO.com"
+      ],
+      "titles": [
+        "AMD agrees to buy World Labs to fill out its AI stack"
+      ],
+      "published": "2026-09-28",
+      "age_hours": 1860.3,
+      "summary": "AMD to acquire Fei-Fei Li's spatial-intelligence startup World Labs in all-stock deal valued ~$8.2B; Li becomes EVP/Chief Scientist reporting to CEO Lisa Su; expected to close by end of 2026 pending regulatory approval.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.919
+    },
+    {
+      "cluster_id": "2026-12-14-c039",
+      "headline": "The RAM pricing crisis has only just started",
+      "section_hint": "semiconductors",
+      "urls": [
+        "https://wccftech.com/teamgroup-ceo-warns-2027-ram-shortage-could-become-so-severe-that-even-money-wont-guarantee-supply/"
+      ],
+      "sources": [
+        "WCCFTech / Tom's Hardware"
+      ],
+      "titles": [
+        "The RAM pricing crisis has only just started"
+      ],
+      "published": "2026-09-20",
+      "age_hours": 2052.3,
+      "summary": "Contract price for a 16Gb DDR5 chip rose from ~$8.70 (Oct 2025) to ~$48 (Sept 2026); TeamGroup CEO warns DRAM supply could become so constrained money won't guarantee allocation; one NAND supplier already sold out for 2026.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.859
+    },
+    {
+      "cluster_id": "2026-12-14-c040",
+      "headline": "Mastercard: New Economics of AI white paper",
+      "section_hint": "research_thought_leadership",
+      "urls": [
+        "https://www.mastercard.com/content/dam/mccom/shared/news-and-trends/insights/2026/the-new-economics-of-ai/New-Economics-of-AI_WhitePaper.pdf"
+      ],
+      "sources": [
+        "Mastercard"
+      ],
+      "titles": [
+        "Mastercard: New Economics of AI white paper"
+      ],
+      "published": "2026-09-15",
+      "age_hours": 2172.3,
+      "summary": "Only 39% of organizations report any enterprise-level EBIT impact from AI despite record spend, framing inference economics as the key unresolved problem.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.821
+    },
+    {
+      "cluster_id": "2026-12-14-c032",
+      "headline": "Google gives a 20-year lifeline to Nordic nuclear plant",
+      "section_hint": "datacenter_infra",
+      "urls": [
+        "https://www.energyconnects.com/news/renewables/2026/september/google-gives-a-20-year-lifeline-to-nordic-nuclear-plant/"
+      ],
+      "sources": [
+        "Energy Connects"
+      ],
+      "titles": [
+        "Google gives a 20-year lifeline to Nordic nuclear plant"
+      ],
+      "published": "2026-09-10",
+      "age_hours": 2292.3,
+      "summary": "Google-Fortum deal, first of its kind in Europe, unlocks ~€1B of investment to keep a Finnish nuclear plant running for data center power.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.784
+    },
+    {
+      "cluster_id": "2026-12-14-c042",
+      "headline": "McKinsey Technology Trends Outlook 2026",
+      "section_hint": "research_thought_leadership",
+      "urls": [
+        "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-top-trends-in-tech"
+      ],
+      "sources": [
+        "McKinsey"
+      ],
+      "titles": [
+        "McKinsey Technology Trends Outlook 2026"
+      ],
+      "published": "2026-09-01",
+      "age_hours": 2508.3,
+      "summary": "14 technology trends for 2026; adds agentic software development and AI for scientific discovery/engineering as new domains.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.716
+    },
+    {
+      "cluster_id": "2026-12-14-c014",
+      "headline": "Tech giants call for collective cyber defense action amid AI threat",
+      "section_hint": "high_tech",
+      "urls": [
+        "https://www.weforum.org/stories/cybersecurity/tech-giants-call-for-collective-cyber-defense-action-and-other-cybersecurity-news/"
+      ],
+      "sources": [
+        "World Economic Forum"
+      ],
+      "titles": [
+        "Tech giants call for collective cyber defense action amid AI threat"
+      ],
+      "published": "2026-08-28",
+      "age_hours": 2604.3,
+      "summary": "120+ organizations incl. OpenAI and Anthropic signed an open letter warning of a 'limited window' to prepare for sophisticated AI-driven cyberattacks, urging coordinated industry/government action.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.686
+    },
+    {
+      "cluster_id": "2026-12-14-c021",
+      "headline": "Deloitte: memory crisis worse than expected, lasting to 2029-2030",
+      "section_hint": "semiconductors",
+      "urls": [
+        "https://gamesbeat.com/ramageddon-why-the-memory-chip-crisis-is-worse-than-expected"
+      ],
+      "sources": [
+        "Deloitte via GamesBeat"
+      ],
+      "titles": [
+        "Deloitte: memory crisis worse than expected, lasting to 2029-2030"
+      ],
+      "published": "2026-08-15",
+      "age_hours": 2916.3,
+      "summary": "AI-server DRAM costs roughly doubled in Q1 2026; new supply not expected until 2029-2030 as capex shifts toward higher-margin HBM.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.589
+    },
+    {
+      "cluster_id": "2026-12-14-c025",
+      "headline": "US moves to deepen minerals supply chain in AI race with China",
+      "section_hint": "supply_chain",
+      "urls": [
+        "https://www.mining.com/web/us-moves-to-deepen-critical-minerals-supply-chain-in-ai-race-with-china"
+      ],
+      "sources": [
+        "Mining.com"
+      ],
+      "titles": [
+        "US moves to deepen minerals supply chain in AI race with China"
+      ],
+      "published": "2026-06-10",
+      "age_hours": 4500.3,
+      "summary": "US to seek agreements with eight allied nations on chip and critical-mineral supply chains for AI; Jan 2026 Section 232 critical-minerals proclamation requires a 180-day negotiation-status report.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.094
+    },
+    {
+      "cluster_id": "2026-12-14-c010",
+      "headline": "Flex Q4 FY26: data center and industrial growth offset consumer weakness",
+      "section_hint": "manufacturing_ops",
+      "urls": [
+        "https://www.barchart.com/story/news/39537/flex-q4-deep-dive-data-center-and-industrial-growth-offset-consumer-weakness"
+      ],
+      "sources": [
+        "Barchart"
+      ],
+      "titles": [
+        "Flex Q4 FY26: data center and industrial growth offset consumer weakness"
+      ],
+      "published": "2026-05-01",
+      "age_hours": 5460.3,
+      "summary": "Revenue $7.5B (+17% YoY); plans to spin off Cloud and Power Infrastructure unit, expected to complete Q1 calendar 2027; guided FY27 revenue $32.3-33.8B.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.794
+    },
+    {
+      "cluster_id": "2026-12-14-c009",
+      "headline": "Paramount to buy Warner Bros Discovery in $110B deal as Netflix bows out",
+      "section_hint": "comms_media",
+      "urls": [
+        "https://www.ctvnews.ca/entertainment/article/paramount-to-buy-warner-bros-discovery-in-us110-billion-deal-as-netflix-bows-out-of-race/"
+      ],
+      "sources": [
+        "CTV News/AP"
+      ],
+      "titles": [
+        "Paramount to buy Warner Bros Discovery in $110B deal as Netflix bows out"
+      ],
+      "published": "2026-02-26",
+      "age_hours": 6996.3,
+      "summary": "Equity value ~$81B (reported enterprise figures vary up to $110-111B); California AG says deal 'not done' and opening vigorous review; includes $7B reverse termination fee if regulators block it.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.314
+    },
+    {
+      "cluster_id": "2026-12-14-c020",
+      "headline": "China accuses Netherlands of not working to fix Nexperia dispute",
+      "section_hint": "supply_chain",
+      "urls": [
+        "https://www.yahoo.com/news/articles/china-accuses-netherlands-not-working-072232862.html"
+      ],
+      "sources": [
+        "Reuters via Yahoo"
+      ],
+      "titles": [
+        "China accuses Netherlands of not working to fix Nexperia dispute"
+      ],
+      "published": "2025-12-31",
+      "age_hours": 8364.3,
+      "summary": "China's Commerce Ministry says Netherlands should 'immediately correct its mistake' over Nexperia; dispute originates from Sept 2025 Dutch seizure of the Wingtech-owned chipmaker. ~70% of Nexperia chips packaged in China; Malaysia plant planned to shift production by mid-2026.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.886
+    }
+  ]
+}
