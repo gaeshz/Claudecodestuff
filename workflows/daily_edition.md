@@ -252,3 +252,20 @@ existing trend, or (b) a client is more likely to raise this month.
 - **`write_db` from a scheduled cloud run** is the one link not yet proven end-to-end. If it
   fails, capture the exact error and fall back to committing `.tmp/edition_<date>.json` to
   the repo for a manual publish.
+- **The artifact itself can go unreachable, not just `write_db`.** On the 2026-12-14 run,
+  the very first `read_db get meta/latest` call (step 2, before any write was attempted)
+  failed with `no such artifact, collection, or document`, reproduced identically on a
+  retry hours later, and `Artifact list scope=all` showed **zero** artifacts for the
+  account the scheduled task runs as. Root cause is still unconfirmed (the artifact may
+  have been deleted/unpublished, the scheduled task's account may not be the account that
+  owns it, or `.artifact_url` may be stale) - see `PUBLISH_FAILED.md` on branch
+  `edition/2026-12-14` for the full report. **Lesson:** don't treat a `read_db`/`write_db`
+  failure as necessarily transient - if `get meta/latest` fails with "no such artifact" on
+  the *first* call of the run (i.e. before any prior successful call in this session
+  proves the link is good), stop retrying it, go straight to the FALLBACK (commit the
+  built edition + a `PUBLISH_FAILED.md` with the exact error, push, open a PR), and still
+  run discovery/synthesis to completion rather than aborting early - the edition content
+  remains valuable for manual publish even when the DB link is broken for the whole run.
+  Before the *next* scheduled run, a human should confirm `.artifact_url` still resolves
+  and is shared with whatever account the scheduled task uses, independent of any code
+  fix.
