@@ -1,0 +1,1688 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T12:11:44.211310+00:00",
+  "params": {
+    "similarity": 82,
+    "max_age_days": 60,
+    "limit": 70,
+    "per_section": 10
+  },
+  "counts": {
+    "input_items": 79,
+    "kept_items": 48,
+    "clusters": 48,
+    "shortlist": 47,
+    "dropped_already_seen": 0,
+    "dropped_too_old": 31,
+    "multi_source_clusters": 0
+  },
+  "shortlist": [
+    {
+      "cluster_id": "2026-12-17-c020",
+      "headline": "Gemini 3 Flash reportedly launching Dec 17, becoming Gemini app default",
+      "section_hint": "ai_emerging",
+      "sources": [
+        "Shelly Palmer newsletter"
+      ],
+      "corroboration": 1,
+      "age_hours": 12.2,
+      "score": 5.475,
+      "summary": "Roundup item citing Gemini 3 Flash launch date of Dec 17 2026 and default-model status in the Gemini app; dating in this specific newsletter format has been unreliable in other items, so confidence is moderate pending Google's own confirmation.",
+      "urls": [
+        "https://shellypalmer.com/?p=204277"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c037",
+      "headline": "Veeam completes $1.725B acquisition of Securiti AI",
+      "section_hint": "companies_moves",
+      "sources": [
+        "AI Weekly"
+      ],
+      "corroboration": 1,
+      "age_hours": 36.2,
+      "score": 5.425,
+      "summary": "Veeam completes $1.725B acquisition of Securiti AI to build a data resilience and 'AI trust' governance platform.",
+      "urls": [
+        "https://aiweekly.co (Dec 16 2026 roundup)"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c044",
+      "headline": "FCC to vote on 7 GHz auction proposal",
+      "section_hint": "comms_media",
+      "sources": [
+        "Broadband Breakfast"
+      ],
+      "corroboration": 1,
+      "age_hours": 36.2,
+      "score": 5.425,
+      "summary": "FCC to consider at its Dec 17 2026 Open Meeting a Notice of Proposed Rulemaking to auction the newly designated 7125-7400 MHz band (275 MHz) for licensed commercial use, following NTIA's Dec 10 designation.",
+      "urls": [
+        "https://broadbandbreakfast.com/fcc-to-vote-on-7-ghz-auction-proposal/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c018",
+      "headline": "Nvidia gives Amazon up to a year, Meta 90 days, to pay for chip deliveries",
+      "section_hint": "top_stories",
+      "sources": [
+        "Techmeme/TechCrunch"
+      ],
+      "corroboration": 1,
+      "age_hours": 60.2,
+      "score": 5.375,
+      "summary": "Report that Nvidia extended payment terms to Amazon (up to a year) and Meta (90 days) for chip deliveries, raising questions about customer financing strain.",
+      "urls": [
+        "https://t.me/s/techcrunchcom/80773 (Techmeme Dec 15 2026 roundup)"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c027",
+      "headline": "Meta slips, Oracle surges: ORCL's AI outlook bearish for Meta",
+      "section_hint": "companies_moves",
+      "sources": [
+        "Nasdaq.com"
+      ],
+      "corroboration": 1,
+      "age_hours": 60.2,
+      "score": 5.375,
+      "summary": "Market reaction piece connecting Oracle earnings to broader AI-capex stock moves.",
+      "urls": [
+        "https://www.nasdaq.com/articles/meta-slips-oracle-surges-orcls-ai-outlook-bearish-meta"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c046",
+      "headline": "NetBox Labs discloses $85M Series C",
+      "section_hint": "datacenter_infra",
+      "sources": [
+        "Techmeme"
+      ],
+      "corroboration": 1,
+      "age_hours": 60.2,
+      "score": 5.375,
+      "summary": "Open-source data center network management provider NetBox Labs raises $85M Series C led by Lead Edge Capital.",
+      "urls": [
+        "https://www.techmeme.com/261215/p10"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c002",
+      "headline": "Oracle's Q2 Earnings Underscore Booming AI Compute Demand, Flag Heavy Capital Spending Ahead",
+      "section_hint": "companies_moves",
+      "sources": [
+        "NAI500"
+      ],
+      "corroboration": 1,
+      "age_hours": 84.2,
+      "score": 5.325,
+      "summary": "Oracle targeting -$5B FCF by 2H FY27, hopes for positive FCF a year after that; Meta reportedly running 100,000+ Oracle GPUs for its Muse AI agent.",
+      "urls": [
+        "https://nai500.com/blog/2026/12/oracles-q2-earnings-underscore-booming-ai-compute-demand-flag-heavy-capital-spending-ahead/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c012",
+      "headline": "Oracle's AI cloud tops $10 billion a quarter, but its backlog slips to $638 billion",
+      "section_hint": "companies_moves",
+      "sources": [
+        "InvestingLive"
+      ],
+      "corroboration": 1,
+      "age_hours": 84.2,
+      "score": 5.325,
+      "summary": "Oracle RPO at $638B, up $115B YoY per one reading but described as 'slipping' in another; revenue guidance raised to 'above $90B'.",
+      "urls": [
+        "https://investinglive.com/stocks/oracle-s-ai-cloud-tops-10-billion-a-quarter-but-its-backlog-slips-to-638-billion/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c017",
+      "headline": "Oracle's cloud revenue jumps 80%, helping it to another solid earnings beat",
+      "section_hint": "companies_moves",
+      "sources": [
+        "SiliconANGLE"
+      ],
+      "corroboration": 1,
+      "age_hours": 84.2,
+      "score": 5.325,
+      "summary": "Oracle fiscal Q2 FY27: revenue +38% to $22.1B, OCI revenue +146% to $10B, EPS $2.04 beat $1.89 consensus, $42B in new cloud contracts incl. Google and Meta.",
+      "urls": [
+        "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c019",
+      "headline": "China vows measures after US tightens quantum and chip export controls",
+      "section_hint": "semiconductors",
+      "sources": [
+        "cryptobriefing.com"
+      ],
+      "corroboration": 1,
+      "age_hours": 84.2,
+      "score": 5.325,
+      "summary": "China's commerce ministry said Dec 14 2026 it will assess the new US controls and take necessary measures to safeguard its interests, urging Washington to reverse the rules.",
+      "urls": [
+        "https://cryptobriefing.com/china-vows-measures-us-quantum-chip-export-controls/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c021",
+      "headline": "Oracle spends $30.8bn in a quarter and says it is fully funded to 2030",
+      "section_hint": "companies_moves",
+      "sources": [
+        "TheNextWeb"
+      ],
+      "corroboration": 1,
+      "age_hours": 84.2,
+      "score": 5.325,
+      "summary": "Oracle capex $30.8B in the quarter; company says fully funded through 2030 despite free cash flow swinging to -$24.4B.",
+      "urls": [
+        "https://thenextweb.com/news/oracle-results-q2-cash-30-8bn-capex-abilene-microsoft-gpus"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c022",
+      "headline": "Fears of an AI bubble burst have waned but not gone as 2027 nears",
+      "section_hint": "companies_moves",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "corroboration": 1,
+      "age_hours": 84.2,
+      "score": 5.325,
+      "summary": "US stocks cheaper than start of 2026 but still expensive historically; bubble-burst fears easing but unresolved.",
+      "urls": [
+        "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c036",
+      "headline": "UK regulator says no to Nexfibre-Substantial deal",
+      "section_hint": "comms_media",
+      "sources": [
+        "Light Reading"
+      ],
+      "corroboration": 1,
+      "age_hours": 84.2,
+      "score": 5.325,
+      "summary": "UK competition regulator blocks the Nexfibre-Substantial fiber deal.",
+      "urls": [
+        "https://www.lightreading.com/regulatory-politics/eurobites-uk-regulator-says-no-to-nexfibre-substantial-deal"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c007",
+      "headline": "China could restrict rare earth exports if US passes new chip controls, analyst warns",
+      "section_hint": "supply_chain",
+      "sources": [
+        "South China Morning Post"
+      ],
+      "corroboration": 1,
+      "age_hours": 132.2,
+      "score": 5.225,
+      "summary": "Analyst warning, days before the Dec 11 BIS rule took effect, that China could use rare-earth export leverage in response to further US chip controls.",
+      "urls": [
+        "https://scmp.com/economy/china-economy/article/3378024/china-could-restrict-rare-earth-exports-if-us-passes-new-chip-controls-analyst"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c026",
+      "headline": "AI model release cadence accelerating toward weeks, not months",
+      "section_hint": "ai_emerging",
+      "sources": [
+        "cryptobriefing.com (via Axios)"
+      ],
+      "corroboration": 1,
+      "age_hours": 132.2,
+      "score": 5.225,
+      "summary": "Axios (Dec 12 2026): automated AI research is compressing frontier-model release gaps; Anthropic's flagship cadence reportedly shortened from ~46 to ~26 days across 2026, OpenAI's roughly flat at 46-51 days; much of the apparent speedup is repackaging at new price points rather than new capability.",
+      "urls": [
+        "https://cryptobriefing.com/ai-labs-release-models-in-weeks/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c040",
+      "headline": "Analysis: Oracle's stumble hits AI sentiment",
+      "section_hint": "companies_moves",
+      "sources": [
+        "Yahoo Finance/Reuters"
+      ],
+      "corroboration": 1,
+      "age_hours": 132.2,
+      "score": 5.225,
+      "summary": "Reuters analysis: AI trade took a bruising from back-to-back troubling updates from Oracle and Broadcom around Dec 12 2026.",
+      "urls": [
+        "https://finance.yahoo.com/news/analysis-oracles-stumble-hits-ai-111303165.html"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c004",
+      "headline": "An official website of the United States government: Commerce revises license review policy",
+      "section_hint": "semiconductors",
+      "sources": [
+        "US Bureau of Industry and Security"
+      ],
+      "corroboration": 1,
+      "age_hours": 156.2,
+      "score": 5.175,
+      "summary": "Primary-source BIS release on the Dec 2026 tightening of semiconductor and quantum export licensing to China.",
+      "urls": [
+        "https://bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c013",
+      "headline": "Is the AI market sell-off a buying opportunity or the start of something bigger?",
+      "section_hint": "companies_moves",
+      "sources": [
+        "The National"
+      ],
+      "corroboration": 1,
+      "age_hours": 156.2,
+      "score": 5.175,
+      "summary": "Polymarket prices 9% odds of AI bubble bursting before year-end 2026, rising to 18% by June 30 2027.",
+      "urls": [
+        "https://www.thenationalnews.com/business/markets/2026/12/11/is-the-ai-market-sell-off-a-buying-opportunity-or-the-start-of-something-bigger"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c031",
+      "headline": "US tech layoffs hit 178,450 through November, up 16% YoY",
+      "section_hint": "companies_moves",
+      "sources": [
+        "Challenger, Gray & Christmas via Channel Insider"
+      ],
+      "corroboration": 1,
+      "age_hours": 156.2,
+      "score": 5.175,
+      "summary": "Challenger Gray data reported Dec 11 2026: announced US tech job cuts total 178,450 through November, +16% YoY; 2026 cuts framed as AI/restructuring-driven rather than emergency cost-cutting.",
+      "urls": [
+        "https://www.channelinsider.com/channel-business/news-biggest-tech-layoffs-2026/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c032",
+      "headline": "U.S. Export Controls and China: Advanced Semiconductors",
+      "section_hint": "semiconductors",
+      "sources": [
+        "Congressional Research Service"
+      ],
+      "corroboration": 1,
+      "age_hours": 156.2,
+      "score": 5.175,
+      "summary": "CRS report updated Dec 11 2026 covering new BIS restrictions on quantum-computing equipment and advanced semiconductor technology to China, effective Dec 15 2026 with a 60-day comment period.",
+      "urls": [
+        "https://www.everycrsreport.com/files/2026-12-11_R48642_0e835b076c79911bf65bdb7ddee154b5bac89a82.html"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c000",
+      "headline": "Opinion: Hyperscaler capex will reach $1.4 trillion in 2027 per Charlie Bouckaert; Microsoft and Meta foot the bill",
+      "section_hint": "datacenter_infra",
+      "sources": [
+        "TIKR"
+      ],
+      "corroboration": 1,
+      "age_hours": 180.2,
+      "score": 5.125,
+      "summary": "Commentary citing $1.4T 2027 hyperscaler capex estimate.",
+      "urls": [
+        "https://www.tikr.com/blog/hyperscaler-capex-1-4-trillion-2027-microsoft-meta-stock"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c003",
+      "headline": "Telecom Capex 2026: Operators Shift Billions from Coverage to Spectrum, Fiber and AI Networks",
+      "section_hint": "comms_media",
+      "sources": [
+        "TelecomLead"
+      ],
+      "corroboration": 1,
+      "age_hours": 180.2,
+      "score": 5.125,
+      "summary": "Dell'Oro: global telecom capex down ~2% in 2026; spend rotating from coverage to spectrum/fiber/AI networks; AT&T's $23B EchoStar spectrum buy and $250B 5-yr network pledge; Deutsche Telekom ~€17B capex; NTT, China Mobile pivot to AI infra.",
+      "urls": [
+        "https://telecomlead.com/telecom-equipment/telecom-capex-2026-operators-shift-billions-from-coverage-to-spectrum-fiber-and-ai-networks-127716"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c015",
+      "headline": "Anthropic reportedly delays pretraining of next flagship model to January 2027",
+      "section_hint": "ai_emerging",
+      "sources": [
+        "AI tracker (unverified)"
+      ],
+      "corroboration": 1,
+      "age_hours": 180.2,
+      "score": 5.125,
+      "summary": "Unverified tracker claim that Anthropic delayed pretraining of its next flagship citing alignment/security review; treat as low-confidence pending primary-source confirmation.",
+      "urls": [
+        "https://techjacksolutions.com/ai-news/technology/?tag=epoch-ai-pending"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c035",
+      "headline": "NTIA taps lower 7 GigaHertz band for licensed use",
+      "section_hint": "comms_media",
+      "sources": [
+        "Broadband Breakfast"
+      ],
+      "corroboration": 1,
+      "age_hours": 180.2,
+      "score": 5.125,
+      "summary": "NTIA designates 7125-7400 MHz for full-power commercial licensed use, a precursor to the FCC's Dec 17 NPRM vote.",
+      "urls": [
+        "https://broadbandbreakfast.com/ntia-taps-lower-7-gigahertz-band-for-licensed-use/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c045",
+      "headline": "TF1 proposes the acquisition of M6",
+      "section_hint": "comms_media",
+      "sources": [
+        "Señal News"
+      ],
+      "corroboration": 1,
+      "age_hours": 180.2,
+      "score": 5.125,
+      "summary": "France's TF1 proposes acquiring rival broadcaster M6; combined entity would build a free streaming service spanning 60,000+ hours of content.",
+      "urls": [
+        "https://senalnews.com/en/content/frances-new-merger-tf1-proposed-the-acquisition-of-m6"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c016",
+      "headline": "Viasat and Space42 formally establish Equatys, name Viasat prime contractor",
+      "section_hint": "comms_media",
+      "sources": [
+        "Satellite Today"
+      ],
+      "corroboration": 1,
+      "age_hours": 204.2,
+      "score": 5.075,
+      "summary": "Space42/Viasat incorporate Equatys direct-to-device JV in Ireland; Viasat awarded contract for 160 satellites worth up to $2.6B; commercial service targeted end of 2029.",
+      "urls": [
+        "https://www.satellitetoday.com/connectivity/2026/12/09/viasat-and-space42-formally-establish-equatys-name-viasat-prime-contractor/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c024",
+      "headline": "Stifel projects hyperscaler capex will hit $1.1 trillion in 2027",
+      "section_hint": "datacenter_infra",
+      "sources": [
+        "cryptobriefing.com"
+      ],
+      "corroboration": 1,
+      "age_hours": 204.2,
+      "score": 5.075,
+      "summary": "Stifel forecast for combined hyperscaler capex in 2027.",
+      "urls": [
+        "https://cryptobriefing.com/stifel-hyperscaler-capex-1-1-trillion-2027/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c034",
+      "headline": "JPMorgan sees big tech capex up 58% to $1.27T in 2027",
+      "section_hint": "datacenter_infra",
+      "sources": [
+        "FourWeekMBA"
+      ],
+      "corroboration": 1,
+      "age_hours": 204.2,
+      "score": 5.075,
+      "summary": "JPMorgan: combined cash capex at Alphabet, Amazon, Meta, Microsoft, Oracle up 58% YoY to $1.27T in 2027.",
+      "urls": [
+        "https://fourweekmba.com/ai-jpmorgan-sees-big-tech-capex-up-58-to-1-27t-in-2027/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c038",
+      "headline": "S&P Global 2027 hyperscaler capex projections",
+      "section_hint": "datacenter_infra",
+      "sources": [
+        "Mitrade"
+      ],
+      "corroboration": 1,
+      "age_hours": 204.2,
+      "score": 5.075,
+      "summary": "S&P Global projects 2027 capex: Alphabet $357B, Amazon $319.1B, Meta $164B; only Microsoft modeled with positive FCF in 2027.",
+      "urls": [
+        "https://www.mitrade.com/insights/news/live-news/article-8-2305837-20261209"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c006",
+      "headline": "SpaceX is buying its way into wireless; carriers say few will pay for satellite service",
+      "section_hint": "comms_media",
+      "sources": [
+        "SatNews"
+      ],
+      "corroboration": 1,
+      "age_hours": 228.2,
+      "score": 5.025,
+      "summary": "Musk says SpaceX will launch 2nd-gen direct-to-cell satellites next year using 800MHz spectrum for better indoor coverage.",
+      "urls": [
+        "https://satnews.com/2026/12/08/spacex-is-buying-its-way-into-wireless-carriers-say-few-will-pay-for-satellite-service/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c011",
+      "headline": "Moody's hyperscaler capex forecasts marked up by $85bn to close in on $1trn by 2027",
+      "section_hint": "datacenter_infra",
+      "sources": [
+        "Data Center Dynamics"
+      ],
+      "corroboration": 1,
+      "age_hours": 228.2,
+      "score": 5.025,
+      "summary": "Moody's raises 2027 hyperscaler capex forecast across five hyperscalers plus CoreWeave toward $1 trillion.",
+      "urls": [
+        "https://www.datacenterdynamics.com/en/news/moodys-hyperscaler-capex-forecasts-marked-up-by-85bn-to-close-in-on-1trn-by-2027/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c028",
+      "headline": "Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum",
+      "section_hint": "comms_media",
+      "sources": [
+        "Light Reading"
+      ],
+      "corroboration": 1,
+      "age_hours": 252.2,
+      "score": 4.975,
+      "summary": "Verizon buys Fidium Fiber for $6.5B (2M fiber premises) and Array Digital Infrastructure midband spectrum for $1.5B.",
+      "urls": [
+        "https://www.lightreading.com/fttx/verizon-splashes-6-5b-on-fidium-and-1-5b-on-array-spectrum"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c042",
+      "headline": "Verizon acquiring Fidium broadband ISP",
+      "section_hint": "comms_media",
+      "sources": [
+        "TheDesk.net"
+      ],
+      "corroboration": 1,
+      "age_hours": 252.2,
+      "score": 4.975,
+      "summary": "Corroborating coverage of the Verizon-Fidium acquisition.",
+      "urls": [
+        "https://thedesk.net/2026/12/verizon-acquiring-fidium-broadband-isp/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c033",
+      "headline": "TSMC to invest another $100B in US chip infrastructure",
+      "section_hint": "semiconductors",
+      "sources": [
+        "SiliconANGLE"
+      ],
+      "corroboration": 1,
+      "age_hours": 324.2,
+      "score": 4.825,
+      "summary": "TSMC announces additional $100B commitment to US operations; groundbreaking at fifth Phoenix, Arizona plant phase also dated Dec 4 2026.",
+      "urls": [
+        "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c009",
+      "headline": "Quantinuum's 98-qubit Helios runs fault-tolerant computation with Nvidia GPU assist",
+      "section_hint": "ai_emerging",
+      "sources": [
+        "GCN"
+      ],
+      "corroboration": 1,
+      "age_hours": 348.2,
+      "score": 4.775,
+      "summary": "Quantinuum (Dec 2 2026) reports Helios processor completed a fault-tolerant computation using an error-correcting code encoding 8 logical qubits in 30 physical qubits, with Nvidia GPU assistance; described as a milestone, not a finish line.",
+      "urls": [
+        "https://gcn.com/logical-qubits-chilled-processor-finished-calculation/23718/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c029",
+      "headline": "Telecom Argentina-TMA merger approved, integration begins",
+      "section_hint": "comms_media",
+      "sources": [
+        "Developing Telecoms"
+      ],
+      "corroboration": 1,
+      "age_hours": 372.2,
+      "score": 4.725,
+      "summary": "Telecom Argentina and TMA merger approved; integration began Dec 1 2026, operating under the Telecom Argentina brand.",
+      "urls": [
+        "https://developingtelecoms.com (via search)"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c010",
+      "headline": "Big tech's AI bets: Amazon ~$220B 2026 capex, December launch of Ergo open-weight model",
+      "section_hint": "datacenter_infra",
+      "sources": [
+        "People Matters"
+      ],
+      "corroboration": 1,
+      "age_hours": 396.2,
+      "score": 4.675,
+      "summary": "Roundup: Amazon 2026 capex ~$220B; December launch of Ergo, Amazon's first internally developed open-weight model; Goldman Sachs estimate >$1T global AI-related investment in 2026; Google and Microsoft both pushing in-house chip strategies.",
+      "urls": [
+        "https://www.peoplematters.in/amp/article/ai-and-emerging-tech/big-techs-biggest-ai-bets-of-2026-who-invested-billions-and-where-did-the-money-go-53777"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c023",
+      "headline": "Cloud market share Q3 2026: Google Cloud gains as AWS loses ground",
+      "section_hint": "high_tech",
+      "sources": [
+        "CRN Asia / Synergy Research"
+      ],
+      "corroboration": 1,
+      "age_hours": 396.2,
+      "score": 4.675,
+      "summary": "Synergy Research Q3 2026: AWS 26% (down 3pp YoY), Azure 19%, Google Cloud 16% (up 3pp YoY); total cloud infra spend $168B in Q3; Anthropic and SpaceX crack into top 10 cloud customers.",
+      "urls": [
+        "https://www.crnasia.com/news-network/2026/cloud-market-share-q3-google-cloud-gains-as-aws-loses-ground-anthropic-and-spacex-crack-into-top-10"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c025",
+      "headline": "Foxconn's November 2026 revenue jumps 49% as AI demand holds up",
+      "section_hint": "manufacturing_ops",
+      "sources": [
+        "StockAnalysis"
+      ],
+      "corroboration": 1,
+      "age_hours": 396.2,
+      "score": 4.675,
+      "summary": "Foxconn Nov 2026 revenue NT$1,260.8B (~US$38B), record for the month, driven by cloud/networking products; Q4 ICT peak season framed as stronger YoY and QoQ; Dec sales consensus implies ~20% sequential dip.",
+      "urls": [
+        "https://stockanalysis.com/news/foxconn-november-2026-sales-ai-demand/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c039",
+      "headline": "Broadcom custom AI chips: four AI labs by 2027",
+      "section_hint": "semiconductors",
+      "sources": [
+        "Android Headlines"
+      ],
+      "corroboration": 1,
+      "age_hours": 396.2,
+      "score": 4.675,
+      "summary": "Broadcom shipped custom AI chips for 3 customers in 2026, expects 4 customers in 2027 as AI labs diversify away from Nvidia.",
+      "urls": [
+        "https://www.androidheadlines.com/2026/12/broadcom-custom-ai-chips-four-ai-labs-2027.html"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c041",
+      "headline": "IBM debuts Nighthawk r3 quantum processor",
+      "section_hint": "ai_emerging",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "corroboration": 1,
+      "age_hours": 876.2,
+      "score": 3.675,
+      "summary": "IBM's Nighthawk r3 designed for 10,000 quantum operations on 520 programmable qubits; r2 met 2026 roadmap milestones for circuit size and speed.",
+      "urls": [
+        "https://cointelegraph.com/news/ibm-leap-quantum-computers-nighthawk-loon-chips"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c001",
+      "headline": "US rare-earth/chip export control whiplash: China extends suspension of rare-earth tech controls to January 2027",
+      "section_hint": "supply_chain",
+      "sources": [
+        "SMM (Shanghai Metals Market)"
+      ],
+      "corroboration": 1,
+      "age_hours": 924.2,
+      "score": 3.575,
+      "summary": "China extends suspension of its Oct 2025 rare-earth mining/smelting/magnet-tech export controls until January 2027, amid an uneasy US-China truce that runs to Jan 10 2027.",
+      "urls": [
+        "https://news.metal.com/newscontent/CNTOCBN4QTSC2L3BEOVBYILPAZVOOIHVV6INVPY-china-extends-suspension-of-additional-rare-earth-export-controls-until-january-2027"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c005",
+      "headline": "Nvidia's biggest customers line up ASICs as Broadcom could win the custom-silicon battle",
+      "section_hint": "semiconductors",
+      "sources": [
+        "TechRadar"
+      ],
+      "corroboration": 1,
+      "age_hours": 1116.2,
+      "score": 3.175,
+      "summary": "Nvidia AI-accelerator share estimated ~81% even as hyperscalers ramp custom ASICs; OpenAI maintains Nvidia and AMD partnerships alongside Broadcom custom chip.",
+      "urls": [
+        "https://www.techradar.com/ai-platforms-assistants/chatgpt/nvidias-biggest-customers-are-lining-up-to-take-it-down-using-asics-and-broadcom-could-be-the-winner-of-that-battle"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c008",
+      "headline": "SEMI Global Policy Brief: US-China truce and rare earth pause run only to January 10",
+      "section_hint": "supply_chain",
+      "sources": [
+        "SEMI"
+      ],
+      "corroboration": 1,
+      "age_hours": 1116.2,
+      "score": 3.175,
+      "summary": "SEMI brief: Nov 15 'Pax Silica' San Francisco Declaration among US and nine partners defines sensitive technologies across the advanced-computing supply chain; truce/rare earth pause both expire Jan 10 2027.",
+      "urls": [
+        "https://www.semi.org/en/semi-global-policy-brief-nov-2026"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c014",
+      "headline": "Agility Robotics debuts on Nasdaq, first US legged-humanoid company to go public",
+      "section_hint": "ai_emerging",
+      "sources": [
+        "The Robot Report"
+      ],
+      "corroboration": 1,
+      "age_hours": 1116.2,
+      "score": 3.175,
+      "summary": "Agility Robotics IPO closed ~2% above its $11.49 opening price; China's top economic planner separately warned 150+ humanoid robot makers could flood the market and create a bubble.",
+      "urls": [
+        "https://www.therobotreport.com/category/robots-platforms/humanoids/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c030",
+      "headline": "Samsung to start construction on second Taylor, Texas fab",
+      "section_hint": "semiconductors",
+      "sources": [
+        "DIGITIMES"
+      ],
+      "corroboration": 1,
+      "age_hours": 1116.2,
+      "score": 3.175,
+      "summary": "Samsung targets November 2026 construction start on second Taylor fab; 2nm mass-production capability seen as critical to narrowing gap with TSMC.",
+      "urls": [
+        "https://www.digitimes.com/tag/fab/003584.html"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-17-c043",
+      "headline": "Analyzing TSMC's fab expansion roadmap",
+      "section_hint": "semiconductors",
+      "sources": [
+        "Tom's Hardware"
+      ],
+      "corroboration": 1,
+      "age_hours": 1116.2,
+      "score": 3.175,
+      "summary": "TSMC roughly doubled construction pace: building/converting ~9 fab phases a year; N2 ramp, CoWoS/SoIC packaging bottlenecks.",
+      "urls": [
+        "https://www.tomshardware.com/tech-industry/semiconductors/analyzing-tsmcs-fab-expansion-roadmap-multi-fab-n2-ramp-cowos-soic-and-uncorking-bottlenecks"
+      ]
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "2026-12-17-c020",
+      "headline": "Gemini 3 Flash reportedly launching Dec 17, becoming Gemini app default",
+      "section_hint": "ai_emerging",
+      "urls": [
+        "https://shellypalmer.com/?p=204277"
+      ],
+      "sources": [
+        "Shelly Palmer newsletter"
+      ],
+      "titles": [
+        "Gemini 3 Flash reportedly launching Dec 17, becoming Gemini app default"
+      ],
+      "published": "2026-12-17",
+      "age_hours": 12.2,
+      "summary": "Roundup item citing Gemini 3 Flash launch date of Dec 17 2026 and default-model status in the Gemini app; dating in this specific newsletter format has been unreliable in other items, so confidence is moderate pending Google's own confirmation.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.475
+    },
+    {
+      "cluster_id": "2026-12-17-c037",
+      "headline": "Veeam completes $1.725B acquisition of Securiti AI",
+      "section_hint": "companies_moves",
+      "urls": [
+        "https://aiweekly.co (Dec 16 2026 roundup)"
+      ],
+      "sources": [
+        "AI Weekly"
+      ],
+      "titles": [
+        "Veeam completes $1.725B acquisition of Securiti AI"
+      ],
+      "published": "2026-12-16",
+      "age_hours": 36.2,
+      "summary": "Veeam completes $1.725B acquisition of Securiti AI to build a data resilience and 'AI trust' governance platform.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.425
+    },
+    {
+      "cluster_id": "2026-12-17-c044",
+      "headline": "FCC to vote on 7 GHz auction proposal",
+      "section_hint": "comms_media",
+      "urls": [
+        "https://broadbandbreakfast.com/fcc-to-vote-on-7-ghz-auction-proposal/"
+      ],
+      "sources": [
+        "Broadband Breakfast"
+      ],
+      "titles": [
+        "FCC to vote on 7 GHz auction proposal"
+      ],
+      "published": "2026-12-16",
+      "age_hours": 36.2,
+      "summary": "FCC to consider at its Dec 17 2026 Open Meeting a Notice of Proposed Rulemaking to auction the newly designated 7125-7400 MHz band (275 MHz) for licensed commercial use, following NTIA's Dec 10 designation.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.425
+    },
+    {
+      "cluster_id": "2026-12-17-c018",
+      "headline": "Nvidia gives Amazon up to a year, Meta 90 days, to pay for chip deliveries",
+      "section_hint": "top_stories",
+      "urls": [
+        "https://t.me/s/techcrunchcom/80773 (Techmeme Dec 15 2026 roundup)"
+      ],
+      "sources": [
+        "Techmeme/TechCrunch"
+      ],
+      "titles": [
+        "Nvidia gives Amazon up to a year, Meta 90 days, to pay for chip deliveries"
+      ],
+      "published": "2026-12-15",
+      "age_hours": 60.2,
+      "summary": "Report that Nvidia extended payment terms to Amazon (up to a year) and Meta (90 days) for chip deliveries, raising questions about customer financing strain.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.375
+    },
+    {
+      "cluster_id": "2026-12-17-c027",
+      "headline": "Meta slips, Oracle surges: ORCL's AI outlook bearish for Meta",
+      "section_hint": "companies_moves",
+      "urls": [
+        "https://www.nasdaq.com/articles/meta-slips-oracle-surges-orcls-ai-outlook-bearish-meta"
+      ],
+      "sources": [
+        "Nasdaq.com"
+      ],
+      "titles": [
+        "Meta slips, Oracle surges: ORCL's AI outlook bearish for Meta"
+      ],
+      "published": "2026-12-15",
+      "age_hours": 60.2,
+      "summary": "Market reaction piece connecting Oracle earnings to broader AI-capex stock moves.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.375
+    },
+    {
+      "cluster_id": "2026-12-17-c046",
+      "headline": "NetBox Labs discloses $85M Series C",
+      "section_hint": "datacenter_infra",
+      "urls": [
+        "https://www.techmeme.com/261215/p10"
+      ],
+      "sources": [
+        "Techmeme"
+      ],
+      "titles": [
+        "NetBox Labs discloses $85M Series C"
+      ],
+      "published": "2026-12-15",
+      "age_hours": 60.2,
+      "summary": "Open-source data center network management provider NetBox Labs raises $85M Series C led by Lead Edge Capital.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.375
+    },
+    {
+      "cluster_id": "2026-12-17-c002",
+      "headline": "Oracle's Q2 Earnings Underscore Booming AI Compute Demand, Flag Heavy Capital Spending Ahead",
+      "section_hint": "companies_moves",
+      "urls": [
+        "https://nai500.com/blog/2026/12/oracles-q2-earnings-underscore-booming-ai-compute-demand-flag-heavy-capital-spending-ahead/"
+      ],
+      "sources": [
+        "NAI500"
+      ],
+      "titles": [
+        "Oracle's Q2 Earnings Underscore Booming AI Compute Demand, Flag Heavy Capital Spending Ahead"
+      ],
+      "published": "2026-12-14",
+      "age_hours": 84.2,
+      "summary": "Oracle targeting -$5B FCF by 2H FY27, hopes for positive FCF a year after that; Meta reportedly running 100,000+ Oracle GPUs for its Muse AI agent.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.325
+    },
+    {
+      "cluster_id": "2026-12-17-c012",
+      "headline": "Oracle's AI cloud tops $10 billion a quarter, but its backlog slips to $638 billion",
+      "section_hint": "companies_moves",
+      "urls": [
+        "https://investinglive.com/stocks/oracle-s-ai-cloud-tops-10-billion-a-quarter-but-its-backlog-slips-to-638-billion/"
+      ],
+      "sources": [
+        "InvestingLive"
+      ],
+      "titles": [
+        "Oracle's AI cloud tops $10 billion a quarter, but its backlog slips to $638 billion"
+      ],
+      "published": "2026-12-14",
+      "age_hours": 84.2,
+      "summary": "Oracle RPO at $638B, up $115B YoY per one reading but described as 'slipping' in another; revenue guidance raised to 'above $90B'.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.325
+    },
+    {
+      "cluster_id": "2026-12-17-c017",
+      "headline": "Oracle's cloud revenue jumps 80%, helping it to another solid earnings beat",
+      "section_hint": "companies_moves",
+      "urls": [
+        "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/"
+      ],
+      "sources": [
+        "SiliconANGLE"
+      ],
+      "titles": [
+        "Oracle's cloud revenue jumps 80%, helping it to another solid earnings beat"
+      ],
+      "published": "2026-12-14",
+      "age_hours": 84.2,
+      "summary": "Oracle fiscal Q2 FY27: revenue +38% to $22.1B, OCI revenue +146% to $10B, EPS $2.04 beat $1.89 consensus, $42B in new cloud contracts incl. Google and Meta.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.325
+    },
+    {
+      "cluster_id": "2026-12-17-c019",
+      "headline": "China vows measures after US tightens quantum and chip export controls",
+      "section_hint": "semiconductors",
+      "urls": [
+        "https://cryptobriefing.com/china-vows-measures-us-quantum-chip-export-controls/"
+      ],
+      "sources": [
+        "cryptobriefing.com"
+      ],
+      "titles": [
+        "China vows measures after US tightens quantum and chip export controls"
+      ],
+      "published": "2026-12-14",
+      "age_hours": 84.2,
+      "summary": "China's commerce ministry said Dec 14 2026 it will assess the new US controls and take necessary measures to safeguard its interests, urging Washington to reverse the rules.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.325
+    },
+    {
+      "cluster_id": "2026-12-17-c021",
+      "headline": "Oracle spends $30.8bn in a quarter and says it is fully funded to 2030",
+      "section_hint": "companies_moves",
+      "urls": [
+        "https://thenextweb.com/news/oracle-results-q2-cash-30-8bn-capex-abilene-microsoft-gpus"
+      ],
+      "sources": [
+        "TheNextWeb"
+      ],
+      "titles": [
+        "Oracle spends $30.8bn in a quarter and says it is fully funded to 2030"
+      ],
+      "published": "2026-12-14",
+      "age_hours": 84.2,
+      "summary": "Oracle capex $30.8B in the quarter; company says fully funded through 2030 despite free cash flow swinging to -$24.4B.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.325
+    },
+    {
+      "cluster_id": "2026-12-17-c022",
+      "headline": "Fears of an AI bubble burst have waned but not gone as 2027 nears",
+      "section_hint": "companies_moves",
+      "urls": [
+        "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "titles": [
+        "Fears of an AI bubble burst have waned but not gone as 2027 nears"
+      ],
+      "published": "2026-12-14",
+      "age_hours": 84.2,
+      "summary": "US stocks cheaper than start of 2026 but still expensive historically; bubble-burst fears easing but unresolved.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.325
+    },
+    {
+      "cluster_id": "2026-12-17-c036",
+      "headline": "UK regulator says no to Nexfibre-Substantial deal",
+      "section_hint": "comms_media",
+      "urls": [
+        "https://www.lightreading.com/regulatory-politics/eurobites-uk-regulator-says-no-to-nexfibre-substantial-deal"
+      ],
+      "sources": [
+        "Light Reading"
+      ],
+      "titles": [
+        "UK regulator says no to Nexfibre-Substantial deal"
+      ],
+      "published": "2026-12-14",
+      "age_hours": 84.2,
+      "summary": "UK competition regulator blocks the Nexfibre-Substantial fiber deal.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.325
+    },
+    {
+      "cluster_id": "2026-12-17-c007",
+      "headline": "China could restrict rare earth exports if US passes new chip controls, analyst warns",
+      "section_hint": "supply_chain",
+      "urls": [
+        "https://scmp.com/economy/china-economy/article/3378024/china-could-restrict-rare-earth-exports-if-us-passes-new-chip-controls-analyst"
+      ],
+      "sources": [
+        "South China Morning Post"
+      ],
+      "titles": [
+        "China could restrict rare earth exports if US passes new chip controls, analyst warns"
+      ],
+      "published": "2026-12-12",
+      "age_hours": 132.2,
+      "summary": "Analyst warning, days before the Dec 11 BIS rule took effect, that China could use rare-earth export leverage in response to further US chip controls.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.225
+    },
+    {
+      "cluster_id": "2026-12-17-c026",
+      "headline": "AI model release cadence accelerating toward weeks, not months",
+      "section_hint": "ai_emerging",
+      "urls": [
+        "https://cryptobriefing.com/ai-labs-release-models-in-weeks/"
+      ],
+      "sources": [
+        "cryptobriefing.com (via Axios)"
+      ],
+      "titles": [
+        "AI model release cadence accelerating toward weeks, not months"
+      ],
+      "published": "2026-12-12",
+      "age_hours": 132.2,
+      "summary": "Axios (Dec 12 2026): automated AI research is compressing frontier-model release gaps; Anthropic's flagship cadence reportedly shortened from ~46 to ~26 days across 2026, OpenAI's roughly flat at 46-51 days; much of the apparent speedup is repackaging at new price points rather than new capability.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.225
+    },
+    {
+      "cluster_id": "2026-12-17-c040",
+      "headline": "Analysis: Oracle's stumble hits AI sentiment",
+      "section_hint": "companies_moves",
+      "urls": [
+        "https://finance.yahoo.com/news/analysis-oracles-stumble-hits-ai-111303165.html"
+      ],
+      "sources": [
+        "Yahoo Finance/Reuters"
+      ],
+      "titles": [
+        "Analysis: Oracle's stumble hits AI sentiment"
+      ],
+      "published": "2026-12-12",
+      "age_hours": 132.2,
+      "summary": "Reuters analysis: AI trade took a bruising from back-to-back troubling updates from Oracle and Broadcom around Dec 12 2026.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.225
+    },
+    {
+      "cluster_id": "2026-12-17-c004",
+      "headline": "An official website of the United States government: Commerce revises license review policy",
+      "section_hint": "semiconductors",
+      "urls": [
+        "https://bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china"
+      ],
+      "sources": [
+        "US Bureau of Industry and Security"
+      ],
+      "titles": [
+        "An official website of the United States government: Commerce revises license review policy"
+      ],
+      "published": "2026-12-11",
+      "age_hours": 156.2,
+      "summary": "Primary-source BIS release on the Dec 2026 tightening of semiconductor and quantum export licensing to China.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.175
+    },
+    {
+      "cluster_id": "2026-12-17-c013",
+      "headline": "Is the AI market sell-off a buying opportunity or the start of something bigger?",
+      "section_hint": "companies_moves",
+      "urls": [
+        "https://www.thenationalnews.com/business/markets/2026/12/11/is-the-ai-market-sell-off-a-buying-opportunity-or-the-start-of-something-bigger"
+      ],
+      "sources": [
+        "The National"
+      ],
+      "titles": [
+        "Is the AI market sell-off a buying opportunity or the start of something bigger?"
+      ],
+      "published": "2026-12-11",
+      "age_hours": 156.2,
+      "summary": "Polymarket prices 9% odds of AI bubble bursting before year-end 2026, rising to 18% by June 30 2027.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.175
+    },
+    {
+      "cluster_id": "2026-12-17-c031",
+      "headline": "US tech layoffs hit 178,450 through November, up 16% YoY",
+      "section_hint": "companies_moves",
+      "urls": [
+        "https://www.channelinsider.com/channel-business/news-biggest-tech-layoffs-2026/"
+      ],
+      "sources": [
+        "Challenger, Gray & Christmas via Channel Insider"
+      ],
+      "titles": [
+        "US tech layoffs hit 178,450 through November, up 16% YoY"
+      ],
+      "published": "2026-12-11",
+      "age_hours": 156.2,
+      "summary": "Challenger Gray data reported Dec 11 2026: announced US tech job cuts total 178,450 through November, +16% YoY; 2026 cuts framed as AI/restructuring-driven rather than emergency cost-cutting.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.175
+    },
+    {
+      "cluster_id": "2026-12-17-c032",
+      "headline": "U.S. Export Controls and China: Advanced Semiconductors",
+      "section_hint": "semiconductors",
+      "urls": [
+        "https://www.everycrsreport.com/files/2026-12-11_R48642_0e835b076c79911bf65bdb7ddee154b5bac89a82.html"
+      ],
+      "sources": [
+        "Congressional Research Service"
+      ],
+      "titles": [
+        "U.S. Export Controls and China: Advanced Semiconductors"
+      ],
+      "published": "2026-12-11",
+      "age_hours": 156.2,
+      "summary": "CRS report updated Dec 11 2026 covering new BIS restrictions on quantum-computing equipment and advanced semiconductor technology to China, effective Dec 15 2026 with a 60-day comment period.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.175
+    },
+    {
+      "cluster_id": "2026-12-17-c000",
+      "headline": "Opinion: Hyperscaler capex will reach $1.4 trillion in 2027 per Charlie Bouckaert; Microsoft and Meta foot the bill",
+      "section_hint": "datacenter_infra",
+      "urls": [
+        "https://www.tikr.com/blog/hyperscaler-capex-1-4-trillion-2027-microsoft-meta-stock"
+      ],
+      "sources": [
+        "TIKR"
+      ],
+      "titles": [
+        "Opinion: Hyperscaler capex will reach $1.4 trillion in 2027 per Charlie Bouckaert; Microsoft and Meta foot the bill"
+      ],
+      "published": "2026-12-10",
+      "age_hours": 180.2,
+      "summary": "Commentary citing $1.4T 2027 hyperscaler capex estimate.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.125
+    },
+    {
+      "cluster_id": "2026-12-17-c003",
+      "headline": "Telecom Capex 2026: Operators Shift Billions from Coverage to Spectrum, Fiber and AI Networks",
+      "section_hint": "comms_media",
+      "urls": [
+        "https://telecomlead.com/telecom-equipment/telecom-capex-2026-operators-shift-billions-from-coverage-to-spectrum-fiber-and-ai-networks-127716"
+      ],
+      "sources": [
+        "TelecomLead"
+      ],
+      "titles": [
+        "Telecom Capex 2026: Operators Shift Billions from Coverage to Spectrum, Fiber and AI Networks"
+      ],
+      "published": "2026-12-10",
+      "age_hours": 180.2,
+      "summary": "Dell'Oro: global telecom capex down ~2% in 2026; spend rotating from coverage to spectrum/fiber/AI networks; AT&T's $23B EchoStar spectrum buy and $250B 5-yr network pledge; Deutsche Telekom ~€17B capex; NTT, China Mobile pivot to AI infra.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.125
+    },
+    {
+      "cluster_id": "2026-12-17-c015",
+      "headline": "Anthropic reportedly delays pretraining of next flagship model to January 2027",
+      "section_hint": "ai_emerging",
+      "urls": [
+        "https://techjacksolutions.com/ai-news/technology/?tag=epoch-ai-pending"
+      ],
+      "sources": [
+        "AI tracker (unverified)"
+      ],
+      "titles": [
+        "Anthropic reportedly delays pretraining of next flagship model to January 2027"
+      ],
+      "published": "2026-12-10",
+      "age_hours": 180.2,
+      "summary": "Unverified tracker claim that Anthropic delayed pretraining of its next flagship citing alignment/security review; treat as low-confidence pending primary-source confirmation.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.125
+    },
+    {
+      "cluster_id": "2026-12-17-c035",
+      "headline": "NTIA taps lower 7 GigaHertz band for licensed use",
+      "section_hint": "comms_media",
+      "urls": [
+        "https://broadbandbreakfast.com/ntia-taps-lower-7-gigahertz-band-for-licensed-use/"
+      ],
+      "sources": [
+        "Broadband Breakfast"
+      ],
+      "titles": [
+        "NTIA taps lower 7 GigaHertz band for licensed use"
+      ],
+      "published": "2026-12-10",
+      "age_hours": 180.2,
+      "summary": "NTIA designates 7125-7400 MHz for full-power commercial licensed use, a precursor to the FCC's Dec 17 NPRM vote.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.125
+    },
+    {
+      "cluster_id": "2026-12-17-c045",
+      "headline": "TF1 proposes the acquisition of M6",
+      "section_hint": "comms_media",
+      "urls": [
+        "https://senalnews.com/en/content/frances-new-merger-tf1-proposed-the-acquisition-of-m6"
+      ],
+      "sources": [
+        "Señal News"
+      ],
+      "titles": [
+        "TF1 proposes the acquisition of M6"
+      ],
+      "published": "2026-12-10",
+      "age_hours": 180.2,
+      "summary": "France's TF1 proposes acquiring rival broadcaster M6; combined entity would build a free streaming service spanning 60,000+ hours of content.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.125
+    },
+    {
+      "cluster_id": "2026-12-17-c016",
+      "headline": "Viasat and Space42 formally establish Equatys, name Viasat prime contractor",
+      "section_hint": "comms_media",
+      "urls": [
+        "https://www.satellitetoday.com/connectivity/2026/12/09/viasat-and-space42-formally-establish-equatys-name-viasat-prime-contractor/"
+      ],
+      "sources": [
+        "Satellite Today"
+      ],
+      "titles": [
+        "Viasat and Space42 formally establish Equatys, name Viasat prime contractor"
+      ],
+      "published": "2026-12-09",
+      "age_hours": 204.2,
+      "summary": "Space42/Viasat incorporate Equatys direct-to-device JV in Ireland; Viasat awarded contract for 160 satellites worth up to $2.6B; commercial service targeted end of 2029.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.075
+    },
+    {
+      "cluster_id": "2026-12-17-c024",
+      "headline": "Stifel projects hyperscaler capex will hit $1.1 trillion in 2027",
+      "section_hint": "datacenter_infra",
+      "urls": [
+        "https://cryptobriefing.com/stifel-hyperscaler-capex-1-1-trillion-2027/"
+      ],
+      "sources": [
+        "cryptobriefing.com"
+      ],
+      "titles": [
+        "Stifel projects hyperscaler capex will hit $1.1 trillion in 2027"
+      ],
+      "published": "2026-12-09",
+      "age_hours": 204.2,
+      "summary": "Stifel forecast for combined hyperscaler capex in 2027.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.075
+    },
+    {
+      "cluster_id": "2026-12-17-c034",
+      "headline": "JPMorgan sees big tech capex up 58% to $1.27T in 2027",
+      "section_hint": "datacenter_infra",
+      "urls": [
+        "https://fourweekmba.com/ai-jpmorgan-sees-big-tech-capex-up-58-to-1-27t-in-2027/"
+      ],
+      "sources": [
+        "FourWeekMBA"
+      ],
+      "titles": [
+        "JPMorgan sees big tech capex up 58% to $1.27T in 2027"
+      ],
+      "published": "2026-12-09",
+      "age_hours": 204.2,
+      "summary": "JPMorgan: combined cash capex at Alphabet, Amazon, Meta, Microsoft, Oracle up 58% YoY to $1.27T in 2027.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.075
+    },
+    {
+      "cluster_id": "2026-12-17-c038",
+      "headline": "S&P Global 2027 hyperscaler capex projections",
+      "section_hint": "datacenter_infra",
+      "urls": [
+        "https://www.mitrade.com/insights/news/live-news/article-8-2305837-20261209"
+      ],
+      "sources": [
+        "Mitrade"
+      ],
+      "titles": [
+        "S&P Global 2027 hyperscaler capex projections"
+      ],
+      "published": "2026-12-09",
+      "age_hours": 204.2,
+      "summary": "S&P Global projects 2027 capex: Alphabet $357B, Amazon $319.1B, Meta $164B; only Microsoft modeled with positive FCF in 2027.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.075
+    },
+    {
+      "cluster_id": "2026-12-17-c006",
+      "headline": "SpaceX is buying its way into wireless; carriers say few will pay for satellite service",
+      "section_hint": "comms_media",
+      "urls": [
+        "https://satnews.com/2026/12/08/spacex-is-buying-its-way-into-wireless-carriers-say-few-will-pay-for-satellite-service/"
+      ],
+      "sources": [
+        "SatNews"
+      ],
+      "titles": [
+        "SpaceX is buying its way into wireless; carriers say few will pay for satellite service"
+      ],
+      "published": "2026-12-08",
+      "age_hours": 228.2,
+      "summary": "Musk says SpaceX will launch 2nd-gen direct-to-cell satellites next year using 800MHz spectrum for better indoor coverage.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.025
+    },
+    {
+      "cluster_id": "2026-12-17-c011",
+      "headline": "Moody's hyperscaler capex forecasts marked up by $85bn to close in on $1trn by 2027",
+      "section_hint": "datacenter_infra",
+      "urls": [
+        "https://www.datacenterdynamics.com/en/news/moodys-hyperscaler-capex-forecasts-marked-up-by-85bn-to-close-in-on-1trn-by-2027/"
+      ],
+      "sources": [
+        "Data Center Dynamics"
+      ],
+      "titles": [
+        "Moody's hyperscaler capex forecasts marked up by $85bn to close in on $1trn by 2027"
+      ],
+      "published": "2026-12-08",
+      "age_hours": 228.2,
+      "summary": "Moody's raises 2027 hyperscaler capex forecast across five hyperscalers plus CoreWeave toward $1 trillion.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.025
+    },
+    {
+      "cluster_id": "2026-12-17-c028",
+      "headline": "Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum",
+      "section_hint": "comms_media",
+      "urls": [
+        "https://www.lightreading.com/fttx/verizon-splashes-6-5b-on-fidium-and-1-5b-on-array-spectrum"
+      ],
+      "sources": [
+        "Light Reading"
+      ],
+      "titles": [
+        "Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum"
+      ],
+      "published": "2026-12-07",
+      "age_hours": 252.2,
+      "summary": "Verizon buys Fidium Fiber for $6.5B (2M fiber premises) and Array Digital Infrastructure midband spectrum for $1.5B.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.975
+    },
+    {
+      "cluster_id": "2026-12-17-c042",
+      "headline": "Verizon acquiring Fidium broadband ISP",
+      "section_hint": "comms_media",
+      "urls": [
+        "https://thedesk.net/2026/12/verizon-acquiring-fidium-broadband-isp/"
+      ],
+      "sources": [
+        "TheDesk.net"
+      ],
+      "titles": [
+        "Verizon acquiring Fidium broadband ISP"
+      ],
+      "published": "2026-12-07",
+      "age_hours": 252.2,
+      "summary": "Corroborating coverage of the Verizon-Fidium acquisition.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.975
+    },
+    {
+      "cluster_id": "2026-12-17-c033",
+      "headline": "TSMC to invest another $100B in US chip infrastructure",
+      "section_hint": "semiconductors",
+      "urls": [
+        "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/"
+      ],
+      "sources": [
+        "SiliconANGLE"
+      ],
+      "titles": [
+        "TSMC to invest another $100B in US chip infrastructure"
+      ],
+      "published": "2026-12-04",
+      "age_hours": 324.2,
+      "summary": "TSMC announces additional $100B commitment to US operations; groundbreaking at fifth Phoenix, Arizona plant phase also dated Dec 4 2026.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.825
+    },
+    {
+      "cluster_id": "2026-12-17-c009",
+      "headline": "Quantinuum's 98-qubit Helios runs fault-tolerant computation with Nvidia GPU assist",
+      "section_hint": "ai_emerging",
+      "urls": [
+        "https://gcn.com/logical-qubits-chilled-processor-finished-calculation/23718/"
+      ],
+      "sources": [
+        "GCN"
+      ],
+      "titles": [
+        "Quantinuum's 98-qubit Helios runs fault-tolerant computation with Nvidia GPU assist"
+      ],
+      "published": "2026-12-03",
+      "age_hours": 348.2,
+      "summary": "Quantinuum (Dec 2 2026) reports Helios processor completed a fault-tolerant computation using an error-correcting code encoding 8 logical qubits in 30 physical qubits, with Nvidia GPU assistance; described as a milestone, not a finish line.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.775
+    },
+    {
+      "cluster_id": "2026-12-17-c029",
+      "headline": "Telecom Argentina-TMA merger approved, integration begins",
+      "section_hint": "comms_media",
+      "urls": [
+        "https://developingtelecoms.com (via search)"
+      ],
+      "sources": [
+        "Developing Telecoms"
+      ],
+      "titles": [
+        "Telecom Argentina-TMA merger approved, integration begins"
+      ],
+      "published": "2026-12-02",
+      "age_hours": 372.2,
+      "summary": "Telecom Argentina and TMA merger approved; integration began Dec 1 2026, operating under the Telecom Argentina brand.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.725
+    },
+    {
+      "cluster_id": "2026-12-17-c010",
+      "headline": "Big tech's AI bets: Amazon ~$220B 2026 capex, December launch of Ergo open-weight model",
+      "section_hint": "datacenter_infra",
+      "urls": [
+        "https://www.peoplematters.in/amp/article/ai-and-emerging-tech/big-techs-biggest-ai-bets-of-2026-who-invested-billions-and-where-did-the-money-go-53777"
+      ],
+      "sources": [
+        "People Matters"
+      ],
+      "titles": [
+        "Big tech's AI bets: Amazon ~$220B 2026 capex, December launch of Ergo open-weight model"
+      ],
+      "published": "2026-12-01",
+      "age_hours": 396.2,
+      "summary": "Roundup: Amazon 2026 capex ~$220B; December launch of Ergo, Amazon's first internally developed open-weight model; Goldman Sachs estimate >$1T global AI-related investment in 2026; Google and Microsoft both pushing in-house chip strategies.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.675
+    },
+    {
+      "cluster_id": "2026-12-17-c023",
+      "headline": "Cloud market share Q3 2026: Google Cloud gains as AWS loses ground",
+      "section_hint": "high_tech",
+      "urls": [
+        "https://www.crnasia.com/news-network/2026/cloud-market-share-q3-google-cloud-gains-as-aws-loses-ground-anthropic-and-spacex-crack-into-top-10"
+      ],
+      "sources": [
+        "CRN Asia / Synergy Research"
+      ],
+      "titles": [
+        "Cloud market share Q3 2026: Google Cloud gains as AWS loses ground"
+      ],
+      "published": "2026-12-01",
+      "age_hours": 396.2,
+      "summary": "Synergy Research Q3 2026: AWS 26% (down 3pp YoY), Azure 19%, Google Cloud 16% (up 3pp YoY); total cloud infra spend $168B in Q3; Anthropic and SpaceX crack into top 10 cloud customers.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.675
+    },
+    {
+      "cluster_id": "2026-12-17-c025",
+      "headline": "Foxconn's November 2026 revenue jumps 49% as AI demand holds up",
+      "section_hint": "manufacturing_ops",
+      "urls": [
+        "https://stockanalysis.com/news/foxconn-november-2026-sales-ai-demand/"
+      ],
+      "sources": [
+        "StockAnalysis"
+      ],
+      "titles": [
+        "Foxconn's November 2026 revenue jumps 49% as AI demand holds up"
+      ],
+      "published": "2026-12-01",
+      "age_hours": 396.2,
+      "summary": "Foxconn Nov 2026 revenue NT$1,260.8B (~US$38B), record for the month, driven by cloud/networking products; Q4 ICT peak season framed as stronger YoY and QoQ; Dec sales consensus implies ~20% sequential dip.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.675
+    },
+    {
+      "cluster_id": "2026-12-17-c039",
+      "headline": "Broadcom custom AI chips: four AI labs by 2027",
+      "section_hint": "semiconductors",
+      "urls": [
+        "https://www.androidheadlines.com/2026/12/broadcom-custom-ai-chips-four-ai-labs-2027.html"
+      ],
+      "sources": [
+        "Android Headlines"
+      ],
+      "titles": [
+        "Broadcom custom AI chips: four AI labs by 2027"
+      ],
+      "published": "2026-12-01",
+      "age_hours": 396.2,
+      "summary": "Broadcom shipped custom AI chips for 3 customers in 2026, expects 4 customers in 2027 as AI labs diversify away from Nvidia.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.675
+    },
+    {
+      "cluster_id": "2026-12-17-c047",
+      "headline": "Wireless Roundup December 2026",
+      "section_hint": "comms_media",
+      "urls": [
+        "https://www.wiley.law/newsletter-Wireless-Roundup-December-2026"
+      ],
+      "sources": [
+        "Wiley Law"
+      ],
+      "titles": [
+        "Wireless Roundup December 2026"
+      ],
+      "published": "2026-12-01",
+      "age_hours": 396.2,
+      "summary": "New FCC rules to combat SIM-swap fraud take effect Dec 17 2026; port-out fraud rules take effect Dec 18 2026.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.675
+    },
+    {
+      "cluster_id": "2026-12-17-c041",
+      "headline": "IBM debuts Nighthawk r3 quantum processor",
+      "section_hint": "ai_emerging",
+      "urls": [
+        "https://cointelegraph.com/news/ibm-leap-quantum-computers-nighthawk-loon-chips"
+      ],
+      "sources": [
+        "Cointelegraph"
+      ],
+      "titles": [
+        "IBM debuts Nighthawk r3 quantum processor"
+      ],
+      "published": "2026-11-11",
+      "age_hours": 876.2,
+      "summary": "IBM's Nighthawk r3 designed for 10,000 quantum operations on 520 programmable qubits; r2 met 2026 roadmap milestones for circuit size and speed.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.675
+    },
+    {
+      "cluster_id": "2026-12-17-c001",
+      "headline": "US rare-earth/chip export control whiplash: China extends suspension of rare-earth tech controls to January 2027",
+      "section_hint": "supply_chain",
+      "urls": [
+        "https://news.metal.com/newscontent/CNTOCBN4QTSC2L3BEOVBYILPAZVOOIHVV6INVPY-china-extends-suspension-of-additional-rare-earth-export-controls-until-january-2027"
+      ],
+      "sources": [
+        "SMM (Shanghai Metals Market)"
+      ],
+      "titles": [
+        "US rare-earth/chip export control whiplash: China extends suspension of rare-earth tech controls to January 2027"
+      ],
+      "published": "2026-11-09",
+      "age_hours": 924.2,
+      "summary": "China extends suspension of its Oct 2025 rare-earth mining/smelting/magnet-tech export controls until January 2027, amid an uneasy US-China truce that runs to Jan 10 2027.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.575
+    },
+    {
+      "cluster_id": "2026-12-17-c005",
+      "headline": "Nvidia's biggest customers line up ASICs as Broadcom could win the custom-silicon battle",
+      "section_hint": "semiconductors",
+      "urls": [
+        "https://www.techradar.com/ai-platforms-assistants/chatgpt/nvidias-biggest-customers-are-lining-up-to-take-it-down-using-asics-and-broadcom-could-be-the-winner-of-that-battle"
+      ],
+      "sources": [
+        "TechRadar"
+      ],
+      "titles": [
+        "Nvidia's biggest customers line up ASICs as Broadcom could win the custom-silicon battle"
+      ],
+      "published": "2026-11-01",
+      "age_hours": 1116.2,
+      "summary": "Nvidia AI-accelerator share estimated ~81% even as hyperscalers ramp custom ASICs; OpenAI maintains Nvidia and AMD partnerships alongside Broadcom custom chip.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.175
+    },
+    {
+      "cluster_id": "2026-12-17-c008",
+      "headline": "SEMI Global Policy Brief: US-China truce and rare earth pause run only to January 10",
+      "section_hint": "supply_chain",
+      "urls": [
+        "https://www.semi.org/en/semi-global-policy-brief-nov-2026"
+      ],
+      "sources": [
+        "SEMI"
+      ],
+      "titles": [
+        "SEMI Global Policy Brief: US-China truce and rare earth pause run only to January 10"
+      ],
+      "published": "2026-11-01",
+      "age_hours": 1116.2,
+      "summary": "SEMI brief: Nov 15 'Pax Silica' San Francisco Declaration among US and nine partners defines sensitive technologies across the advanced-computing supply chain; truce/rare earth pause both expire Jan 10 2027.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.175
+    },
+    {
+      "cluster_id": "2026-12-17-c014",
+      "headline": "Agility Robotics debuts on Nasdaq, first US legged-humanoid company to go public",
+      "section_hint": "ai_emerging",
+      "urls": [
+        "https://www.therobotreport.com/category/robots-platforms/humanoids/"
+      ],
+      "sources": [
+        "The Robot Report"
+      ],
+      "titles": [
+        "Agility Robotics debuts on Nasdaq, first US legged-humanoid company to go public"
+      ],
+      "published": "2026-11-01",
+      "age_hours": 1116.2,
+      "summary": "Agility Robotics IPO closed ~2% above its $11.49 opening price; China's top economic planner separately warned 150+ humanoid robot makers could flood the market and create a bubble.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.175
+    },
+    {
+      "cluster_id": "2026-12-17-c030",
+      "headline": "Samsung to start construction on second Taylor, Texas fab",
+      "section_hint": "semiconductors",
+      "urls": [
+        "https://www.digitimes.com/tag/fab/003584.html"
+      ],
+      "sources": [
+        "DIGITIMES"
+      ],
+      "titles": [
+        "Samsung to start construction on second Taylor, Texas fab"
+      ],
+      "published": "2026-11-01",
+      "age_hours": 1116.2,
+      "summary": "Samsung targets November 2026 construction start on second Taylor fab; 2nm mass-production capability seen as critical to narrowing gap with TSMC.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.175
+    },
+    {
+      "cluster_id": "2026-12-17-c043",
+      "headline": "Analyzing TSMC's fab expansion roadmap",
+      "section_hint": "semiconductors",
+      "urls": [
+        "https://www.tomshardware.com/tech-industry/semiconductors/analyzing-tsmcs-fab-expansion-roadmap-multi-fab-n2-ramp-cowos-soic-and-uncorking-bottlenecks"
+      ],
+      "sources": [
+        "Tom's Hardware"
+      ],
+      "titles": [
+        "Analyzing TSMC's fab expansion roadmap"
+      ],
+      "published": "2026-11-01",
+      "age_hours": 1116.2,
+      "summary": "TSMC roughly doubled construction pace: building/converting ~9 fab phases a year; N2 ramp, CoWoS/SoIC packaging bottlenecks.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.175
+    }
+  ]
+}
