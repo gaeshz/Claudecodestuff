@@ -1,0 +1,758 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T12:09:26.816505+00:00",
+  "params": {
+    "similarity": 82,
+    "max_age_days": 10,
+    "limit": 70,
+    "per_section": 10
+  },
+  "counts": {
+    "input_items": 41,
+    "kept_items": 30,
+    "clusters": 29,
+    "shortlist": 10,
+    "dropped_already_seen": 0,
+    "dropped_too_old": 11,
+    "multi_source_clusters": 1
+  },
+  "shortlist": [
+    {
+      "cluster_id": "2026-12-18-c003",
+      "headline": "Google says it will let schools using its search tool opt out of AI following a $1B settlement",
+      "section_hint": null,
+      "sources": [
+        "Chalkbeat",
+        "OPB/AP"
+      ],
+      "corroboration": 2,
+      "age_hours": 60.2,
+      "score": 7.248,
+      "summary": "Google agreed to a $1B settlement with the FTC over building AI into Search for children without an opt-out; the largest-ever penalty under COPPA. Schools can now pick an AI-free Search version; Gemini can be disabled by parents. LA, NYC, Chicago, Boston districts had already blocked Google AI.",
+      "urls": [
+        "https://www.chalkbeat.org/2026/12/16/google-settles-ftc-probe-lets-schools-opt-out-of-ai-search/",
+        "https://opb.org/article/2026/12/16/google-says-it-will-let-schools-using-its-search-tool-opt-out-of-ai-following-a-dollar1b-settlement"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-18-c011",
+      "headline": "4 US states sue American and Chinese AI firms over 'abnormally dangerous' activity",
+      "section_hint": null,
+      "sources": [
+        "South China Morning Post"
+      ],
+      "corroboration": 1,
+      "age_hours": 60.2,
+      "score": 4.748,
+      "summary": "New Mexico, Rhode Island, Kentucky, New Hampshire sued OpenAI, Anthropic, Google, Meta plus Chinese firms (Alibaba, DeepSeek) in US District Court, Rhode Island, arguing frontier AI development is an abnormally-dangerous activity. Seeking injunction, not damages, requiring independent safety oversight and barring recursive self-improvement.",
+      "urls": [
+        "https://www.scmp.com/tech/big-tech/article/3378375/us-states-sue-chinese-and-american-ai-firms-over-abnormally-dangerous-activity"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-18-c014",
+      "headline": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+      "section_hint": null,
+      "sources": [
+        "OPB/AP"
+      ],
+      "corroboration": 1,
+      "age_hours": 60.2,
+      "score": 4.748,
+      "summary": "Part of a broader trend after Florida's Sept 28 emergency injunction motion against OpenAI and California's narrower suit; legal experts skeptical the injunction is granted ('asking for the moon').",
+      "urls": [
+        "https://opb.org/article/2026/12/16/states-sue-openai-meta-anthropic-and-chinese-ai-firms-over-safety"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-18-c021",
+      "headline": "Apple commits $8.5B to buy modem memory from Micron's Virginia plant",
+      "section_hint": null,
+      "sources": [
+        "StockAnalysis/9to5Mac"
+      ],
+      "corroboration": 1,
+      "age_hours": 60.2,
+      "score": 4.748,
+      "summary": "Apple and Micron announced $8.5B in purchase commitments for LPDDR5X DRAM (1-alpha process) made in Manassas, Virginia for Apple's in-house 5G modems - first LPDDR5X made in the US. Micron investing $1B+ to expand capacity (total VA investment $3.5B+, 3,100+ jobs). Production starts 2028; covers modem memory only, not main device memory still in shortage. Part of Apple's $600B US manufacturing commitment.",
+      "urls": [
+        "https://stockanalysis.com/news/apple-micron-modem-memory-virginia/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-18-c006",
+      "headline": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+      "section_hint": null,
+      "sources": [
+        "Business Day"
+      ],
+      "corroboration": 1,
+      "age_hours": 84.2,
+      "score": 4.447,
+      "summary": "Confirms interim measures in place; Meta argues the WhatsApp Business API isn't a key AI-agent distribution channel.",
+      "urls": [
+        "https://www.businessday.co.za/news/2026-12-15-british-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-18-c009",
+      "headline": "French competition authority fines Meta EUR275 million over ad-verification access",
+      "section_hint": null,
+      "sources": [
+        "TheNextWeb"
+      ],
+      "corroboration": 1,
+      "age_hours": 84.2,
+      "score": 4.447,
+      "summary": "Autorite de la concurrence fined Meta EUR275m for denying French ad-verification firm Adloox (now P39 France) access to its verification partnerships 2016-2022, even after revising criteria post a 2023 provisional order. Meta holds ~60% of the EUR4.2bn French social-ad market; authority called the conduct 'particularly serious' and deliberate.",
+      "urls": [
+        "https://thenextweb.com/news/meta-275m-fine-france-ad-verification"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-18-c004",
+      "headline": "UK CMA opens antitrust probe into Meta over WhatsApp AI agent blocks, orders interim access",
+      "section_hint": null,
+      "sources": [
+        "Mobile World Live"
+      ],
+      "corroboration": 1,
+      "age_hours": 108.2,
+      "score": 4.147,
+      "summary": "CMA opened a Competition Act investigation Dec 9 into whether Meta is abusing dominance by blocking third-party AI agents on WhatsApp after launching its own Muse agent there Nov 23 with reversed access for rivals. Interim order (5 days later) requires Meta to allow third-party agents via the WhatsApp Business API. Mirrors a February EU Commission action on the same conduct.",
+      "urls": [
+        "https://www.mobileworldlive.com/meta/cma-moves-to-stop-meta-from-blocking-rival-ai/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-18-c008",
+      "headline": "GSMA sees direct-to-device spectrum compromise ahead of WRC-27 following Bogota talks",
+      "section_hint": null,
+      "sources": [
+        "SatNews"
+      ],
+      "corroboration": 1,
+      "age_hours": 156.2,
+      "score": 3.548,
+      "summary": "CITEL reached consensus on direct-to-device (satellite-to-phone) spectrum positions in Bogota, removing a regional obstacle previously seen as insurmountable ahead of the 2027 World Radiocommunication Conference. Builds on FCC's Oct 29-30 proposals to modernize D2D rules and auction 1675-1695/2020-2025 MHz with co-primary MSS use.",
+      "urls": [
+        "https://satnews.com/2026/12/12/gsma-sees-direct-to-device-spectrum-compromise-ahead-of-wrc-27-following-bogota-talks/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-18-c019",
+      "headline": "China vows measures after US tightens quantum and chip export controls",
+      "section_hint": null,
+      "sources": [
+        "Crypto Briefing"
+      ],
+      "corroboration": 1,
+      "age_hours": 180.2,
+      "score": 3.248,
+      "summary": "BIS unveiled new export controls on quantum and semiconductor tech Dec 11, effective Dec 15 (not a blanket ban). China's commerce ministry says it will assess and take necessary measures; Beijing urges reversal.",
+      "urls": [
+        "https://cryptobriefing.com/china-vows-measures-us-quantum-chip-export-controls/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-18-c023",
+      "headline": "U.S. Export Controls and China: Advanced Semiconductors (CRS update)",
+      "section_hint": null,
+      "sources": [
+        "Congressional Research Service"
+      ],
+      "corroboration": 1,
+      "age_hours": 180.2,
+      "score": 3.248,
+      "summary": "Updated CRS report on the evolving chip export-control regime; context for the Dec 11 BIS quantum/semiconductor rule and ongoing Section 232 tariff framework.",
+      "urls": [
+        "https://www.everycrsreport.com/files/2026-12-11_R48642_0e835b076c79911bf65bdb7ddee154b5bac89a82.html"
+      ]
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "2026-12-18-c003",
+      "headline": "Google says it will let schools using its search tool opt out of AI following a $1B settlement",
+      "section_hint": null,
+      "urls": [
+        "https://www.chalkbeat.org/2026/12/16/google-settles-ftc-probe-lets-schools-opt-out-of-ai-search/",
+        "https://opb.org/article/2026/12/16/google-says-it-will-let-schools-using-its-search-tool-opt-out-of-ai-following-a-dollar1b-settlement"
+      ],
+      "sources": [
+        "Chalkbeat",
+        "OPB/AP"
+      ],
+      "titles": [
+        "Google says it will let schools using its search tool opt out of AI following a $1B settlement",
+        "Google says it will let schools opt out of AI (companion coverage)"
+      ],
+      "published": "2026-12-16",
+      "age_hours": 60.2,
+      "summary": "Google agreed to a $1B settlement with the FTC over building AI into Search for children without an opt-out; the largest-ever penalty under COPPA. Schools can now pick an AI-free Search version; Gemini can be disabled by parents. LA, NYC, Chicago, Boston districts had already blocked Google AI.",
+      "corroboration": 2,
+      "cluster_size": 2,
+      "score": 7.248
+    },
+    {
+      "cluster_id": "2026-12-18-c011",
+      "headline": "4 US states sue American and Chinese AI firms over 'abnormally dangerous' activity",
+      "section_hint": null,
+      "urls": [
+        "https://www.scmp.com/tech/big-tech/article/3378375/us-states-sue-chinese-and-american-ai-firms-over-abnormally-dangerous-activity"
+      ],
+      "sources": [
+        "South China Morning Post"
+      ],
+      "titles": [
+        "4 US states sue American and Chinese AI firms over 'abnormally dangerous' activity"
+      ],
+      "published": "2026-12-16",
+      "age_hours": 60.2,
+      "summary": "New Mexico, Rhode Island, Kentucky, New Hampshire sued OpenAI, Anthropic, Google, Meta plus Chinese firms (Alibaba, DeepSeek) in US District Court, Rhode Island, arguing frontier AI development is an abnormally-dangerous activity. Seeking injunction, not damages, requiring independent safety oversight and barring recursive self-improvement.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.748
+    },
+    {
+      "cluster_id": "2026-12-18-c014",
+      "headline": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+      "section_hint": null,
+      "urls": [
+        "https://opb.org/article/2026/12/16/states-sue-openai-meta-anthropic-and-chinese-ai-firms-over-safety"
+      ],
+      "sources": [
+        "OPB/AP"
+      ],
+      "titles": [
+        "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks"
+      ],
+      "published": "2026-12-16",
+      "age_hours": 60.2,
+      "summary": "Part of a broader trend after Florida's Sept 28 emergency injunction motion against OpenAI and California's narrower suit; legal experts skeptical the injunction is granted ('asking for the moon').",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.748
+    },
+    {
+      "cluster_id": "2026-12-18-c021",
+      "headline": "Apple commits $8.5B to buy modem memory from Micron's Virginia plant",
+      "section_hint": null,
+      "urls": [
+        "https://stockanalysis.com/news/apple-micron-modem-memory-virginia/"
+      ],
+      "sources": [
+        "StockAnalysis/9to5Mac"
+      ],
+      "titles": [
+        "Apple commits $8.5B to buy modem memory from Micron's Virginia plant"
+      ],
+      "published": "2026-12-16",
+      "age_hours": 60.2,
+      "summary": "Apple and Micron announced $8.5B in purchase commitments for LPDDR5X DRAM (1-alpha process) made in Manassas, Virginia for Apple's in-house 5G modems - first LPDDR5X made in the US. Micron investing $1B+ to expand capacity (total VA investment $3.5B+, 3,100+ jobs). Production starts 2028; covers modem memory only, not main device memory still in shortage. Part of Apple's $600B US manufacturing commitment.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.748
+    },
+    {
+      "cluster_id": "2026-12-18-c006",
+      "headline": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+      "section_hint": null,
+      "urls": [
+        "https://www.businessday.co.za/news/2026-12-15-british-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp/"
+      ],
+      "sources": [
+        "Business Day"
+      ],
+      "titles": [
+        "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp"
+      ],
+      "published": "2026-12-15",
+      "age_hours": 84.2,
+      "summary": "Confirms interim measures in place; Meta argues the WhatsApp Business API isn't a key AI-agent distribution channel.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.447
+    },
+    {
+      "cluster_id": "2026-12-18-c009",
+      "headline": "French competition authority fines Meta EUR275 million over ad-verification access",
+      "section_hint": null,
+      "urls": [
+        "https://thenextweb.com/news/meta-275m-fine-france-ad-verification"
+      ],
+      "sources": [
+        "TheNextWeb"
+      ],
+      "titles": [
+        "French competition authority fines Meta EUR275 million over ad-verification access"
+      ],
+      "published": "2026-12-15",
+      "age_hours": 84.2,
+      "summary": "Autorite de la concurrence fined Meta EUR275m for denying French ad-verification firm Adloox (now P39 France) access to its verification partnerships 2016-2022, even after revising criteria post a 2023 provisional order. Meta holds ~60% of the EUR4.2bn French social-ad market; authority called the conduct 'particularly serious' and deliberate.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.447
+    },
+    {
+      "cluster_id": "2026-12-18-c004",
+      "headline": "UK CMA opens antitrust probe into Meta over WhatsApp AI agent blocks, orders interim access",
+      "section_hint": null,
+      "urls": [
+        "https://www.mobileworldlive.com/meta/cma-moves-to-stop-meta-from-blocking-rival-ai/"
+      ],
+      "sources": [
+        "Mobile World Live"
+      ],
+      "titles": [
+        "UK CMA opens antitrust probe into Meta over WhatsApp AI agent blocks, orders interim access"
+      ],
+      "published": "2026-12-14",
+      "age_hours": 108.2,
+      "summary": "CMA opened a Competition Act investigation Dec 9 into whether Meta is abusing dominance by blocking third-party AI agents on WhatsApp after launching its own Muse agent there Nov 23 with reversed access for rivals. Interim order (5 days later) requires Meta to allow third-party agents via the WhatsApp Business API. Mirrors a February EU Commission action on the same conduct.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.147
+    },
+    {
+      "cluster_id": "2026-12-18-c008",
+      "headline": "GSMA sees direct-to-device spectrum compromise ahead of WRC-27 following Bogota talks",
+      "section_hint": null,
+      "urls": [
+        "https://satnews.com/2026/12/12/gsma-sees-direct-to-device-spectrum-compromise-ahead-of-wrc-27-following-bogota-talks/"
+      ],
+      "sources": [
+        "SatNews"
+      ],
+      "titles": [
+        "GSMA sees direct-to-device spectrum compromise ahead of WRC-27 following Bogota talks"
+      ],
+      "published": "2026-12-12",
+      "age_hours": 156.2,
+      "summary": "CITEL reached consensus on direct-to-device (satellite-to-phone) spectrum positions in Bogota, removing a regional obstacle previously seen as insurmountable ahead of the 2027 World Radiocommunication Conference. Builds on FCC's Oct 29-30 proposals to modernize D2D rules and auction 1675-1695/2020-2025 MHz with co-primary MSS use.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.548
+    },
+    {
+      "cluster_id": "2026-12-18-c019",
+      "headline": "China vows measures after US tightens quantum and chip export controls",
+      "section_hint": null,
+      "urls": [
+        "https://cryptobriefing.com/china-vows-measures-us-quantum-chip-export-controls/"
+      ],
+      "sources": [
+        "Crypto Briefing"
+      ],
+      "titles": [
+        "China vows measures after US tightens quantum and chip export controls"
+      ],
+      "published": "2026-12-11",
+      "age_hours": 180.2,
+      "summary": "BIS unveiled new export controls on quantum and semiconductor tech Dec 11, effective Dec 15 (not a blanket ban). China's commerce ministry says it will assess and take necessary measures; Beijing urges reversal.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.248
+    },
+    {
+      "cluster_id": "2026-12-18-c023",
+      "headline": "U.S. Export Controls and China: Advanced Semiconductors (CRS update)",
+      "section_hint": null,
+      "urls": [
+        "https://www.everycrsreport.com/files/2026-12-11_R48642_0e835b076c79911bf65bdb7ddee154b5bac89a82.html"
+      ],
+      "sources": [
+        "Congressional Research Service"
+      ],
+      "titles": [
+        "U.S. Export Controls and China: Advanced Semiconductors (CRS update)"
+      ],
+      "published": "2026-12-11",
+      "age_hours": 180.2,
+      "summary": "Updated CRS report on the evolving chip export-control regime; context for the Dec 11 BIS quantum/semiconductor rule and ongoing Section 232 tariff framework.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.248
+    },
+    {
+      "cluster_id": "2026-12-18-c015",
+      "headline": "Nscale puts Anthropic data centre project on hold amid financing set back",
+      "section_hint": null,
+      "urls": [
+        "https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/"
+      ],
+      "sources": [
+        "Construction Dive"
+      ],
+      "titles": [
+        "Nscale puts Anthropic data centre project on hold amid financing set back"
+      ],
+      "published": "2026-12-10",
+      "age_hours": 204.2,
+      "summary": "Managed ramp-down, not sitewide stop; critical crews remain for safety/compliance. Nvidia warned in a filing that funding constraints, construction delays and power shortages among neoclouds could slow AI infrastructure rollouts broadly.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.947
+    },
+    {
+      "cluster_id": "2026-12-18-c016",
+      "headline": "Anthropic raises AI research-automation risk rating from low to uncertain",
+      "section_hint": null,
+      "urls": [
+        "https://securityaffairs.com/205366/ai/anthropic-warns-that-ai-research-automation-risks-are-becoming-harder-to-assess.html"
+      ],
+      "sources": [
+        "Security Affairs"
+      ],
+      "titles": [
+        "Anthropic raises AI research-automation risk rating from low to uncertain"
+      ],
+      "published": "2026-12-10",
+      "age_hours": 204.2,
+      "summary": "Dec 10 Responsible Scaling Policy update: Anthropic says internal 'Model 7' is the first model judged to cross the 'Automated R&D in key domains' threshold; not publicly deployed. Misalignment risk rating also raised (still 'low' but increased since August). Anthropic delaying pretraining its next frontier model until January while working on security/alignment; piloting a 14-day wait before using new leading-edge models for internal research.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.947
+    },
+    {
+      "cluster_id": "2026-12-18-c022",
+      "headline": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+      "section_hint": null,
+      "urls": [
+        "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+      ],
+      "sources": [
+        "TechCrunch"
+      ],
+      "titles": [
+        "Nscale's Anthropic data center on hold as Nvidia's austerity bites"
+      ],
+      "published": "2026-12-10",
+      "age_hours": 204.2,
+      "summary": "Nscale paused construction at its Monarch Compute Campus (West Virginia) supplying Anthropic compute ($44.6B deal per SEC filing; campus cost ~$69B) pending financing, expected to close Q1 2027. Nvidia in talks to guarantee financing but terms not final. Nscale scrapped its $1.65B Anyscale merger and delayed its IPO.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.947
+    },
+    {
+      "cluster_id": "2026-12-18-c024",
+      "headline": "Google Gemini Agent Goes Global. Can It Win Outside Workspace?",
+      "section_hint": null,
+      "urls": [
+        "https://futurumgroup.com/insights/google-gemini-agent-goes-global-can-it-win-outside-workspace/"
+      ],
+      "sources": [
+        "Futurum Group"
+      ],
+      "titles": [
+        "Google Gemini Agent Goes Global. Can It Win Outside Workspace?"
+      ],
+      "published": "2026-12-10",
+      "age_hours": 204.2,
+      "summary": "Analyst take on competitive stakes of Google's enterprise agent push against Microsoft Copilot and OpenAI's enterprise plays.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.947
+    },
+    {
+      "cluster_id": "2026-12-18-c025",
+      "headline": "Nvidia-backed Nscale and broader neocloud financing strain",
+      "section_hint": null,
+      "urls": [
+        "https://finimize.com/content/nscale-hits-pause-on-a-major-ai-data-center"
+      ],
+      "sources": [
+        "Finimize"
+      ],
+      "titles": [
+        "Nvidia-backed Nscale and broader neocloud financing strain"
+      ],
+      "published": "2026-12-10",
+      "age_hours": 204.2,
+      "summary": "Nscale also delayed its planned November IPO to next year; Nvidia warned in a regulatory filing that funding constraints, delays and power shortages among neoclouds broadly could slow AI infrastructure rollouts - a sector-wide financing-fragility signal.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.947
+    },
+    {
+      "cluster_id": "2026-12-18-c026",
+      "headline": "EU's top court backs antitrust document demands on Meta",
+      "section_hint": null,
+      "urls": [
+        "https://www.pymnts.com/cpi-posts/eus-top-court-backs-antitrust-document-demands-on-meta/"
+      ],
+      "sources": [
+        "PYMNTS/CPI"
+      ],
+      "titles": [
+        "EU's top court backs antitrust document demands on Meta"
+      ],
+      "published": "2026-12-10",
+      "age_hours": 204.2,
+      "summary": "CJEU ruling favors EU competition authorities' ability to demand broad document disclosure from Meta, with implications for how tech firms can resist the scope of regulatory investigations generally.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.947
+    },
+    {
+      "cluster_id": "2026-12-18-c012",
+      "headline": "Stifel, Morgan Stanley, Goldman, Moody's, JPMorgan 2027 hyperscaler capex forecasts",
+      "section_hint": null,
+      "urls": [
+        "https://datacenterdynamics.com/en/news/moodys-hyperscaler-capex-forecasts-marked-up-by-85bn-to-close-in-on-1trn-by-2027/"
+      ],
+      "sources": [
+        "Data Center Dynamics"
+      ],
+      "titles": [
+        "Stifel, Morgan Stanley, Goldman, Moody's, JPMorgan 2027 hyperscaler capex forecasts"
+      ],
+      "published": "2026-12-09",
+      "age_hours": 228.2,
+      "summary": "2027 hyperscaler capex estimates cluster $1.0-1.6tn (Moody's ~$1tn incl. CoreWeave; Stifel $1.1tn; Goldman $1.2tn; Morgan Stanley $1.6tn, +60% YoY; JPMorgan sees $2.4tn combined 2027-28). Bloomberg Intelligence cut Dec 7 outlook to ~40% 2027 growth, trimming Microsoft capex view 11%, Amazon 2%. Microsoft cut CY guidance to ~$170bn citing capacity constraints; Amazon holding ~$220bn 2026 target, expects more in 2027. S&P Global: only 1 of 6 major hyperscalers projected FCF-positive in 2027.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.647
+    },
+    {
+      "cluster_id": "2026-12-18-c027",
+      "headline": "Google Gemini agent global rollout for businesses",
+      "section_hint": null,
+      "urls": [
+        "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+      ],
+      "sources": [
+        "Google Cloud Blog"
+      ],
+      "titles": [
+        "Google Gemini agent global rollout for businesses"
+      ],
+      "published": "2026-12-09",
+      "age_hours": 228.2,
+      "summary": "Phased global rollout of Gemini agent for businesses of every size starting Dec 9; enterprise admins can enable Anthropic Claude Opus 5.5/Sonnet 5.5 alongside Gemini 4, with OpenAI models slated for preview the following week. Integrations: Microsoft 365, Salesforce, ServiceNow, Slack, Jira; new 'minis' specialized agents in preview; Team Standard/Premium/Enterprise/pay-as-you-go plans, no prices disclosed.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.647
+    },
+    {
+      "cluster_id": "2026-12-18-c000",
+      "headline": "Data center power: grid-only supply losing favor; Meta's 6.6GW nuclear deal (TerraPower/Oklo/Vistra) for Prometheus campus",
+      "section_hint": null,
+      "urls": [
+        "https://introl.com/blog/meta-6-6gw-nuclear-deal-terrapower-oklo-vistra-2026"
+      ],
+      "sources": [
+        "Introl"
+      ],
+      "titles": [
+        "Data center power: grid-only supply losing favor; Meta's 6.6GW nuclear deal (TerraPower/Oklo/Vistra) for Prometheus campus"
+      ],
+      "published": "2026-06-xx",
+      "age_hours": null,
+      "summary": "INL workshop: developers shifting to hybrid onsite generation/microgrids/storage as grid interconnection, transmission and large-transformer procurement lag data-center build speed. Meta's reported 6.6GW nuclear agreement supports its Ohio Prometheus campus but TerraPower's first delivery not expected until 2032 (est.), full delivery 2035 - illustrating the multi-year lag between deals and actual power delivery. Calvert Cliffs co-location plan withdrawn after local opposition; FERC-related pushback on Amazon's proposed behind-the-meter Susquehanna service.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-18-c001",
+      "headline": "Subsea cable investment hits levels unseen since 2000-01 on AI/cloud demand; EXA Meridian, SUBCO Indo-Pacific systems",
+      "section_hint": null,
+      "urls": [
+        "https://www.lightreading.com/cable-technology/exa-to-lay-new-transatlantic-cable-as-ai-gobbles-capacity"
+      ],
+      "sources": [
+        "Light Reading"
+      ],
+      "titles": [
+        "Subsea cable investment hits levels unseen since 2000-01 on AI/cloud demand; EXA Meridian, SUBCO Indo-Pacific systems"
+      ],
+      "published": "2026-09-xx",
+      "age_hours": null,
+      "summary": "TeleGeography: cables entering service 2026-2029 valued above $16bn, driven mainly by AI/cloud demand (Google, AWS among drivers). EXA's new 6,552km EXA Meridian transatlantic route (NJ-Bristol) framed explicitly as an AI-capacity response; SUBCO adding 40,000km+ of new Indo-Pacific systems; Philippine telcos (PLDT/Globe/Converge) proposing ~$500M domestic system; Tata Communications ~$152M for Mumbai-Singapore/Chennai-Singapore links.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-18-c002",
+      "headline": "Enterprise AI agent adoption: Zapier survey 88% using/testing, KPMG/Deloitte find scaled use still rare",
+      "section_hint": null,
+      "urls": [
+        "https://zapier.com/blog/ai-agents-survey/"
+      ],
+      "sources": [
+        "Zapier/Centiment"
+      ],
+      "titles": [
+        "Enterprise AI agent adoption: Zapier survey 88% using/testing, KPMG/Deloitte find scaled use still rare"
+      ],
+      "published": "2026-09-xx",
+      "age_hours": null,
+      "summary": "Zapier (n=513, Sept 2026): 88% of enterprise leaders using/testing agents (up from 72% in 2025), 71% in production. Gartner: only 22% of 1,303 enterprises report successfully scaling AI across multiple business units; Deloitte: only 15% reach scaled multi-agent orchestration. KPMG: security/compliance/auditability cited by 75% as top deployment requirement.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-18-c005",
+      "headline": "Contract manufacturers (EMS) post strong Q3/fiscal-Q3 2026 results on AI data-center demand",
+      "section_hint": null,
+      "urls": [
+        "https://finviz.com/news/381531/these-4-electronics-manufacturing-stocks-are-surging-and-its-still-time-to-buy"
+      ],
+      "sources": [
+        "Finviz/Zacks"
+      ],
+      "titles": [
+        "Contract manufacturers (EMS) post strong Q3/fiscal-Q3 2026 results on AI data-center demand"
+      ],
+      "published": "2026-xx",
+      "age_hours": null,
+      "summary": "Jabil fiscal Q3 core EPS $3.16 (+23.9% YoY); Sanmina non-GAAP EPS $3.31 (beat); Celestica raised FY2026 revenue guide to $20.5bn (+65%) with EPS guidance $11.30; Plexus fiscal Q3 adjusted EPS $2.32 vs $1.90 YoY but guiding to FY2026 FCF usage. Jabil management names AI data-center infrastructure as the main 2026 growth driver. Key Tronic exited China manufacturing, expanded US/Vietnam capacity, declined FY2027 Q1 guidance.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-18-c007",
+      "headline": "Industrial automation 2027 outlook: 6-9% CAGR, robot installations ~603,000 units in 2025 (+11%)",
+      "section_hint": null,
+      "urls": [
+        "https://www.rolandberger.com/en/insights/publications/article/industrial-automation-update-2026"
+      ],
+      "sources": [
+        "Roland Berger"
+      ],
+      "titles": [
+        "Industrial automation 2027 outlook: 6-9% CAGR, robot installations ~603,000 units in 2025 (+11%)"
+      ],
+      "published": "2026-xx",
+      "age_hours": null,
+      "summary": "Roland Berger projects 6-9% annual automation-market growth through 2030 on reshoring/robotics investment; IFR estimates ~603,000 global industrial robot installations in 2025 (+11% YoY); A3 reports Q3 capital-equipment investment up ~25%, led by semiconductor/electronics (+100%).",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-18-c010",
+      "headline": "AI inference costs: unit price falling, total spend rising, margins thinner than SaaS",
+      "section_hint": null,
+      "urls": [
+        "https://www.cloudzero.com/blog/inference-economics"
+      ],
+      "sources": [
+        "CloudZero"
+      ],
+      "titles": [
+        "AI inference costs: unit price falling, total spend rising, margins thinner than SaaS"
+      ],
+      "published": "2026-xx",
+      "age_hours": null,
+      "summary": "AI-centric companies reportedly run 50-60% gross margins vs 70-80%+ for traditional SaaS; McKinsey says sustainable enterprise-AI margins need inference costs down several multiples further. Inference now exceeds training as dominant AI compute cost (estimates 55-67%+ of spend, rising toward 70-80% by end of 2026, unverified precise split).",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-18-c013",
+      "headline": "Enterprise software spending: Gartner 13.7% growth 2026, buyer sentiment softening",
+      "section_hint": null,
+      "urls": [
+        "https://futurumgroup.com/insights/enterprise-software-spending-lags-behind-stated-platform-consolidation-goals/"
+      ],
+      "sources": [
+        "Futurum Group"
+      ],
+      "titles": [
+        "Enterprise software spending: Gartner 13.7% growth 2026, buyer sentiment softening"
+      ],
+      "published": "2026-10-xx",
+      "age_hours": null,
+      "summary": "Gartner projects enterprise application spend to $740bn by 2029 (13.7% 2026 growth); Futurum TSIS finds 51.7% of October citations report flat spending and partner sentiment falling faster than buyer intent. SaaStr: most 2026 growth is price increases tied almost entirely to AI, not new seats. S&P Global: cloud-provider capex +~40% in 2026 to ~$600bn.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-18-c017",
+      "headline": "Nvidia chip shortages to drag into 2027 and beyond despite $56B TSMC capex",
+      "section_hint": null,
+      "urls": [
+        "https://wccftech.com/tsmc-pouring-56-billion-into-new-fabs-admits-shortages-will-drag-into-2027-and-beyond/"
+      ],
+      "sources": [
+        "Wccftech"
+      ],
+      "titles": [
+        "Nvidia chip shortages to drag into 2027 and beyond despite $56B TSMC capex"
+      ],
+      "published": "2026-11-xx",
+      "age_hours": null,
+      "summary": "TSMC 2026 capex ~$56B still short of AI demand; new 3nm fab added to Tainan GIGAFAB cluster, volume production H1 2027. CoWoS advanced-packaging bottleneck seen persisting to 2028, now the tighter constraint vs raw wafer capacity.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-18-c018",
+      "headline": "Google ad-tech case: US judge declines breakup, orders behavioral remedies",
+      "section_hint": null,
+      "urls": [
+        "https://www.goodwinlaw.com/en/insights/publications/2026/10/insights-technology-antc-antitrust-competition-technology-3q-2026"
+      ],
+      "sources": [
+        "Goodwin Law"
+      ],
+      "titles": [
+        "Google ad-tech case: US judge declines breakup, orders behavioral remedies"
+      ],
+      "published": "2026-10-xx",
+      "age_hours": null,
+      "summary": "September 2026 ruling called a breakup of Google's ad-tech business 'neither realistic nor needed'; behavioral remedies imposed instead; cross-appeals pending as of Q3 2026 update.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-18-c020",
+      "headline": "Section 232 chip tariffs: Phase 2 pressures allies, Pax Silica alliance",
+      "section_hint": null,
+      "urls": [
+        "https://www.geopoliticalmonitor.com/semiconductor-tariffs-phase-2-chip-tax-credit/"
+      ],
+      "sources": [
+        "Geopolitical Monitor"
+      ],
+      "titles": [
+        "Section 232 chip tariffs: Phase 2 pressures allies, Pax Silica alliance"
+      ],
+      "published": "2026-10-xx",
+      "age_hours": null,
+      "summary": "Jan 14, 2026 proclamation set 25% Section 232 tariff on certain advanced chips/derivatives unless contributing to US supply-chain buildout. Phase 2 (broader tariffs + tariff-offset program) pressures Pax Silica allies Japan/Korea (24 signatories) to shift capacity to the US. Section 301 China semiconductor tariffs delayed to June 2027. Supreme Court's Learning Resources ruling (Feb 20, 2026, 6-3) struck down IEEPA tariff authority, leaving Section 232 as the main lever.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-18-c028",
+      "headline": "Nvidia CEO transition and reinstatement saga",
+      "section_hint": null,
+      "urls": [
+        "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+      ],
+      "sources": [
+        "Nvidia Newsroom"
+      ],
+      "titles": [
+        "Nvidia CEO transition and reinstatement saga"
+      ],
+      "published": "2026-11-xx",
+      "age_hours": null,
+      "summary": "Huang resigned as President/CEO/board member amid personal-conduct revelations; Colette Kress named interim CEO while board searched for successor; board reportedly reinstated Huang around Nov 23, 2026. Huang testified to Senate as sitting CEO Dec 3, 2026 - resolution context for the chip-smuggling story above.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    }
+  ]
+}
