@@ -1,0 +1,833 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T12:09:34.463608+00:00",
+  "params": {
+    "similarity": 82,
+    "max_age_days": 20,
+    "limit": 70,
+    "per_section": 10
+  },
+  "counts": {
+    "input_items": 40,
+    "kept_items": 33,
+    "clusters": 33,
+    "shortlist": 10,
+    "dropped_already_seen": 0,
+    "dropped_too_old": 7,
+    "multi_source_clusters": 0
+  },
+  "shortlist": [
+    {
+      "cluster_id": "2026-12-19-c020",
+      "headline": "Tech layoffs top 164,725 across 402 companies in 2026, AI tied to 66%",
+      "section_hint": null,
+      "sources": [
+        "Design News / layoffs.fyi"
+      ],
+      "corroboration": 1,
+      "age_hours": 60.2,
+      "score": 5.124,
+      "summary": "layoffs.fyi count as of Dec 17: 164,725 tech jobs cut at 402 companies in 2026, with AI playing a direct or indirect role in 66% of cuts (vs 122,549 across 257 companies in 2025). Meta cut ~8,000 jobs (10% of workforce) and closed 6,000 open roles to refocus on AI, redeploying ~7,000 staff into AI-aligned roles; CEO says no further company-wide cuts planned this year. Cisco cutting 4,000. Comcast cutting ~1,000 amid $1B+ Q4 restructuring charge focused on cable/broadband/wireless.",
+      "urls": [
+        "https://www.designnews.com/business/happy-holidays-you-ve-been-let-go"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-19-c023",
+      "headline": "TSMC picks Brazos County, Texas for new $22.6B semiconductor campus",
+      "section_hint": null,
+      "sources": [
+        "TrendForce"
+      ],
+      "corroboration": 1,
+      "age_hours": 60.2,
+      "score": 5.124,
+      "summary": "TSMC and Texas Gov. Greg Abbott announced (Dec 15) a new $22.6B campus in Brazos County; TSMC's cumulative US plan is now $265B (announced jointly with Commerce/White House July 16, 2026). TSMC CEO Wei says a new 3nm fab is being added to the Tainan GIGAFAB cluster, volume production 1H2027; advanced-packaging capacity remains tighter than front-end wafer capacity, with shortages seen lasting beyond 2027. SIA flags the Advanced Manufacturing Investment Credit expiring for construction starting after Dec 31, 2026.",
+      "urls": [
+        "https://trendforce.com/news/2026/12/17/news-samsung-raises-texas-chip-bet-to-us133b-with-three-new-fabs-as-tsmc-terafab-turn-up-the-heat"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-19-c004",
+      "headline": "State Dept. states there was an 'industrial-scale diversion' of Nvidia chips sent to China",
+      "section_hint": null,
+      "sources": [
+        "KATV/Scripps"
+      ],
+      "corroboration": 1,
+      "age_hours": 84.2,
+      "score": 4.974,
+      "summary": "Confirms the State Department cable characterization and that Commerce Dept was criticized for inaction; Commerce disputes the characterization.",
+      "urls": [
+        "https://katv.com/news/nation-world/state-dep-states-there-was-an-industrial-scale-diversion-of-nvidia-chips-sent-to-china-congress-senate-pat-fallon-chinese-spy-rrt"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-19-c012",
+      "headline": "US-China AI chip diversion scandal adds pressure on export-control enforcement",
+      "section_hint": null,
+      "sources": [
+        "International Business Times"
+      ],
+      "corroboration": 1,
+      "age_hours": 84.2,
+      "score": 4.974,
+      "summary": "Follow-on coverage of the State Department cable: Commerce blacklisted Megaspeed in November after lawmaker/White House pressure, though Megaspeed wasn't named in the original June cable and denies involvement. Underscores enforcement gap between State's intelligence findings and Commerce's licensing actions.",
+      "urls": [
+        "https://ibtimes.com/state-department-china-ai-chip-smuggling-3811000"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-19-c017",
+      "headline": "Samsung raises Texas chip investment to $133 billion, three new Taylor fabs",
+      "section_hint": null,
+      "sources": [
+        "The Next Web"
+      ],
+      "corroboration": 1,
+      "age_hours": 84.2,
+      "score": 4.974,
+      "summary": "Samsung announced Dec 16 it will raise its Texas investment to up to $133B (from $37B+), with ~$75B for three new fabs in Taylor at 2nm-or-better nodes, taking the site to five fabs total. A Texas incentive filing shows a $192.1B/20-year figure tied to potential 11-fab US buildout. Commerce Secretary Lutnick credited Trump administration policy.",
+      "urls": [
+        "https://thenextweb.com/news/samsung-133b-us-chipmaking-taylor-texas-three-fabs"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-19-c029",
+      "headline": "Meta rolls out Muse AI agent beta on smart glasses",
+      "section_hint": null,
+      "sources": [
+        "Let's Data Science"
+      ],
+      "corroboration": 1,
+      "age_hours": 84.2,
+      "score": 4.974,
+      "summary": "Meta began a US beta of its Muse personal AI agent on its AI glasses Dec 16; free with weekly usage cap, one assistant active at a time, several existing features (Live AI, auto capture, navigation) unavailable under Muse. Part of a broader wearables push alongside EssilorLuxottica-made Meta Glasses (on sale since Aug 2026, 26 styles) and reported unreleased 'Mojito VIP' glasses and a 'Muse Charm' pendant.",
+      "urls": [
+        "https://letsdatascience.com/news/meta-rolls-out-muse-beta-on-its-ai-glasses-dbcaa6df"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-19-c030",
+      "headline": "Infobip surpasses 20 billion RCS business messages",
+      "section_hint": null,
+      "sources": [
+        "Channel Partners"
+      ],
+      "corroboration": 1,
+      "age_hours": 156.2,
+      "score": 4.524,
+      "summary": "Infobip reports surpassing 20 billion RCS business messages, signaling accelerating carrier/enterprise adoption of rich messaging as an SMS successor; part of a broader December telecom roundup covering Deutsche Telekom building two-thirds of Germany's new fiber connections in 2026 and AI moving into mobile radio network operations ahead of 6G/WRC-27 prep.",
+      "urls": [
+        "https://channelpartnersconference.com/article/biggest-telco-channel-news-for-week-of-dec-8"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-19-c026",
+      "headline": "US Export Controls and China: Advanced Semiconductors (CRS report)",
+      "section_hint": null,
+      "sources": [
+        "Congressional Research Service"
+      ],
+      "corroboration": 1,
+      "age_hours": 204.2,
+      "score": 4.224,
+      "summary": "Updated CRS report flags Congressional concern over Trump's negotiation of export-control terms with China and approval of Nvidia H20/H200 and AMD MI308 sales into China, amid the MATCH Act debate.",
+      "urls": [
+        "https://www.everycrsreport.com/files/2026-12-11_R48642_0e835b076c79911bf65bdb7ddee154b5bac89a82.html"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-19-c014",
+      "headline": "ASML warns new US export curbs (MATCH Act) will boost China's chip tool efforts",
+      "section_hint": null,
+      "sources": [
+        "Bloomberg Law"
+      ],
+      "corroboration": 1,
+      "age_hours": 252.2,
+      "score": 3.924,
+      "summary": "ASML shares fell up to 4% after warning that the proposed MATCH Act, included in the annual US defense bill, would ban DUV immersion lithography exports to China and require licenses to service already-installed tools. China is ~20% of ASML's 2026 revenue; Bernstein estimates up to 16% of current revenue at risk (Morningstar: EUR5-7B). Dutch PM Jetten plans to lobby Trump at G20 to narrow the measures.",
+      "urls": [
+        "https://news.bgov.com/international-trade/asml-says-new-export-curbs-will-boost-chinas-chip-tool-efforts"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-19-c028",
+      "headline": "WhatsApp faces Dec 31 deadline under India's SIM-binding rules",
+      "section_hint": null,
+      "sources": [
+        "TechEnclave"
+      ],
+      "corroboration": 1,
+      "age_hours": 396.2,
+      "score": 3.024,
+      "summary": "WhatsApp reportedly faces a Dec 31, 2026 compliance deadline tied to India's SIM-binding regulations, with implications for how the platform verifies accounts in one of its largest markets.",
+      "urls": [
+        "https://techenclave.com/news/archive/2026/12"
+      ]
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "2026-12-19-c020",
+      "headline": "Tech layoffs top 164,725 across 402 companies in 2026, AI tied to 66%",
+      "section_hint": null,
+      "urls": [
+        "https://www.designnews.com/business/happy-holidays-you-ve-been-let-go"
+      ],
+      "sources": [
+        "Design News / layoffs.fyi"
+      ],
+      "titles": [
+        "Tech layoffs top 164,725 across 402 companies in 2026, AI tied to 66%"
+      ],
+      "published": "2026-12-17",
+      "age_hours": 60.2,
+      "summary": "layoffs.fyi count as of Dec 17: 164,725 tech jobs cut at 402 companies in 2026, with AI playing a direct or indirect role in 66% of cuts (vs 122,549 across 257 companies in 2025). Meta cut ~8,000 jobs (10% of workforce) and closed 6,000 open roles to refocus on AI, redeploying ~7,000 staff into AI-aligned roles; CEO says no further company-wide cuts planned this year. Cisco cutting 4,000. Comcast cutting ~1,000 amid $1B+ Q4 restructuring charge focused on cable/broadband/wireless.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.124
+    },
+    {
+      "cluster_id": "2026-12-19-c023",
+      "headline": "TSMC picks Brazos County, Texas for new $22.6B semiconductor campus",
+      "section_hint": null,
+      "urls": [
+        "https://trendforce.com/news/2026/12/17/news-samsung-raises-texas-chip-bet-to-us133b-with-three-new-fabs-as-tsmc-terafab-turn-up-the-heat"
+      ],
+      "sources": [
+        "TrendForce"
+      ],
+      "titles": [
+        "TSMC picks Brazos County, Texas for new $22.6B semiconductor campus"
+      ],
+      "published": "2026-12-17",
+      "age_hours": 60.2,
+      "summary": "TSMC and Texas Gov. Greg Abbott announced (Dec 15) a new $22.6B campus in Brazos County; TSMC's cumulative US plan is now $265B (announced jointly with Commerce/White House July 16, 2026). TSMC CEO Wei says a new 3nm fab is being added to the Tainan GIGAFAB cluster, volume production 1H2027; advanced-packaging capacity remains tighter than front-end wafer capacity, with shortages seen lasting beyond 2027. SIA flags the Advanced Manufacturing Investment Credit expiring for construction starting after Dec 31, 2026.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 5.124
+    },
+    {
+      "cluster_id": "2026-12-19-c004",
+      "headline": "State Dept. states there was an 'industrial-scale diversion' of Nvidia chips sent to China",
+      "section_hint": null,
+      "urls": [
+        "https://katv.com/news/nation-world/state-dep-states-there-was-an-industrial-scale-diversion-of-nvidia-chips-sent-to-china-congress-senate-pat-fallon-chinese-spy-rrt"
+      ],
+      "sources": [
+        "KATV/Scripps"
+      ],
+      "titles": [
+        "State Dept. states there was an 'industrial-scale diversion' of Nvidia chips sent to China"
+      ],
+      "published": "2026-12-16",
+      "age_hours": 84.2,
+      "summary": "Confirms the State Department cable characterization and that Commerce Dept was criticized for inaction; Commerce disputes the characterization.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.974
+    },
+    {
+      "cluster_id": "2026-12-19-c012",
+      "headline": "US-China AI chip diversion scandal adds pressure on export-control enforcement",
+      "section_hint": null,
+      "urls": [
+        "https://ibtimes.com/state-department-china-ai-chip-smuggling-3811000"
+      ],
+      "sources": [
+        "International Business Times"
+      ],
+      "titles": [
+        "US-China AI chip diversion scandal adds pressure on export-control enforcement"
+      ],
+      "published": "2026-12-16",
+      "age_hours": 84.2,
+      "summary": "Follow-on coverage of the State Department cable: Commerce blacklisted Megaspeed in November after lawmaker/White House pressure, though Megaspeed wasn't named in the original June cable and denies involvement. Underscores enforcement gap between State's intelligence findings and Commerce's licensing actions.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.974
+    },
+    {
+      "cluster_id": "2026-12-19-c017",
+      "headline": "Samsung raises Texas chip investment to $133 billion, three new Taylor fabs",
+      "section_hint": null,
+      "urls": [
+        "https://thenextweb.com/news/samsung-133b-us-chipmaking-taylor-texas-three-fabs"
+      ],
+      "sources": [
+        "The Next Web"
+      ],
+      "titles": [
+        "Samsung raises Texas chip investment to $133 billion, three new Taylor fabs"
+      ],
+      "published": "2026-12-16",
+      "age_hours": 84.2,
+      "summary": "Samsung announced Dec 16 it will raise its Texas investment to up to $133B (from $37B+), with ~$75B for three new fabs in Taylor at 2nm-or-better nodes, taking the site to five fabs total. A Texas incentive filing shows a $192.1B/20-year figure tied to potential 11-fab US buildout. Commerce Secretary Lutnick credited Trump administration policy.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.974
+    },
+    {
+      "cluster_id": "2026-12-19-c029",
+      "headline": "Meta rolls out Muse AI agent beta on smart glasses",
+      "section_hint": null,
+      "urls": [
+        "https://letsdatascience.com/news/meta-rolls-out-muse-beta-on-its-ai-glasses-dbcaa6df"
+      ],
+      "sources": [
+        "Let's Data Science"
+      ],
+      "titles": [
+        "Meta rolls out Muse AI agent beta on smart glasses"
+      ],
+      "published": "2026-12-16",
+      "age_hours": 84.2,
+      "summary": "Meta began a US beta of its Muse personal AI agent on its AI glasses Dec 16; free with weekly usage cap, one assistant active at a time, several existing features (Live AI, auto capture, navigation) unavailable under Muse. Part of a broader wearables push alongside EssilorLuxottica-made Meta Glasses (on sale since Aug 2026, 26 styles) and reported unreleased 'Mojito VIP' glasses and a 'Muse Charm' pendant.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.974
+    },
+    {
+      "cluster_id": "2026-12-19-c030",
+      "headline": "Infobip surpasses 20 billion RCS business messages",
+      "section_hint": null,
+      "urls": [
+        "https://channelpartnersconference.com/article/biggest-telco-channel-news-for-week-of-dec-8"
+      ],
+      "sources": [
+        "Channel Partners"
+      ],
+      "titles": [
+        "Infobip surpasses 20 billion RCS business messages"
+      ],
+      "published": "2026-12-13",
+      "age_hours": 156.2,
+      "summary": "Infobip reports surpassing 20 billion RCS business messages, signaling accelerating carrier/enterprise adoption of rich messaging as an SMS successor; part of a broader December telecom roundup covering Deutsche Telekom building two-thirds of Germany's new fiber connections in 2026 and AI moving into mobile radio network operations ahead of 6G/WRC-27 prep.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.524
+    },
+    {
+      "cluster_id": "2026-12-19-c026",
+      "headline": "US Export Controls and China: Advanced Semiconductors (CRS report)",
+      "section_hint": null,
+      "urls": [
+        "https://www.everycrsreport.com/files/2026-12-11_R48642_0e835b076c79911bf65bdb7ddee154b5bac89a82.html"
+      ],
+      "sources": [
+        "Congressional Research Service"
+      ],
+      "titles": [
+        "US Export Controls and China: Advanced Semiconductors (CRS report)"
+      ],
+      "published": "2026-12-11",
+      "age_hours": 204.2,
+      "summary": "Updated CRS report flags Congressional concern over Trump's negotiation of export-control terms with China and approval of Nvidia H20/H200 and AMD MI308 sales into China, amid the MATCH Act debate.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.224
+    },
+    {
+      "cluster_id": "2026-12-19-c014",
+      "headline": "ASML warns new US export curbs (MATCH Act) will boost China's chip tool efforts",
+      "section_hint": null,
+      "urls": [
+        "https://news.bgov.com/international-trade/asml-says-new-export-curbs-will-boost-chinas-chip-tool-efforts"
+      ],
+      "sources": [
+        "Bloomberg Law"
+      ],
+      "titles": [
+        "ASML warns new US export curbs (MATCH Act) will boost China's chip tool efforts"
+      ],
+      "published": "2026-12-09",
+      "age_hours": 252.2,
+      "summary": "ASML shares fell up to 4% after warning that the proposed MATCH Act, included in the annual US defense bill, would ban DUV immersion lithography exports to China and require licenses to service already-installed tools. China is ~20% of ASML's 2026 revenue; Bernstein estimates up to 16% of current revenue at risk (Morningstar: EUR5-7B). Dutch PM Jetten plans to lobby Trump at G20 to narrow the measures.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.924
+    },
+    {
+      "cluster_id": "2026-12-19-c028",
+      "headline": "WhatsApp faces Dec 31 deadline under India's SIM-binding rules",
+      "section_hint": null,
+      "urls": [
+        "https://techenclave.com/news/archive/2026/12"
+      ],
+      "sources": [
+        "TechEnclave"
+      ],
+      "titles": [
+        "WhatsApp faces Dec 31 deadline under India's SIM-binding rules"
+      ],
+      "published": "2026-12-03",
+      "age_hours": 396.2,
+      "summary": "WhatsApp reportedly faces a Dec 31, 2026 compliance deadline tied to India's SIM-binding regulations, with implications for how the platform verifies accounts in one of its largest markets.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.024
+    },
+    {
+      "cluster_id": "2026-12-19-c005",
+      "headline": "Quantinuum runs fault-tolerant computation on 98-qubit Helios with Nvidia GPU assist",
+      "section_hint": null,
+      "urls": [
+        "https://postquantum.com/engineering-news/ibm-quantum-roadmap-kookaburra/"
+      ],
+      "sources": [
+        "Multiple (Quantinuum, GCN)"
+      ],
+      "titles": [
+        "Quantinuum runs fault-tolerant computation on 98-qubit Helios with Nvidia GPU assist"
+      ],
+      "published": "2026-12-02",
+      "age_hours": 420.2,
+      "summary": "Quantinuum's Helios processor (Dec 2) ran a fault-tolerant computation using an error-correcting code encoding 8 logical qubits in 30 physical qubits, with spin-control/optical metrics above 90%. Separately (GCN, Dec 3) a chilled processor completed a calculation in 15 minutes using 70 error-corrected logical qubits, called a milestone by a Sandia researcher. IBM's Nighthawk r3 (Nov 11) targets 10,000 quantum operations on 520 programmable qubits; IBM has not yet shown the error-corrected module planned for 2026.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.874
+    },
+    {
+      "cluster_id": "2026-12-19-c016",
+      "headline": "Tesla holds preliminary talks with Intel on AI chip manufacturing as backup",
+      "section_hint": null,
+      "urls": [
+        "https://www.roic.ai/news/tesla-in-talks-with-intel-for-ai-chip-production-sources-say-12-02-2026"
+      ],
+      "sources": [
+        "Bloomberg via ROIC"
+      ],
+      "titles": [
+        "Tesla holds preliminary talks with Intel on AI chip manufacturing as backup"
+      ],
+      "published": "2026-12-02",
+      "age_hours": 420.2,
+      "summary": "Tesla in early talks with Intel foundry services as contingency if its Austin TeraFab EUV installation (delayed from late 2026 to early 2027) slips further. Samsung already runs AI5 trial production in Taylor, TX and is lined up for AI6; Intel has said Tesla will be a 14A customer but no chip has been named.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.874
+    },
+    {
+      "cluster_id": "2026-12-19-c010",
+      "headline": "Cybersecurity spending to reach $702.8B by 2031 as AI drives both risk and spend",
+      "section_hint": null,
+      "urls": [
+        "https://futurumgroup.com/press-release/cybersecurity-market-forecast-steady-12-growth-puts-spend-on-track-to-double/"
+      ],
+      "sources": [
+        "Futurum Group"
+      ],
+      "titles": [
+        "Cybersecurity spending to reach $702.8B by 2031 as AI drives both risk and spend"
+      ],
+      "published": "2026-12-01",
+      "age_hours": 444.2,
+      "summary": "Futurum's Dec 1 forecast: global cybersecurity market to hit $702.8B by 2031 (12.3% CAGR from $349.6B in 2025); IDC/Deloitte put 2026 market at $308B rising to $430B by 2029. Gartner projects the AI-security/agent-security market growing from $2.8B (2026) to $16.4B (2030). Formal enterprise AI-governance frameworks rose from 41.3% (March 2026) to 48.2% (Sept 2026) of organizations, per Futurum survey; BCG/GLG CISO survey says cyber spend is rising faster than projected and fully autonomous SOCs remain 3-5 years out.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.724
+    },
+    {
+      "cluster_id": "2026-12-19-c031",
+      "headline": "Nvidia weighs board shakeup after Huang whiplash",
+      "section_hint": null,
+      "urls": [
+        "https://fourweekmba.com/ai-nvidia-weighs-board-shakeup-4-of-10-directors-date-to-1997/"
+      ],
+      "sources": [
+        "FourWeekMBA"
+      ],
+      "titles": [
+        "Nvidia weighs board shakeup after Huang whiplash"
+      ],
+      "published": "2026-11-30",
+      "age_hours": 468.2,
+      "summary": "Four of Nvidia's 10 directors have served since 1997; Semafor reports the board is considering expanding membership or replacing directors after criticism of its handling of the Huang ouster-and-return episode.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.574
+    },
+    {
+      "cluster_id": "2026-12-19-c000",
+      "headline": "Big Tech antitrust: Google ad-tech remedies favor conduct rules over breakup; EU presses AI-training and WhatsApp probes",
+      "section_hint": null,
+      "urls": [
+        "https://www.goodwinlaw.com/en/insights/publications/2026/10/insights-technology-antc-antitrust-competition-technology-3q-2026"
+      ],
+      "sources": [
+        "Goodwin Law"
+      ],
+      "titles": [
+        "Big Tech antitrust: Google ad-tech remedies favor conduct rules over breakup; EU presses AI-training and WhatsApp probes"
+      ],
+      "published": "2026-10",
+      "age_hours": null,
+      "summary": "Sept 2 2026 US remedies ruling in the Google ad-tech case favored behavioral/conduct restrictions over forced divestiture; Q3 2026 broadly saw more behavioral remedies. EU opened a Dec 9, 2025 abuse-of-dominance probe into Google's AI-training use of web content and Meta's WhatsApp restrictions on rival AI providers. Apple-Epic App Store commission fight reached the US Supreme Court; FTC appealing its loss against Meta. US merger review seen as more permissive in 2026 than Europe's more assertive digital-regulation stance; Japan's smartphone competition law (effective Dec 18, 2025) currently targets only Google and Apple.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c001",
+      "headline": "China's rare earth and technology-know-how export controls continue disrupting tech supply chains",
+      "section_hint": null,
+      "urls": [
+        "https://www.networkworld.com/article/3957129/chinas-rare-earth-export-controls-threaten-enterprise-it-hardware-supply-chains.html"
+      ],
+      "sources": [
+        "Network World"
+      ],
+      "titles": [
+        "China's rare earth and technology-know-how export controls continue disrupting tech supply chains"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "China's controls cover scandium, yttrium, samarium, terbium, dysprosium, lutetium plus extraction/processing know-how; US and European buyers report delays and added paperwork, with growing concern over PC-hardware shortages. Analysts warn China could tighten further if the US passes new chip controls (e.g., the MATCH Act); a Pillsbury document lists some controls suspended Nov 9 2025-Nov 27 2026, status post-expiry unconfirmed.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c002",
+      "headline": "Bain, McKinsey, BCG 2026 research converges: AI redesigning how enterprise work is organized",
+      "section_hint": null,
+      "urls": [
+        "https://www.bain.com/insights/topics/technology-report/"
+      ],
+      "sources": [
+        "Bain & Company"
+      ],
+      "titles": [
+        "Bain, McKinsey, BCG 2026 research converges: AI redesigning how enterprise work is organized"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "Bain's Technology Report 2026 frames AI as reengineering the enterprise and global economy from the ground up; BCG's Applied AI Index (Sept 2026) finds ~9 in 10 of the most advanced adopters already running agents in live operations; BCG's Oct 2026 'Revenue Agenda' piece argues the AI focus must shift from productivity to proof of value. Aggregated view across McKinsey, Bain, BCG, Deloitte, IBM, Accenture: AI value now depends on redesigning how work is organized, not just deploying tools.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c003",
+      "headline": "Instagram's TV app reaches Samsung, Google TV, Apple TV; chasing YouTube's living-room lead",
+      "section_hint": null,
+      "urls": [
+        "https://www.emarketer.com/content/instagram-eyes-episodic-video-ctv-viewing-opens-fresh-brand-plays"
+      ],
+      "sources": [
+        "eMarketer"
+      ],
+      "titles": [
+        "Instagram's TV app reaches Samsung, Google TV, Apple TV; chasing YouTube's living-room lead"
+      ],
+      "published": "2026-10",
+      "age_hours": null,
+      "summary": "Instagram's Reels-focused TV app expanded from Amazon Fire TV (Dec 2025) to Google TV (Feb 2026), Samsung and Apple TV (Oct 2026), now exploring episodic series and live-TV formats. Nielsen: YouTube holds 13% of US TV watch time, no rival above 8.3%; streaming overall ~48% of US TV viewing as of Dec 2025.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c006",
+      "headline": "SpaceX permit lists 4.3GW of Bloom Energy fuel cells at $24B Starbase AI data center",
+      "section_hint": null,
+      "urls": [
+        "https://baxtel.com/news/spacex-permit-lists-4-3gw-of-bloom-fuel-cells-at-starbase-data-center"
+      ],
+      "sources": [
+        "Baxtel/Bloomberg"
+      ],
+      "titles": [
+        "SpaceX permit lists 4.3GW of Bloom Energy fuel cells at $24B Starbase AI data center"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "TCEQ filing (Nov 13) shows SpaceX plans ~4.3GW of Bloom Energy solid-oxide fuel cells at its $24B Starbase, TX data center, which would train a model for its planned Starmind orbital data-center satellite network. Adds to a separately permitted 750MW, 35-turbine gas fleet at the same site (Nov 16 permit). No supply contract confirmed by either company; would be among Bloom's largest-ever customers (vs. ~1.5GW deployed globally as of January).",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c007",
+      "headline": "Comcast to take $1B+ Q4 2026 restructuring charge, layoffs in cable/broadband/wireless",
+      "section_hint": null,
+      "urls": [
+        "https://www.tvtechnology.com/business/comcast-plans-restructure-layoffs"
+      ],
+      "sources": [
+        "TVTechnology"
+      ],
+      "titles": [
+        "Comcast to take $1B+ Q4 2026 restructuring charge, layoffs in cable/broadband/wireless"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "CFO Jason Armstrong said on Q3 earnings Comcast expects a restructuring charge over $1B in Q4 2026, tied to 'transformation' work, concentrated in cable-TV/broadband/wireless rather than NBCUniversal; cautioned against calling it pure cost-cutting. Separate from the planned mid-2027 NBCUniversal/Sky spinoff announced in June.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c008",
+      "headline": "Enterprise AI agent ROI: ~8 months to meaningful ROI, data readiness accelerates it",
+      "section_hint": null,
+      "urls": [
+        "https://www.salesforce.com/news/stories/agentic-ai-leaders-survey-on-roi/"
+      ],
+      "sources": [
+        "Salesforce"
+      ],
+      "titles": [
+        "Enterprise AI agent ROI: ~8 months to meaningful ROI, data readiness accelerates it"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "Salesforce survey of 2,025 agentic AI leaders: average time to meaningful ROI ~8 months; firms that unified data before deploying agents hit ROI in 7.3 months vs 8.8 months for those that fixed data afterward; early deployment alone didn't guarantee faster returns. IBM's C-suite study: only 25% of AI initiatives have hit expected ROI, just 16% scaled enterprise-wide. Google Cloud: 52% of enterprises run agents in production, 39% have 10+ deployed. Snowflake: quantifying adopters report $1.49 earned per $1 invested in gen AI.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c009",
+      "headline": "Streaming bundling accelerates: Verizon Netflix+Max bundle, Paramount-Apple talks",
+      "section_hint": null,
+      "urls": [
+        "https://uk.finance.yahoo.com/news/the-bundle-is-back-why-netflix-max-disney-and-others-are-teaming-up-103045424.html"
+      ],
+      "sources": [
+        "Yahoo Finance"
+      ],
+      "titles": [
+        "Streaming bundling accelerates: Verizon Netflix+Max bundle, Paramount-Apple talks"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "Verizon offers a $10 bundle combining ad-supported Netflix and Max; Paramount and Apple reportedly in early-stage talks (per WSJ) to bundle streaming services at a discount. Analysts frame bundling as a precursor to further M&A in streaming.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c011",
+      "headline": "McKinsey: AI-skilled labor demand to outstrip supply 2-4x through at least 2027",
+      "section_hint": null,
+      "urls": [
+        "https://www.computerworld.com/?p=4006931"
+      ],
+      "sources": [
+        "Computerworld citing McKinsey"
+      ],
+      "titles": [
+        "McKinsey: AI-skilled labor demand to outstrip supply 2-4x through at least 2027"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "McKinsey projects AI-skilled worker demand will exceed supply by 2-4x, a gap likely to persist to at least 2027; layoffs have not systematically narrowed the gap since cut workers often lack AI-specific skills. McKinsey also finds demand for 'AI fluency' skills roughly 14x higher than three years ago, spreading beyond technical roles.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c013",
+      "headline": "US takes step to halt Nvidia AI chip shipments to Chinese firms outside China",
+      "section_hint": null,
+      "urls": [
+        "https://finance.yahoo.com/sectors/technology/articles/us-takes-step-halt-nvidia-200939040.html"
+      ],
+      "sources": [
+        "Yahoo Finance"
+      ],
+      "titles": [
+        "US takes step to halt Nvidia AI chip shipments to Chinese firms outside China"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "State Department cable (June 2026, made public Dec 16) alleges at least $1.2B in Nvidia chips, including Blackwell Ultra hardware, diverted to China via Taiwan over ~18 months; calls Taiwan the network's epicenter. State flagged 12 companies for a trade blacklist; Commerce reportedly took no action on any. DOJ separately charged three people, including a Super Micro co-founder, over a $2.5B server-diversion scheme.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c015",
+      "headline": "Hyperscaler nuclear power deals accelerate amid data-center grid constraints",
+      "section_hint": null,
+      "urls": [
+        "https://introl.com/blog/meta-6-6gw-nuclear-deal-terrapower-oklo-vistra-2026"
+      ],
+      "sources": [
+        "Introl"
+      ],
+      "titles": [
+        "Hyperscaler nuclear power deals accelerate amid data-center grid constraints"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "Meta signed 20-year deals for 2.1GW+ from two operating Ohio nuclear plants, part of a reported 6.6GW package tied to its Prometheus (New Albany, OH) campus, extending each plant's operating license 20 years. Separately, a Calvert Cliffs (MD) data-center plan was withdrawn after local opposition, replaced with a 20-year grid-only power deal. Idaho National Laboratory: interconnection delays and transformer procurement mean many major grid upgrades won't finish until the early 2030s, pushing hyperscalers toward behind-the-meter generation, microgrids and storage. FERC separately declined Amazon's proposed behind-the-meter interconnection at the Susquehanna, PA nuclear plant.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c018",
+      "headline": "ASML and MATCH Act fight is also a rare-earths/chip-equipment flashpoint",
+      "section_hint": null,
+      "urls": [
+        "https://scmp.com/tech/tech-war/article/3377992/why-us-built-parts-put-dutch-chip-gear-giant-asml-washingtons-crosshairs-over-china"
+      ],
+      "sources": [
+        "SCMP"
+      ],
+      "titles": [
+        "ASML and MATCH Act fight is also a rare-earths/chip-equipment flashpoint"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Explains how US-made components inside ASML's lithography tools give Washington leverage to restrict servicing of machines already installed in China, intensifying the supply-chain and diplomatic stakes around the MATCH Act.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c019",
+      "headline": "Hyperscaler capex forecasts for 2027 cluster around $1.1-1.4 trillion",
+      "section_hint": null,
+      "urls": [
+        "https://cryptobriefing.com/stifel-hyperscaler-capex-1-1-trillion-2027/"
+      ],
+      "sources": [
+        "Stifel via CryptoBriefing"
+      ],
+      "titles": [
+        "Hyperscaler capex forecasts for 2027 cluster around $1.1-1.4 trillion"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Stifel projects $1.1T 2027 hyperscaler capex; Moody's >$1T across 5 hyperscalers + CoreWeave; JPMorgan projects combined Alphabet/Amazon/Meta/Microsoft/Oracle cash capex up 58% to $1.27T in 2027 (one JPMorgan figure cited at $1.4T). S&P Global models only one major hyperscaler staying free-cash-flow positive in 2027; JPMorgan expects Meta's cash capex to absorb ~three-quarters of 2027-28 revenue.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c021",
+      "headline": "ServiceNow to acquire Armis for $7.75 billion in cybersecurity deal",
+      "section_hint": null,
+      "urls": [
+        "https://www.abajournal.com/web/article/servicenow-acquires-armis-in-775-billion-cybersecurity-deal"
+      ],
+      "sources": [
+        "ABA Journal"
+      ],
+      "titles": [
+        "ServiceNow to acquire Armis for $7.75 billion in cybersecurity deal"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "ServiceNow agreed to acquire cybersecurity/asset-visibility firm Armis for $7.75B, part of a wave of platform players buying security capability as AI-enabled attacks rise (Deloitte: AI involved in ~1 in 4 malicious breaches in 2026, +56% YoY, costing ~$1M more per breach than average $6M).",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c022",
+      "headline": "WRC-27 (Oct-Nov 2027, Shanghai) to set 6G mid-band spectrum framework",
+      "section_hint": null,
+      "urls": [
+        "https://www.gsma.com/connectivity-for-good/spectrum/wp-content/uploads/2026/10/WRC-27-Public-Policy-Paper.pdf"
+      ],
+      "sources": [
+        "GSMA"
+      ],
+      "titles": [
+        "WRC-27 (Oct-Nov 2027, Shanghai) to set 6G mid-band spectrum framework"
+      ],
+      "published": "2026-10",
+      "age_hours": null,
+      "summary": "GSMA is pushing for 200-400MHz 6G channels in 4.5GHz and 6-8GHz bands ahead of WRC-27; also covers direct-to-device satellite use of IMT spectrum (694MHz-2.7GHz) via Agenda Item 1.13. GSMA argues harmonized allocations lower deployment costs and underpin operator investment certainty; India separately eyeing 4.5GHz/7GHz for its 6G mid-band phase.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c024",
+      "headline": "China accuses Netherlands of not working to fix Nexperia dispute",
+      "section_hint": null,
+      "urls": [
+        "https://www.yahoo.com/news/articles/china-accuses-netherlands-not-working-072232862.html"
+      ],
+      "sources": [
+        "Yahoo/Reuters"
+      ],
+      "titles": [
+        "China accuses Netherlands of not working to fix Nexperia dispute"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "China's commerce ministry continues accusing the Netherlands of inaction on the Nexperia (Wingtech subsidiary) dispute; roughly 70% of Nexperia's chips are packaged in China. Honda and Nissan cut production earlier this year over related shortages. Netherlands suspended its Goods Availability Act seizure order but dispute remains unresolved as of mid-December.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c025",
+      "headline": "Stellantis CEO: 'zero autonomy' as an industry amid Nexperia crisis",
+      "section_hint": null,
+      "urls": [
+        "https://www.scmp.com/tech/tech-war/article/3332814/us-china-tech-war-nexperia-saga-exposes-europes-loosening-grip-chip-supply-chain"
+      ],
+      "sources": [
+        "SCMP"
+      ],
+      "titles": [
+        "Stellantis CEO: 'zero autonomy' as an industry amid Nexperia crisis"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Stellantis CEO Antonio Filosa says the Nexperia standoff shows Europe has 'zero autonomy' in its auto chip supply chain, underscoring European exposure to the China-Netherlands dispute.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c027",
+      "headline": "SK hynix CEO: 2027 will be memory industry's worst shortage year",
+      "section_hint": null,
+      "urls": [
+        "https://www.tomshardware.com/pc-components/dram/sk-hynix-says-2027-will-be-the-worst-year-for-memory-shortage-forecasts-crunch-to-last-until-2030-ceo-shares-grim-outlook-on-the-day-sk-hynix-gets-listed-on-nasdaq"
+      ],
+      "sources": [
+        "Tom's Hardware"
+      ],
+      "titles": [
+        "SK hynix CEO: 2027 will be memory industry's worst shortage year"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "SK hynix CEO calls 2027 the worst year for the memory shortage; SK Group chairman suggests it could last until 2030. DigiTimes reports Samsung, SK hynix and Micron have sold out 2027 DRAM/HBM capacity. TrendForce (Aug 2026 bulletin): 2027 HBM price talks point to steep hikes; one press report cites contract prices rising up to 140%. Counterpoint: SK hynix ~50% of HBM market share in Q2 2026, Samsung 33%, Micron 18%.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-19-c032",
+      "headline": "Fox to acquire Roku for ~$22B enterprise value",
+      "section_hint": null,
+      "urls": [
+        "https://www.mobileworldlive.com/qualcomm/qualcomm-to-buy-ai-software-specialist-modular/"
+      ],
+      "sources": [
+        "Multiple"
+      ],
+      "titles": [
+        "Fox to acquire Roku for ~$22B enterprise value"
+      ],
+      "published": "2026-06",
+      "age_hours": null,
+      "summary": "Fox Corp agreed in June 2026 to acquire Roku at ~$22B enterprise value, expected to close 1H2027 subject to DOJ and other regulatory clearance - part of a wave of distribution/content consolidation alongside the Paramount-WBD deal.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    }
+  ]
+}
