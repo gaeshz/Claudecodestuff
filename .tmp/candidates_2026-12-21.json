@@ -1,0 +1,1693 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T12:09:50.716005+00:00",
+  "params": {
+    "similarity": 82,
+    "max_age_days": 20,
+    "limit": 70,
+    "per_section": 10
+  },
+  "counts": {
+    "input_items": 91,
+    "kept_items": 76,
+    "clusters": 76,
+    "shortlist": 10,
+    "dropped_already_seen": 0,
+    "dropped_too_old": 15,
+    "multi_source_clusters": 0
+  },
+  "shortlist": [
+    {
+      "cluster_id": "2026-12-21-c022",
+      "headline": "Texas PUCT approves Comanche Peak nuclear-Amazon data center power agreement, ramping to 1.2GW by Q4 2027",
+      "section_hint": null,
+      "sources": [
+        "American Nuclear Society"
+      ],
+      "corroboration": 1,
+      "age_hours": 84.2,
+      "score": 4.974,
+      "summary": "Texas PUCT unanimously approved (Dec 11 meeting) a net-metering arrangement sending power from the Comanche Peak nuclear plant to an adjacent Amazon data center; campus ramps from ~100MW to full 1.2GW over four years starting Q4 2027, subject to conditions.",
+      "urls": [
+        "https://www.ans.org/news/2026-12-18/article-8675/texas-commission-approves-comanche-peak-amazon-agreement-to-power-data-center/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-21-c031",
+      "headline": "Micron discloses first custom HBM5 program with large unnamed customer on record Q1 FY2027 earnings",
+      "section_hint": null,
+      "sources": [
+        "Micron earnings call (via CryptoBriefing)"
+      ],
+      "corroboration": 1,
+      "age_hours": 108.2,
+      "score": 4.824,
+      "summary": "Micron's Dec 17 fiscal Q1 2027 earnings call disclosed its first custom HBM5 program with a large unnamed customer alongside record quarterly results, attributed to AI-driven memory demand.",
+      "urls": [
+        "https://cryptobriefing.com/micron-first-custom-hbm5-program/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-21-c049",
+      "headline": "layoffs.fyi: 164,725 tech jobs cut in 2026 across 402 companies; AI a factor in 66% of cuts",
+      "section_hint": null,
+      "sources": [
+        "Design News / layoffs.fyi"
+      ],
+      "corroboration": 1,
+      "age_hours": 108.2,
+      "score": 4.824,
+      "summary": "Layoffs.fyi tracker: 164,725 tech employees cut in 2026 across 402 companies as of Dec 17; AI cited as playing a direct or indirect role in 66% of cuts. TrueUp tracker separately counts 200,000+ global tech job cuts in 2026.",
+      "urls": [
+        "https://www.designnews.com/business/happy-holidays-you-ve-been-let-go"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-21-c068",
+      "headline": "Samsung raises Texas chip investment to $133B with three new fabs",
+      "section_hint": null,
+      "sources": [
+        "TrendForce (via Xenospectrum)"
+      ],
+      "corroboration": 1,
+      "age_hours": 108.2,
+      "score": 4.824,
+      "summary": "Samsung raised its Texas (Taylor) semiconductor investment to $133B covering three new fabs, as TSMC's Arizona 'terafab' buildout and new Texas site also accelerate - underscoring a US advanced-fab investment race among Samsung, TSMC and Micron.",
+      "urls": [
+        "https://xenospectrum.com/en/samsung-tsmc-micron-us-chip-investment/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-21-c072",
+      "headline": "Anthropic Quick Write beta launches in Claude desktop app",
+      "section_hint": null,
+      "sources": [
+        "MarketingProfs AI Update"
+      ],
+      "corroboration": 1,
+      "age_hours": 108.2,
+      "score": 4.824,
+      "summary": "Anthropic launched a Quick Write beta feature in the Claude desktop app.",
+      "urls": [
+        "https://www.marketingprofs.com/opinions/2026/56502/ai-update-december-18-2026-ai-news-and-views-from-the-past-week"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-21-c028",
+      "headline": "Google ships 'Gemini Titanium' frontier cybersecurity model and Nano Banana 3 same week as GPT-6.3 Astra",
+      "section_hint": null,
+      "sources": [
+        "AI release tracker"
+      ],
+      "corroboration": 1,
+      "age_hours": 132.2,
+      "score": 4.674,
+      "summary": "Google released a cybersecurity-focused frontier model dubbed 'Gemini Titanium' (benchmark claims self-reported, unverified) and image model Nano Banana 3 the same week OpenAI shipped Astra.",
+      "urls": [
+        "https://www.nocode.mba/ai-release-tracker/2026/12"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-21-c032",
+      "headline": "Design News: 2026 US manufacturing expansion/reshoring investment totals $2.256 trillion year to date",
+      "section_hint": null,
+      "sources": [
+        "Design News / IndustrialSage"
+      ],
+      "corroboration": 1,
+      "age_hours": 132.2,
+      "score": 4.674,
+      "summary": "US manufacturing expansions (reshoring, FDI, domestic expansion) of $50M+ totaled $2.256T so far in 2026. Manufacturing investment tax credit requires significant physical work or 5% of project cost spent by Dec 31, 2026 to qualify; Sens. Cornyn and Kelly introduced bipartisan legislation addressing the deadline.",
+      "urls": [
+        "https://www.designnews.com/industry/us-reshoring-accelerates-despite-policy-uncertainties-and-skilled-worker-shortages"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-21-c035",
+      "headline": "X-energy and Tract explore up to two 960MW SMR nuclear plants for western US data center campuses",
+      "section_hint": null,
+      "sources": [
+        "Construction Review Online"
+      ],
+      "corroboration": 1,
+      "age_hours": 132.2,
+      "score": 4.674,
+      "summary": "X-energy and Tract signed preliminary agreements (announced Dec 16) to explore up to two 12-reactor Xe-100 SMR facilities (960MW each) at Tract data center campuses in the western US; company cautions the partnership may not progress past exploratory stage.",
+      "urls": [
+        "https://constructionreviewonline.com/x-energy-and-tract-explore-two-960-mw-nuclear-plants-for-western-u-s-data-center-campuses/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-21-c036",
+      "headline": "Skylo launches full commercial direct-to-device telco stack for carriers and satellite operators",
+      "section_hint": null,
+      "sources": [
+        "SatNews"
+      ],
+      "corroboration": 1,
+      "age_hours": 132.2,
+      "score": 4.674,
+      "summary": "Skylo announced commercial availability of its full D2D telecom stack for carriers, satellite operators and governments.",
+      "urls": [
+        "https://satnews.com/2026/12/16/skylo-launches-full-commercial-direct-to-device-telecommunications-stack-for-carriers-and-satellite-operators/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-21-c007",
+      "headline": "BIS interim final rule imposes worldwide license requirement on quantum computing and advanced-semiconductor technologies",
+      "section_hint": null,
+      "sources": [
+        "Steptoe / Morgan Lewis"
+      ],
+      "corroboration": 1,
+      "age_hours": 156.2,
+      "score": 4.524,
+      "summary": "BIS filed an interim final rule Dec 11, published Dec 15, 2026, adding four new ECCNs (3A004, 3D007, 3D008, 3E005) under a new 'Regional Stability' reason for control, imposing a WORLDWIDE (not just China) license requirement on quantum computing commodities/technology/software and advanced-semiconductor development/production technology. China's commerce ministry said Dec 14 it would take measures to safeguard its interests and urged the US to reverse the rules; comments reportedly due mid-February 2027.",
+      "urls": [
+        "https://www.steptoe.com/en/news-publications/international-compliance-blog/bis-imposes-worldwide-license-requirement-on-critical-quantum-and-semiconductor-technologies.html"
+      ]
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "2026-12-21-c022",
+      "headline": "Texas PUCT approves Comanche Peak nuclear-Amazon data center power agreement, ramping to 1.2GW by Q4 2027",
+      "section_hint": null,
+      "urls": [
+        "https://www.ans.org/news/2026-12-18/article-8675/texas-commission-approves-comanche-peak-amazon-agreement-to-power-data-center/"
+      ],
+      "sources": [
+        "American Nuclear Society"
+      ],
+      "titles": [
+        "Texas PUCT approves Comanche Peak nuclear-Amazon data center power agreement, ramping to 1.2GW by Q4 2027"
+      ],
+      "published": "2026-12-18",
+      "age_hours": 84.2,
+      "summary": "Texas PUCT unanimously approved (Dec 11 meeting) a net-metering arrangement sending power from the Comanche Peak nuclear plant to an adjacent Amazon data center; campus ramps from ~100MW to full 1.2GW over four years starting Q4 2027, subject to conditions.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.974
+    },
+    {
+      "cluster_id": "2026-12-21-c031",
+      "headline": "Micron discloses first custom HBM5 program with large unnamed customer on record Q1 FY2027 earnings",
+      "section_hint": null,
+      "urls": [
+        "https://cryptobriefing.com/micron-first-custom-hbm5-program/"
+      ],
+      "sources": [
+        "Micron earnings call (via CryptoBriefing)"
+      ],
+      "titles": [
+        "Micron discloses first custom HBM5 program with large unnamed customer on record Q1 FY2027 earnings"
+      ],
+      "published": "2026-12-17",
+      "age_hours": 108.2,
+      "summary": "Micron's Dec 17 fiscal Q1 2027 earnings call disclosed its first custom HBM5 program with a large unnamed customer alongside record quarterly results, attributed to AI-driven memory demand.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.824
+    },
+    {
+      "cluster_id": "2026-12-21-c049",
+      "headline": "layoffs.fyi: 164,725 tech jobs cut in 2026 across 402 companies; AI a factor in 66% of cuts",
+      "section_hint": null,
+      "urls": [
+        "https://www.designnews.com/business/happy-holidays-you-ve-been-let-go"
+      ],
+      "sources": [
+        "Design News / layoffs.fyi"
+      ],
+      "titles": [
+        "layoffs.fyi: 164,725 tech jobs cut in 2026 across 402 companies; AI a factor in 66% of cuts"
+      ],
+      "published": "2026-12-17",
+      "age_hours": 108.2,
+      "summary": "Layoffs.fyi tracker: 164,725 tech employees cut in 2026 across 402 companies as of Dec 17; AI cited as playing a direct or indirect role in 66% of cuts. TrueUp tracker separately counts 200,000+ global tech job cuts in 2026.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.824
+    },
+    {
+      "cluster_id": "2026-12-21-c068",
+      "headline": "Samsung raises Texas chip investment to $133B with three new fabs",
+      "section_hint": null,
+      "urls": [
+        "https://xenospectrum.com/en/samsung-tsmc-micron-us-chip-investment/"
+      ],
+      "sources": [
+        "TrendForce (via Xenospectrum)"
+      ],
+      "titles": [
+        "Samsung raises Texas chip investment to $133B with three new fabs"
+      ],
+      "published": "2026-12-17",
+      "age_hours": 108.2,
+      "summary": "Samsung raised its Texas (Taylor) semiconductor investment to $133B covering three new fabs, as TSMC's Arizona 'terafab' buildout and new Texas site also accelerate - underscoring a US advanced-fab investment race among Samsung, TSMC and Micron.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.824
+    },
+    {
+      "cluster_id": "2026-12-21-c072",
+      "headline": "Anthropic Quick Write beta launches in Claude desktop app",
+      "section_hint": null,
+      "urls": [
+        "https://www.marketingprofs.com/opinions/2026/56502/ai-update-december-18-2026-ai-news-and-views-from-the-past-week"
+      ],
+      "sources": [
+        "MarketingProfs AI Update"
+      ],
+      "titles": [
+        "Anthropic Quick Write beta launches in Claude desktop app"
+      ],
+      "published": "2026-12-17",
+      "age_hours": 108.2,
+      "summary": "Anthropic launched a Quick Write beta feature in the Claude desktop app.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.824
+    },
+    {
+      "cluster_id": "2026-12-21-c028",
+      "headline": "Google ships 'Gemini Titanium' frontier cybersecurity model and Nano Banana 3 same week as GPT-6.3 Astra",
+      "section_hint": null,
+      "urls": [
+        "https://www.nocode.mba/ai-release-tracker/2026/12"
+      ],
+      "sources": [
+        "AI release tracker"
+      ],
+      "titles": [
+        "Google ships 'Gemini Titanium' frontier cybersecurity model and Nano Banana 3 same week as GPT-6.3 Astra"
+      ],
+      "published": "2026-12-16",
+      "age_hours": 132.2,
+      "summary": "Google released a cybersecurity-focused frontier model dubbed 'Gemini Titanium' (benchmark claims self-reported, unverified) and image model Nano Banana 3 the same week OpenAI shipped Astra.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.674
+    },
+    {
+      "cluster_id": "2026-12-21-c032",
+      "headline": "Design News: 2026 US manufacturing expansion/reshoring investment totals $2.256 trillion year to date",
+      "section_hint": null,
+      "urls": [
+        "https://www.designnews.com/industry/us-reshoring-accelerates-despite-policy-uncertainties-and-skilled-worker-shortages"
+      ],
+      "sources": [
+        "Design News / IndustrialSage"
+      ],
+      "titles": [
+        "Design News: 2026 US manufacturing expansion/reshoring investment totals $2.256 trillion year to date"
+      ],
+      "published": "2026-12-16",
+      "age_hours": 132.2,
+      "summary": "US manufacturing expansions (reshoring, FDI, domestic expansion) of $50M+ totaled $2.256T so far in 2026. Manufacturing investment tax credit requires significant physical work or 5% of project cost spent by Dec 31, 2026 to qualify; Sens. Cornyn and Kelly introduced bipartisan legislation addressing the deadline.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.674
+    },
+    {
+      "cluster_id": "2026-12-21-c035",
+      "headline": "X-energy and Tract explore up to two 960MW SMR nuclear plants for western US data center campuses",
+      "section_hint": null,
+      "urls": [
+        "https://constructionreviewonline.com/x-energy-and-tract-explore-two-960-mw-nuclear-plants-for-western-u-s-data-center-campuses/"
+      ],
+      "sources": [
+        "Construction Review Online"
+      ],
+      "titles": [
+        "X-energy and Tract explore up to two 960MW SMR nuclear plants for western US data center campuses"
+      ],
+      "published": "2026-12-16",
+      "age_hours": 132.2,
+      "summary": "X-energy and Tract signed preliminary agreements (announced Dec 16) to explore up to two 12-reactor Xe-100 SMR facilities (960MW each) at Tract data center campuses in the western US; company cautions the partnership may not progress past exploratory stage.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.674
+    },
+    {
+      "cluster_id": "2026-12-21-c036",
+      "headline": "Skylo launches full commercial direct-to-device telco stack for carriers and satellite operators",
+      "section_hint": null,
+      "urls": [
+        "https://satnews.com/2026/12/16/skylo-launches-full-commercial-direct-to-device-telecommunications-stack-for-carriers-and-satellite-operators/"
+      ],
+      "sources": [
+        "SatNews"
+      ],
+      "titles": [
+        "Skylo launches full commercial direct-to-device telco stack for carriers and satellite operators"
+      ],
+      "published": "2026-12-16",
+      "age_hours": 132.2,
+      "summary": "Skylo announced commercial availability of its full D2D telecom stack for carriers, satellite operators and governments.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.674
+    },
+    {
+      "cluster_id": "2026-12-21-c007",
+      "headline": "BIS interim final rule imposes worldwide license requirement on quantum computing and advanced-semiconductor technologies",
+      "section_hint": null,
+      "urls": [
+        "https://www.steptoe.com/en/news-publications/international-compliance-blog/bis-imposes-worldwide-license-requirement-on-critical-quantum-and-semiconductor-technologies.html"
+      ],
+      "sources": [
+        "Steptoe / Morgan Lewis"
+      ],
+      "titles": [
+        "BIS interim final rule imposes worldwide license requirement on quantum computing and advanced-semiconductor technologies"
+      ],
+      "published": "2026-12-15",
+      "age_hours": 156.2,
+      "summary": "BIS filed an interim final rule Dec 11, published Dec 15, 2026, adding four new ECCNs (3A004, 3D007, 3D008, 3E005) under a new 'Regional Stability' reason for control, imposing a WORLDWIDE (not just China) license requirement on quantum computing commodities/technology/software and advanced-semiconductor development/production technology. China's commerce ministry said Dec 14 it would take measures to safeguard its interests and urged the US to reverse the rules; comments reportedly due mid-February 2027.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.524
+    },
+    {
+      "cluster_id": "2026-12-21-c014",
+      "headline": "SK hynix presents HBM STCO platform at IEDM 2026, argues optimal memory architecture varies by AI service type",
+      "section_hint": null,
+      "urls": [
+        "https://news.skhynix.com/en/hbm-stco-in-iedm-2026/"
+      ],
+      "sources": [
+        "SK hynix"
+      ],
+      "titles": [
+        "SK hynix presents HBM STCO platform at IEDM 2026, argues optimal memory architecture varies by AI service type"
+      ],
+      "published": "2026-12-15",
+      "age_hours": 156.2,
+      "summary": "SK hynix presented its HBM STCO (system-technology co-optimization) platform at IEDM 2026 in San Francisco, arguing memory architecture should be tailored to AI service type rather than one-size-fits-all.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.524
+    },
+    {
+      "cluster_id": "2026-12-21-c033",
+      "headline": "Mercor cyberattack; Google suspends work with AI data-labeling partner Mercor pending investigation",
+      "section_hint": null,
+      "urls": [
+        "https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26.amp"
+      ],
+      "sources": [
+        "Fox News"
+      ],
+      "titles": [
+        "Mercor cyberattack; Google suspends work with AI data-labeling partner Mercor pending investigation"
+      ],
+      "published": "2026-12-15",
+      "age_hours": 156.2,
+      "summary": "AI data-labeling startup Mercor suffered a cyberattack that could expose customer data; Google reportedly suspended work with Mercor while it investigates.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.524
+    },
+    {
+      "cluster_id": "2026-12-21-c038",
+      "headline": "Anthropic calls for 2027 legislation requiring outside safety inspectors for major AI companies",
+      "section_hint": null,
+      "urls": [
+        "https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26.amp"
+      ],
+      "sources": [
+        "Fox News"
+      ],
+      "titles": [
+        "Anthropic calls for 2027 legislation requiring outside safety inspectors for major AI companies"
+      ],
+      "published": "2026-12-15",
+      "age_hours": 156.2,
+      "summary": "Anthropic said it wants lawmakers to pass 2027 legislation requiring major AI companies to bring in outside safety inspectors, a model it says it is already pursuing itself. OpenAI said it is 'not pursuing full recursive self-improvement'; Anthropic was accused of hypocrisy over the matter.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.524
+    },
+    {
+      "cluster_id": "2026-12-21-c042",
+      "headline": "AST SpaceMobile and AT&T complete seamless satellite-to-terrestrial live voice/data handoffs",
+      "section_hint": null,
+      "urls": [
+        "https://satnews.com/2026/12/15/ast-spacemobile-and-att-complete-seamless-satellite-to-terrestrial-live-voice-and-data-handoffs/"
+      ],
+      "sources": [
+        "SatNews"
+      ],
+      "titles": [
+        "AST SpaceMobile and AT&T complete seamless satellite-to-terrestrial live voice/data handoffs"
+      ],
+      "published": "2026-12-15",
+      "age_hours": 156.2,
+      "summary": "AST SpaceMobile/AT&T completed live voice and data handoffs between satellite and terrestrial networks, building on the Oct 2026 AT&T/T-Mobile/Verizon joint venture to standardize satellite supplemental coverage.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.524
+    },
+    {
+      "cluster_id": "2026-12-21-c046",
+      "headline": "Altman and Brockman pitch Congress on new federal AI agency to cap frontier AI capabilities",
+      "section_hint": null,
+      "urls": [
+        "https://opentools.ai/news/house-democrats-ai-bill-of-rights-10-points-frontier-model-review-kill-switch-vote"
+      ],
+      "sources": [
+        "Industry aggregator"
+      ],
+      "titles": [
+        "Altman and Brockman pitch Congress on new federal AI agency to cap frontier AI capabilities"
+      ],
+      "published": "2026-12-15",
+      "age_hours": 156.2,
+      "summary": "Sam Altman and Greg Brockman reportedly pitched Congress and the Trump administration on creating a new federal AI agency empowered to cap frontier AI model capabilities.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.524
+    },
+    {
+      "cluster_id": "2026-12-21-c051",
+      "headline": "OpenAI, Anthropic, Meta disrupt AI-enabled scheme luring job seekers into Russia's war",
+      "section_hint": null,
+      "urls": [
+        "https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26.amp"
+      ],
+      "sources": [
+        "Fox News"
+      ],
+      "titles": [
+        "OpenAI, Anthropic, Meta disrupt AI-enabled scheme luring job seekers into Russia's war"
+      ],
+      "published": "2026-12-15",
+      "age_hours": 156.2,
+      "summary": "The three AI labs jointly disrupted a scheme using AI to lure job seekers into supporting Russia's war effort; senators separately called for prosecution if AI tools cause harm, with Sam Altman weighing executive liability exposure.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.524
+    },
+    {
+      "cluster_id": "2026-12-21-c063",
+      "headline": "TSMC selects Brazos County, Texas for new 2nm-plus fab targeting 2031 launch",
+      "section_hint": null,
+      "urls": [
+        "https://www.tomshardware.com/tech-industry/semiconductors/analyzing-tsmcs-fab-expansion-roadmap-multi-fab-n2-ramp-cowos-soic-and-uncorking-bottlenecks"
+      ],
+      "sources": [
+        "Tom's Hardware / Texas Governor's office"
+      ],
+      "titles": [
+        "TSMC selects Brazos County, Texas for new 2nm-plus fab targeting 2031 launch"
+      ],
+      "published": "2026-12-15",
+      "age_hours": 156.2,
+      "summary": "Texas Governor Greg Abbott announced TSMC chose Brazos County as a second US advanced-node hub targeting 2031 launch; TSMC also extending Kumamoto, Japan investment to 3nm with $17B additional investment.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.524
+    },
+    {
+      "cluster_id": "2026-12-21-c013",
+      "headline": "China commerce ministry: will take necessary measures and urges US to reverse new December export-control rules",
+      "section_hint": null,
+      "urls": [
+        "https://cryptobriefing.com/china-vows-measures-us-quantum-chip-export-controls/"
+      ],
+      "sources": [
+        "CryptoBriefing"
+      ],
+      "titles": [
+        "China commerce ministry: will take necessary measures and urges US to reverse new December export-control rules"
+      ],
+      "published": "2026-12-14",
+      "age_hours": 180.2,
+      "summary": "China's commerce ministry statement Dec 14, 2026 responding to the new BIS quantum/semiconductor export controls, saying it will assess the rules and take necessary measures to safeguard its interests.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.374
+    },
+    {
+      "cluster_id": "2026-12-21-c053",
+      "headline": "Diginomica: AI has not yet delivered the apocalyptic software disruption predicted",
+      "section_hint": null,
+      "urls": [
+        "https://diginomica.com/node/31643"
+      ],
+      "sources": [
+        "Diginomica"
+      ],
+      "titles": [
+        "Diginomica: AI has not yet delivered the apocalyptic software disruption predicted"
+      ],
+      "published": "2026-12-14",
+      "age_hours": 180.2,
+      "summary": "Skeptical take arguing AI's impact on traditional software is real but not yet the apocalyptic event doomsayers predicted for 2026.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.374
+    },
+    {
+      "cluster_id": "2026-12-21-c054",
+      "headline": "CrowdStrike's $43.9B Zscaler deal among record 219 cybersecurity deals in H1 2026",
+      "section_hint": null,
+      "urls": [
+        "https://paasa.com/blog/cybersecurity-in-2026-consolidation-ai-agents-platform-war.md"
+      ],
+      "sources": [
+        "Paasa newsletter"
+      ],
+      "titles": [
+        "CrowdStrike's $43.9B Zscaler deal among record 219 cybersecurity deals in H1 2026"
+      ],
+      "published": "2026-12-14",
+      "age_hours": 180.2,
+      "summary": "Momentum Cyber counted 219 cybersecurity deals in H1 2026, highest on record for the period; CrowdStrike's pending $43.9B Zscaler acquisition (announced Nov 2026) is among the largest, alongside a wave of AI-agent security and identity-governance M&A.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.374
+    },
+    {
+      "cluster_id": "2026-12-21-c023",
+      "headline": "US quantum-computing export controls (worldwide) layered onto existing China-focused chip licensing regime",
+      "section_hint": null,
+      "urls": [
+        "https://techxplore.com/archive/12-12-2026/"
+      ],
+      "sources": [
+        "TechXplore"
+      ],
+      "titles": [
+        "US quantum-computing export controls (worldwide) layered onto existing China-focused chip licensing regime"
+      ],
+      "published": "2026-12-12",
+      "age_hours": 228.2,
+      "summary": "Confirms the Dec 2026 BIS move extending export controls to quantum computing technology, corroborating the Steptoe/Morgan Lewis reporting on the Dec 11/15 interim final rule.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 4.074
+    },
+    {
+      "cluster_id": "2026-12-21-c029",
+      "headline": "Congressional Research Service updates report on US export controls on China advanced semiconductors",
+      "section_hint": null,
+      "urls": [
+        "https://www.everycrsreport.com/reports/R48642.html"
+      ],
+      "sources": [
+        "CRS"
+      ],
+      "titles": [
+        "Congressional Research Service updates report on US export controls on China advanced semiconductors"
+      ],
+      "published": "2026-12-11",
+      "age_hours": 252.2,
+      "summary": "CRS updated R48642 'U.S. Export Controls and China: Advanced Semiconductors' Dec 11, 2026, reflecting the new BIS quantum/semiconductor rule and ongoing H200 licensing dynamics.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.924
+    },
+    {
+      "cluster_id": "2026-12-21-c071",
+      "headline": "OpenAI GPT-6.3 'Astra' released Dec 11, limited rollout first",
+      "section_hint": null,
+      "urls": [
+        "https://essamamdani.com/blog/ai-model-releases-december-2026.md"
+      ],
+      "sources": [
+        "AI release tracker"
+      ],
+      "titles": [
+        "OpenAI GPT-6.3 'Astra' released Dec 11, limited rollout first"
+      ],
+      "published": "2026-12-11",
+      "age_hours": 252.2,
+      "summary": "OpenAI released GPT-6.3 'Astra' on Dec 11, 2026, initially to a select group ahead of broader availability.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.924
+    },
+    {
+      "cluster_id": "2026-12-21-c073",
+      "headline": "Enterprise AI scaling rises to 44% from 38% year over year",
+      "section_hint": null,
+      "urls": [
+        "https://welcome.ai/content/enterprise-ai-scaling-reaches-44-as-companies-redesign-workflows"
+      ],
+      "sources": [
+        "welcome.ai"
+      ],
+      "titles": [
+        "Enterprise AI scaling rises to 44% from 38% year over year"
+      ],
+      "published": "2026-12-11",
+      "age_hours": 252.2,
+      "summary": "Report finds enterprise AI scaling (orgs moving beyond pilot) rose to 44% from 38% YoY as companies redesign workflows around agents.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.924
+    },
+    {
+      "cluster_id": "2026-12-21-c006",
+      "headline": "Dell'Oro: Top 4 US cloud providers raised data center capex 85% YoY in Q3 2026; power availability now the binding constraint",
+      "section_hint": null,
+      "urls": [
+        "https://www.ciodive.com/news/hyperscaler-capex-cloud-ai-building-boom-bubble-srg/808618/"
+      ],
+      "sources": [
+        "Dell'Oro Group (via CIO Dive)"
+      ],
+      "titles": [
+        "Dell'Oro: Top 4 US cloud providers raised data center capex 85% YoY in Q3 2026; power availability now the binding constraint"
+      ],
+      "published": "2026-12-10",
+      "age_hours": 276.2,
+      "summary": "Dell'Oro's Dec 10, 2026 report: Top 4 US cloud providers' data center capex rose 85% YoY in Q3 2026 (broader market +95% YoY); worldwide data center IT load demand projected to exceed 30GW in 2026; power availability, not capital, is now the primary constraint on further capex growth.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.774
+    },
+    {
+      "cluster_id": "2026-12-21-c003",
+      "headline": "2026 hyperscaler capex guidance approaches $740B combined (Big 4) vs $455.8B spent in 2025; 'Big Five' with Meta/Oracle above $600B (+36%)",
+      "section_hint": null,
+      "urls": [
+        "https://www.mobileworldlive.com/ai-cloud/ai-spending-spree-closes-in-on-1-trillion/"
+      ],
+      "sources": [
+        "Mobile World Live"
+      ],
+      "titles": [
+        "2026 hyperscaler capex guidance approaches $740B combined (Big 4) vs $455.8B spent in 2025; 'Big Five' with Meta/Oracle above $600B (+36%)"
+      ],
+      "published": "2026-12-09",
+      "age_hours": 300.2,
+      "summary": "Upper-end 2026 guidance for the Big 4 hyperscalers combined sits near $740B vs $455.8B in 2025; Amazon ~$220B, Alphabet $195-205B; adding Meta and Oracle, the 'Big Five' total tops $600B, +36% YoY; big tech issued $100B+ in bonds in 2026 to fund AI capex.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.624
+    },
+    {
+      "cluster_id": "2026-12-21-c039",
+      "headline": "Space42/Viasat D2D joint venture Equatys awards Viasat $2.6B contract for first 160 satellites",
+      "section_hint": null,
+      "urls": [
+        "https://satnews.com/category/services-applications/satellite-communications/page/6/"
+      ],
+      "sources": [
+        "SatNews"
+      ],
+      "titles": [
+        "Space42/Viasat D2D joint venture Equatys awards Viasat $2.6B contract for first 160 satellites"
+      ],
+      "published": "2026-12-09",
+      "age_hours": 300.2,
+      "summary": "Space42 and Viasat formally established the Equatys direct-to-device joint venture and awarded Viasat a $2.6B contract for the first 160 satellites.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.624
+    },
+    {
+      "cluster_id": "2026-12-21-c009",
+      "headline": "SpaceX Starlink D2C: carriers say few will pay for satellite service; Musk says gen-2 satellites launch next year",
+      "section_hint": null,
+      "urls": [
+        "https://satnews.com/2026/12/08/spacex-is-buying-its-way-into-wireless-carriers-say-few-will-pay-for-satellite-service/"
+      ],
+      "sources": [
+        "SatNews"
+      ],
+      "titles": [
+        "SpaceX Starlink D2C: carriers say few will pay for satellite service; Musk says gen-2 satellites launch next year"
+      ],
+      "published": "2026-12-08",
+      "age_hours": 324.2,
+      "summary": "Analysis questioning Starlink D2C commercial viability even as Musk says second-generation direct-to-cell satellites begin launching next year; Starlink D2C already live commercially in Philippines (Globe), US (T-Mobile), New Zealand (One NZ); Chinese operator Spacesail claims first direct-to-cell voice calls using unmodified phones.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.474
+    },
+    {
+      "cluster_id": "2026-12-21-c047",
+      "headline": "Gartner: building AI is now cheap - competitive advantage shifts to deciding what NOT to build",
+      "section_hint": null,
+      "urls": [
+        "https://www.gartner.com/en/documents/7266230"
+      ],
+      "sources": [
+        "Gartner"
+      ],
+      "titles": [
+        "Gartner: building AI is now cheap - competitive advantage shifts to deciding what NOT to build"
+      ],
+      "published": "2026-12-08",
+      "age_hours": 324.2,
+      "summary": "Gartner's Dec 8, 2026 guidance to tech CEOs: because building AI capability is now cheap and widely available, competitive advantage comes from a disciplined decision framework for what not to build, not from building more.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.474
+    },
+    {
+      "cluster_id": "2026-12-21-c058",
+      "headline": "Alphabet doubles 2026 capex to $180 billion; TSMC approves $45 billion fab package",
+      "section_hint": null,
+      "urls": [
+        "https://www.tomshardware.com/tech-industry/big-tech"
+      ],
+      "sources": [
+        "Tom's Hardware"
+      ],
+      "titles": [
+        "Alphabet doubles 2026 capex to $180 billion; TSMC approves $45 billion fab package"
+      ],
+      "published": "2026-12-08",
+      "age_hours": 324.2,
+      "summary": "Infrastructure spending roundup: Alphabet capex rising to $180B in 2026; TSMC approved a $45B fab spending package; Amazon reportedly set to build UK's largest data center at the former Redcar steelworks.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.474
+    },
+    {
+      "cluster_id": "2026-12-21-c069",
+      "headline": "WhatsApp faces Dec 31 deadline under India SIM-binding rules",
+      "section_hint": null,
+      "urls": [
+        "https://www.tomshardware.com/tech-industry/big-tech"
+      ],
+      "sources": [
+        "Tom's Hardware"
+      ],
+      "titles": [
+        "WhatsApp faces Dec 31 deadline under India SIM-binding rules"
+      ],
+      "published": "2026-12-08",
+      "age_hours": 324.2,
+      "summary": "WhatsApp reportedly faces a December 31 deadline to comply with India's new SIM-binding regulatory rules.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.474
+    },
+    {
+      "cluster_id": "2026-12-21-c002",
+      "headline": "Google and Amazon accelerate custom AI ASIC development and mass production amid Nvidia export-control and HBM-allocation risk",
+      "section_hint": null,
+      "urls": [
+        "https://www.mt.co.kr/en/industry/2026/12/07/2026120715474125941"
+      ],
+      "sources": [
+        "Korean industry press"
+      ],
+      "titles": [
+        "Google and Amazon accelerate custom AI ASIC development and mass production amid Nvidia export-control and HBM-allocation risk"
+      ],
+      "published": "2026-12-07",
+      "age_hours": 348.2,
+      "summary": "Report says Google and Amazon are accelerating in-house AI chip development/production, flagging risk from US export controls on Nvidia chips, slower AI server market growth, and adjustments to per-server HBM content.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.324
+    },
+    {
+      "cluster_id": "2026-12-21-c008",
+      "headline": "US SaaSpocalypse: Snowflake, Databricks, CrowdStrike rise as buyers cut customer-service and design software spend",
+      "section_hint": null,
+      "urls": [
+        "https://venturebeat.com/ai/the-saaspocalypse-has-winners-snowflake-databricks-and-crowdstrike-soar-while-buyers-cut-customer-service-and-design-software"
+      ],
+      "sources": [
+        "VentureBeat"
+      ],
+      "titles": [
+        "US SaaSpocalypse: Snowflake, Databricks, CrowdStrike rise as buyers cut customer-service and design software spend"
+      ],
+      "published": "2026-12-07",
+      "age_hours": 348.2,
+      "summary": "Share prices track through Dec 7, 2026: Snowflake, Databricks and CrowdStrike gaining as enterprise buyers cut spend on customer-service and design software amid AI disruption narrative.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.324
+    },
+    {
+      "cluster_id": "2026-12-21-c026",
+      "headline": "Google enterprise agent expansion week of Dec 7: governance controls, new integrations, image capabilities",
+      "section_hint": null,
+      "urls": [
+        "https://www.softwarereviews.com/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-7-2026"
+      ],
+      "sources": [
+        "SoftwareReviews"
+      ],
+      "titles": [
+        "Google enterprise agent expansion week of Dec 7: governance controls, new integrations, image capabilities"
+      ],
+      "published": "2026-12-07",
+      "age_hours": 348.2,
+      "summary": "Google had the broadest enterprise AI announcement set the week of Dec 7: global expansion of its business agent plus new governance controls and image capabilities.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.324
+    },
+    {
+      "cluster_id": "2026-12-21-c055",
+      "headline": "Foxconn December sales consensus implies ~20% sequential drop from November record",
+      "section_hint": null,
+      "urls": [
+        "https://www.techtimes.com/articles/332290/20261207/foxconn-november-sales-hit-record-analyst-consensus-implies-december-nearly-20-below-november.htm"
+      ],
+      "sources": [
+        "Tech Times"
+      ],
+      "titles": [
+        "Foxconn December sales consensus implies ~20% sequential drop from November record"
+      ],
+      "published": "2026-12-07",
+      "age_hours": 348.2,
+      "summary": "Analyst consensus implies Foxconn December 2026 sales near NT$1.01T, roughly 20% below November's record, despite a strongly positive AI-server demand narrative; December figures due Jan 5, 2027.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.324
+    },
+    {
+      "cluster_id": "2026-12-21-c057",
+      "headline": "European Commission adopts new merger-assessment guidelines effective Jan 1, 2027",
+      "section_hint": null,
+      "urls": [
+        "https://www.sidley.com/en/insights/newsupdates/2026/12/december-antitrust-and-competition-bulletin-top-of-mind-global-antitrust-issues"
+      ],
+      "sources": [
+        "Sidley Austin"
+      ],
+      "titles": [
+        "European Commission adopts new merger-assessment guidelines effective Jan 1, 2027"
+      ],
+      "published": "2026-12-07",
+      "age_hours": 348.2,
+      "summary": "The European Commission adopted new Guidelines on the Assessment of Horizontal/Non-Horizontal Mergers on Dec 7, 2026, applying from Jan 1, 2027.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 3.324
+    },
+    {
+      "cluster_id": "2026-12-21-c037",
+      "headline": "Jensen Huang testified before Senate Banking Committee Dec 3 amid lobbying push on export policy",
+      "section_hint": null,
+      "urls": [
+        "https://techpolicy.press/november-2026-us-tech-policy-roundup"
+      ],
+      "sources": [
+        "Tech Policy Press"
+      ],
+      "titles": [
+        "Jensen Huang testified before Senate Banking Committee Dec 3 amid lobbying push on export policy"
+      ],
+      "published": "2026-12-03",
+      "age_hours": 444.2,
+      "summary": "Nvidia's Jensen Huang testified before House and Senate panels in early December, including a Dec 3 Senate Banking Committee hearing, amid an intensive Nvidia lobbying push on export and AI policy.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.724
+    },
+    {
+      "cluster_id": "2026-12-21-c062",
+      "headline": "Anthropic cryptography warning: China likely close to ECC-breaking capability",
+      "section_hint": null,
+      "urls": [
+        "https://t.me/s/innovfeed"
+      ],
+      "sources": [
+        "Industry briefing"
+      ],
+      "titles": [
+        "Anthropic cryptography warning: China likely close to ECC-breaking capability"
+      ],
+      "published": "2026-12-02",
+      "age_hours": 468.2,
+      "summary": "At a Dec 2 briefing Anthropic reportedly said cracking ECC encryption would cost hundreds of millions to billions of dollars and that China was likely close to finding ECC weaknesses.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.574
+    },
+    {
+      "cluster_id": "2026-12-21-c000",
+      "headline": "EY: 83% of tech executives prioritizing joint ventures/alliances in coming months; less than a third confident in responsible-AI strategy",
+      "section_hint": null,
+      "urls": [
+        "https://www.ey.com/en_uk/insights/tech-sector/top-10-opportunities-for-technology-companies-in-2026"
+      ],
+      "sources": [
+        "EY"
+      ],
+      "titles": [
+        "EY: 83% of tech executives prioritizing joint ventures/alliances in coming months; less than a third confident in responsible-AI strategy"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "EY poll: 83% of tech executives are prioritizing partnerships/joint ventures over the coming months; fewer than a third report high confidence in their organization's ethics/responsible-AI strategy.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c001",
+      "headline": "IEA: rare-earth magnet supply among most geographically concentrated of critical minerals; China expanded export controls Oct 2025",
+      "section_hint": null,
+      "urls": [
+        "https://iea.org/reports/rare-earth-elements/executive-summary"
+      ],
+      "sources": [
+        "IEA"
+      ],
+      "titles": [
+        "IEA: rare-earth magnet supply among most geographically concentrated of critical minerals; China expanded export controls Oct 2025"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "Planned downstream rare-earth magnet/metal capacity outside China is only about a third (~18kt REE content) of what would be needed; China expanded export controls in Oct 2025 to five additional elements.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c004",
+      "headline": "House Foreign Affairs Committee: only ~879,000 of 3.4 million requested AI chips approved for Chinese firms Dec 2025-May 2026",
+      "section_hint": null,
+      "urls": [
+        "https://io-fund.com/ai-stocks/us-chip-export-controls-china-loopholes"
+      ],
+      "sources": [
+        "I/O Fund"
+      ],
+      "titles": [
+        "House Foreign Affairs Committee: only ~879,000 of 3.4 million requested AI chips approved for Chinese firms Dec 2025-May 2026"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "HFAC analysis reportedly found roughly a quarter of requested advanced AI chip export licenses for China-linked firms were approved in the Dec 2025-May 2026 window, under the Nov 16 rule requiring licenses for chips to overseas data centers serving China-headquartered customers above 12M TPP (effective Nov 19).",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c005",
+      "headline": "CFR: AI-enabled materials research accelerating critical-minerals discovery, mapping and recovery from mine tailings/coal ash",
+      "section_hint": null,
+      "urls": [
+        "https://www.cfr.org/report/leapfrogging-chinas-critical-minerals-dominance/"
+      ],
+      "sources": [
+        "Council on Foreign Relations"
+      ],
+      "titles": [
+        "CFR: AI-enabled materials research accelerating critical-minerals discovery, mapping and recovery from mine tailings/coal ash"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "CFR report urges making innovation central to US critical-minerals strategy; highlights AI-accelerated materials research and modular recovery technologies (tailings, coal ash, industrial byproducts) that can reach commercial scale faster than traditional mining.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c010",
+      "headline": "Texas regulators pause new data center grid-connection requests pending audit of speculative/duplicate projects",
+      "section_hint": null,
+      "urls": [
+        "https://www.utilitydive.com/news/the-data-center-boom-continues-apace-but-projects-face-mounting-obstacles/830496/"
+      ],
+      "sources": [
+        "Utility Dive"
+      ],
+      "titles": [
+        "Texas regulators pause new data center grid-connection requests pending audit of speculative/duplicate projects"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "Texas has reportedly paused processing new data center grid interconnection requests while regulators audit the project pipeline for speculative or duplicate capacity requests.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c011",
+      "headline": "Forrester Predictions 2027: AI to reach 20% of business technology spend; global tech spending to hit $6.1 trillion",
+      "section_hint": null,
+      "urls": [
+        "https://www.forrester.com/press-newsroom/forresters-2027-technology-and-security-predictions-ai-will-account-for-20-of-all-business-technology-spend/"
+      ],
+      "sources": [
+        "Forrester"
+      ],
+      "titles": [
+        "Forrester Predictions 2027: AI to reach 20% of business technology spend; global tech spending to hit $6.1 trillion"
+      ],
+      "published": "2026-10",
+      "age_hours": null,
+      "summary": "Forrester's 2027 predictions: AI will account for 20% of all business technology spend; global technology spending forecast to reach $6.1T in 2027; theme is 'the pursuit and peril of control' as leaders scrutinize ROI on early AI bets.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c012",
+      "headline": "Synergy Research: Q3 2026 global cloud infrastructure revenue ~$168B, up over 2x vs 2024; AI services ~1/3 of market",
+      "section_hint": null,
+      "urls": [
+        "https://www.datacenterdynamics.com/en/news/synergy-enterprise-cloud-infrastructure-spending-jumped-55-yoy-in-q3/"
+      ],
+      "sources": [
+        "Data Center Dynamics / Synergy Research"
+      ],
+      "titles": [
+        "Synergy Research: Q3 2026 global cloud infrastructure revenue ~$168B, up over 2x vs 2024; AI services ~1/3 of market"
+      ],
+      "published": "2026-Q3",
+      "age_hours": null,
+      "summary": "Synergy Research Q3 2026: cloud revenue ~$168B, +55% YoY by one measure; AI-specific cloud services about a third of total market.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c015",
+      "headline": "Nvidia Rubin GPUs expected to retain 12-Hi HBM4 despite 8-Hi shift reports; HBM prices could surge 121% in 2027",
+      "section_hint": null,
+      "urls": [
+        "https://wccftech.com/nvidia-rubin-gpus-expected-to-stick-with-12-hi-hbm4-despite-reports-of-an-8-hi-shift-as-hbm-prices-could-surge-121-in-2027/"
+      ],
+      "sources": [
+        "Wccftech"
+      ],
+      "titles": [
+        "Nvidia Rubin GPUs expected to retain 12-Hi HBM4 despite 8-Hi shift reports; HBM prices could surge 121% in 2027"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Nvidia's next-gen Rubin GPUs expected to stick with 12-Hi HBM4 configuration; Counterpoint cited projecting HBM prices could surge up to 121% in 2027 as pricing pressure in the memory market shows few signs of easing.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c016",
+      "headline": "Foxconn Q3 2026: record revenue NT$3.02T (+46% YoY), operating profit NT$115.4B (+64%); AI servers primary growth engine",
+      "section_hint": null,
+      "urls": [
+        "https://finance.yahoo.com/news/foxconns-ai-boom-meets-earnings-160005212.html"
+      ],
+      "sources": [
+        "Yahoo Finance / Foxconn"
+      ],
+      "titles": [
+        "Foxconn Q3 2026: record revenue NT$3.02T (+46% YoY), operating profit NT$115.4B (+64%); AI servers primary growth engine"
+      ],
+      "published": "2026-Q3",
+      "age_hours": null,
+      "summary": "Foxconn Q3 2026 results set records across revenue, gross profit, operating and net profit; raised outlook across all four product segments; flagged tight chip/memory/component supply and said demand will keep exceeding supply into 2027; first time expressing optimism about 2027.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c017",
+      "headline": "US federal court declines structural relief in Google ad-tech monopoly case despite earlier liability finding",
+      "section_hint": null,
+      "urls": [
+        "https://www.whitecase.com/insight-alert/ten-defining-antitrust-and-regulatory-developments-tech"
+      ],
+      "sources": [
+        "White & Case"
+      ],
+      "titles": [
+        "US federal court declines structural relief in Google ad-tech monopoly case despite earlier liability finding"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "A Virginia federal court decided against imposing structural relief (e.g., forced divestiture) in the Google ad-tech case, despite an earlier ruling that Google illegally monopolized that market - seen as part of a broader shift toward behavioral remedies in US tech antitrust.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c018",
+      "headline": "US private data-center construction spending hits $96.5B annualized rate in Sept 2026 (preliminary Census data)",
+      "section_hint": null,
+      "urls": [
+        "https://www.cio.com/article/4128931/what-hyperscalers-hyper-spending-on-data-centers-tells-cios.html"
+      ],
+      "sources": [
+        "US Census / CIO.com"
+      ],
+      "titles": [
+        "US private data-center construction spending hits $96.5B annualized rate in Sept 2026 (preliminary Census data)"
+      ],
+      "published": "2026-09",
+      "age_hours": null,
+      "summary": "Preliminary Census construction data shows US private data-center building spending at a seasonally adjusted annual rate of $96.5B in September 2026.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c019",
+      "headline": "Energy Secretary Chris Wright: utilities cannot get enough power online fast enough for data center build-out",
+      "section_hint": null,
+      "urls": [
+        "https://energyintel.com/0000019d-6e2a-dc76-a3df-6f7e92840000"
+      ],
+      "sources": [
+        "Energy Intelligence"
+      ],
+      "titles": [
+        "Energy Secretary Chris Wright: utilities cannot get enough power online fast enough for data center build-out"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Energy Secretary Chris Wright said grid constraints, high costs, permitting/labor challenges and a multiyear gas-turbine order backlog are colliding with data center growth projections; December 2026 report.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c020",
+      "headline": "Reshoring Initiative: 36% of OEMs reshoring or engaged in 2026, up from 29% in 2025; CM reshoring quotes doubled",
+      "section_hint": null,
+      "urls": [
+        "https://www.areadevelopment.com/businessglobalization/q3-2026/reshoring-gains-ground-in-defense-and-advanced-manufacturing.shtml"
+      ],
+      "sources": [
+        "Reshoring Initiative"
+      ],
+      "titles": [
+        "Reshoring Initiative: 36% of OEMs reshoring or engaged in 2026, up from 29% in 2025; CM reshoring quotes doubled"
+      ],
+      "published": "2026-09",
+      "age_hours": null,
+      "summary": "Survey: 36% of OEMs reshored or actively engaged in reshoring in 2026 (up from 29% in 2025); 32% of contract manufacturers are quoting reshoring projects, double 2025's 16%. Tariffs are the fastest-growing cited reason; skilled-labor shortages and policy uncertainty limit pace.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c021",
+      "headline": "Cloud market share Q3 2026: AWS ~26%, Azure ~19%, Google Cloud ~16% (gained 3pts); Anthropic and SpaceX crack top 10",
+      "section_hint": null,
+      "urls": [
+        "https://www.crnasia.com/news-network/2026/cloud-market-share-q3-google-cloud-gains-as-aws-loses-ground-anthropic-and-spacex-crack-into-top-10"
+      ],
+      "sources": [
+        "CRN Asia"
+      ],
+      "titles": [
+        "Cloud market share Q3 2026: AWS ~26%, Azure ~19%, Google Cloud ~16% (gained 3pts); Anthropic and SpaceX crack top 10"
+      ],
+      "published": "2026-Q3",
+      "age_hours": null,
+      "summary": "Google Cloud gained 3 points YoY to ~16% as AWS lost 3 points to ~26%; Azure ~19%; Oracle and Alibaba Cloud ~4% each; Anthropic ~2% - notable because Anthropic and SpaceX newly appear in the top 10 cloud infrastructure providers.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c024",
+      "headline": "McKinsey: most current enterprise AI applications 'accelerate existing work' rather than redesign workflows",
+      "section_hint": null,
+      "urls": [
+        "https://thenextweb.com/news/mckinsey-ai-productivity-paradox-enterprise-roi-capex"
+      ],
+      "sources": [
+        "McKinsey (via The Next Web)"
+      ],
+      "titles": [
+        "McKinsey: most current enterprise AI applications 'accelerate existing work' rather than redesign workflows"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "McKinsey's AI productivity-paradox research concludes most enterprise AI deployments so far speed up existing workflows rather than redesigning them, limiting realized ROI versus capex.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c025",
+      "headline": "Randstad: junior GenAI talent commands 79% salary premium; women only 31% of workers with emerging AI skills",
+      "section_hint": null,
+      "urls": [
+        "https://www.randstad.com/tech-talent-report-2026/"
+      ],
+      "sources": [
+        "Randstad"
+      ],
+      "titles": [
+        "Randstad: junior GenAI talent commands 79% salary premium; women only 31% of workers with emerging AI skills"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "Randstad's 2026 Tech Talent Report: junior generative-AI talent commands a 79% salary premium; women represent only 31% of the workforce holding emerging AI skills, highlighting a diversity gap opening alongside the skills gap.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c027",
+      "headline": "AT&T, Verizon, T-Mobile 2026-2028 capex guidance diverges as carriers redirect spend to AI/spectrum/fiber",
+      "section_hint": null,
+      "urls": [
+        "https://telecomlead.com/5g/global-telecom-capex-ranking-2026-att-deutsche-telekom-china-mobile-ntt-and-verizon-lead-network-investment-127592"
+      ],
+      "sources": [
+        "TelecomLead"
+      ],
+      "titles": [
+        "AT&T, Verizon, T-Mobile 2026-2028 capex guidance diverges as carriers redirect spend to AI/spectrum/fiber"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "AT&T guides ~$23-24B/yr 2026-2028; Verizon ~$16-16.5B in 2026; T-Mobile ~$10B; Deutsche Telekom ~€17B cash capex before spectrum; China Telecom cutting to RMB73B (-9.2%); Omdia forecasts ~$35B cumulative AI-RAN revenue 2026-2030.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c030",
+      "headline": "Section 48D chip tax credit decision and US-China tariff truce both hinge on Dec 31 / Jan 10 deadlines",
+      "section_hint": null,
+      "urls": [
+        "https://www.semi.org/en/semi-global-policy-brief-nov-2026"
+      ],
+      "sources": [
+        "SEMI Global Policy Brief"
+      ],
+      "titles": [
+        "Section 48D chip tax credit decision and US-China tariff truce both hinge on Dec 31 / Jan 10 deadlines"
+      ],
+      "published": "2026-11",
+      "age_hours": null,
+      "summary": "Congress must decide the Section 48D investment credit by Dec 31, 2026; the US-China tariff truce and China's rare-earth export pause both run only to Jan 10, 2027. Brief expects another short extension around the December G20 rather than a lapse; flags the credit decision as the binding variable for 'Phase 2' tariffs.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c034",
+      "headline": "SemiAnalysis: inference pulled ahead of training as largest AI infrastructure cost category in 2026",
+      "section_hint": null,
+      "urls": [
+        "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm"
+      ],
+      "sources": [
+        "SemiAnalysis"
+      ],
+      "titles": [
+        "SemiAnalysis: inference pulled ahead of training as largest AI infrastructure cost category in 2026"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "SemiAnalysis-cited analysis: inference now over half of AI cloud infrastructure spend; per-token prices falling (~55x decline estimate) even as total inference bills rise due to reasoning-model volume growth (>50% of multi-provider token consumption).",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c040",
+      "headline": "Deloitte: AI-agent-powered solutions could be 60% of total addressable software market by 2030",
+      "section_hint": null,
+      "urls": [
+        "https://www.deloitte.com/global/en/insights/industry/technology/technology-media-telecom-outlooks/software-industry-outlook.html"
+      ],
+      "sources": [
+        "Deloitte"
+      ],
+      "titles": [
+        "Deloitte: AI-agent-powered solutions could be 60% of total addressable software market by 2030"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "Deloitte software industry outlook: incumbents face real AI-native challenger threats; forecasts AI agent-powered solutions reaching 60% of TAM for software by 2030.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c041",
+      "headline": "AT&T's ~$23B EchoStar spectrum acquisition shows spectrum deals now rival annual network capex",
+      "section_hint": null,
+      "urls": [
+        "https://telecomlead.com/telecom-equipment/telecom-capex-2026-operators-shift-billions-from-coverage-to-spectrum-fiber-and-ai-networks-127716"
+      ],
+      "sources": [
+        "TelecomLead"
+      ],
+      "titles": [
+        "AT&T's ~$23B EchoStar spectrum acquisition shows spectrum deals now rival annual network capex"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "AT&T's July 2026 ~$23B EchoStar spectrum license purchase illustrates capex shift from coverage-driven 5G builds toward spectrum, fiber and AI networks; Dell'Oro expects global telecom capex to decline ~2% in 2026.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c043",
+      "headline": "Anthropic inference margin reaches ~70% by mid-2026, up from 38% a year earlier per SemiAnalysis",
+      "section_hint": null,
+      "urls": [
+        "https://theinformation.com/newsletters/ai-agenda/rising-ai-costs-becoming-problem-investors"
+      ],
+      "sources": [
+        "The Information / SemiAnalysis"
+      ],
+      "titles": [
+        "Anthropic inference margin reaches ~70% by mid-2026, up from 38% a year earlier per SemiAnalysis"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "SemiAnalysis estimate cited: Anthropic's inference margin rose to roughly 70% by mid-2026 from 38% a year prior; OpenAI's compute margins reportedly rose from 35% (Jan 2024) to 70% (Oct 2025) per a separate Bloomberg-sourced figure.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c044",
+      "headline": "BCG Applied AI Index: 9 in 10 most advanced AI adopters already run agents in live operations",
+      "section_hint": null,
+      "urls": [
+        "https://www.bcg.com/about/corporate-newsroom/the-ai-brief"
+      ],
+      "sources": [
+        "BCG"
+      ],
+      "titles": [
+        "BCG Applied AI Index: 9 in 10 most advanced AI adopters already run agents in live operations"
+      ],
+      "published": "2026-09",
+      "age_hours": null,
+      "summary": "BCG's Applied AI Index (Sept 2026) finds nine in ten of the most advanced enterprise AI adopters already run agents in live operations, versus much lower adoption among laggards - widening the gap between leaders and the rest.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c045",
+      "headline": "Colorado finalizing ADMT Act and Chatbot Safety Act rules ahead of Jan 1, 2027 effective date",
+      "section_hint": null,
+      "urls": [
+        "https://techpolicy.press/global-digital-policy-roundup-november-2026"
+      ],
+      "sources": [
+        "Tech Policy Press"
+      ],
+      "titles": [
+        "Colorado finalizing ADMT Act and Chatbot Safety Act rules ahead of Jan 1, 2027 effective date"
+      ],
+      "published": "2026-11",
+      "age_hours": null,
+      "summary": "Colorado Attorney General's draft rules implementing the state's Automated Decision-Making Technology Act and Chatbot Safety Act are being finalized ahead of both laws taking effect Jan 1, 2027; public comment closed Oct 26, 2026.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c048",
+      "headline": "Forrester: enterprise software shifting from user-centric to worker/process-centric design",
+      "section_hint": null,
+      "urls": [
+        "https://www.forrester.com/report/predictions-2026-enterprise-software/RES185008"
+      ],
+      "sources": [
+        "Forrester"
+      ],
+      "titles": [
+        "Forrester: enterprise software shifting from user-centric to worker/process-centric design"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "Forrester frames a fundamental philosophy shift in enterprise software design away from per-seat, user-centric models.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c050",
+      "headline": "Deloitte: 89% of tech leaders allocate no more than 25% of tech budget to AI initiatives",
+      "section_hint": null,
+      "urls": [
+        "https://www.deloitte.com/us/en/insights/topics/technology-management/future-of-tech-leadership.html"
+      ],
+      "sources": [
+        "Deloitte"
+      ],
+      "titles": [
+        "Deloitte: 89% of tech leaders allocate no more than 25% of tech budget to AI initiatives"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "Deloitte leadership survey: despite AI hype, 89% of surveyed tech leaders still allocate 25% or less of their technology budget to AI initiatives, exposing a gap between stated priority and actual spend.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c052",
+      "headline": "Tesla in preliminary talks with Intel for backup AI5/AI6 chip manufacturing capacity",
+      "section_hint": null,
+      "urls": [
+        "https://apps.digitimes.com/tag/fab/001584.html"
+      ],
+      "sources": [
+        "DigiTimes"
+      ],
+      "titles": [
+        "Tesla in preliminary talks with Intel for backup AI5/AI6 chip manufacturing capacity"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Tesla reportedly entered preliminary talks with Intel foundry in December to secure backup manufacturing capacity for its AI5 and AI6 self-driving chips should its own production ramp fall short; no confirmed deal.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c056",
+      "headline": "USTR delays Section 301 tariffs on Chinese semiconductor imports until June 2027",
+      "section_hint": null,
+      "urls": [
+        "https://dev.to/techaiwire/section-232-chip-tariffs-explained-2b1g"
+      ],
+      "sources": [
+        "Trade policy summary"
+      ],
+      "titles": [
+        "USTR delays Section 301 tariffs on Chinese semiconductor imports until June 2027"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "USTR deferred new Section 301 tariffs specifically on semiconductors imported from China until June 2027, separate from the Section 232 chip tariff regime.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c059",
+      "headline": "Cisco to cut 4,000 jobs in restructuring despite record $15.8B Q3 FY2026 revenue",
+      "section_hint": null,
+      "urls": [
+        "https://www.channelinsider.com/channel-business/news-biggest-tech-layoffs-2026/"
+      ],
+      "sources": [
+        "Channel Insider"
+      ],
+      "titles": [
+        "Cisco to cut 4,000 jobs in restructuring despite record $15.8B Q3 FY2026 revenue"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Cisco announced 4,000 job cuts as part of a restructuring meant to free investment for growth areas, even while reporting record fiscal Q3 2026 revenue of $15.8B.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c060",
+      "headline": "Robert Half: 63% of employers struggle to hire specialized AI/data-science skills",
+      "section_hint": null,
+      "urls": [
+        "https://www.roberthalf.com/us/en/insights/research/tech-skills-gap-hiring-strategies"
+      ],
+      "sources": [
+        "Robert Half"
+      ],
+      "titles": [
+        "Robert Half: 63% of employers struggle to hire specialized AI/data-science skills"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "Robert Half survey: 63% of employers report difficulty hiring talent with specialized AI and data-science skills, even as 86% of organizations report growing overall tech headcount (Randstad).",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c061",
+      "headline": "Kore.ai: AI agents reach the boardroom but few run in real production workflows",
+      "section_hint": null,
+      "urls": [
+        "https://www.kore.ai/blog/ai-agents-in-2026-from-hype-to-enterprise-reality"
+      ],
+      "sources": [
+        "Kore.ai"
+      ],
+      "titles": [
+        "Kore.ai: AI agents reach the boardroom but few run in real production workflows"
+      ],
+      "published": "2026-11",
+      "age_hours": null,
+      "summary": "Vendor analysis argues enterprise agentic AI adoption is earlier-stage in practice than headline figures suggest; few agents run genuinely in production.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c064",
+      "headline": "PwC: US technology M&A deal value fell from $105.1B (Q2 2026) to $42.7B (Q3 2026)",
+      "section_hint": null,
+      "urls": [
+        "https://www.pwc.com/us/en/industries/tmt/library/technology-deals-outlook.html"
+      ],
+      "sources": [
+        "PwC"
+      ],
+      "titles": [
+        "PwC: US technology M&A deal value fell from $105.1B (Q2 2026) to $42.7B (Q3 2026)"
+      ],
+      "published": "2026-Q3",
+      "age_hours": null,
+      "summary": "PwC's technology deals outlook shows US tech M&A value declining sharply from Q2 to Q3 2026 even as transaction volume held relatively stable; PwC expects 2027 tech M&A to remain selective.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c065",
+      "headline": "Verizon to sell 274 company-owned retail stores, cut ~500 corporate jobs",
+      "section_hint": null,
+      "urls": [
+        "https://www.fierce-network.com/broadband/2026-layoff-tracker"
+      ],
+      "sources": [
+        "Fierce Network"
+      ],
+      "titles": [
+        "Verizon to sell 274 company-owned retail stores, cut ~500 corporate jobs"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Verizon plans to divest 274 company-owned retail stores and cut approximately 500 corporate roles.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c066",
+      "headline": "Virgin Media O2 expands Zinkworks AI network monitoring partnership",
+      "section_hint": null,
+      "urls": [
+        "https://www.telecomtv.com/content/news/"
+      ],
+      "sources": [
+        "TelecomTV"
+      ],
+      "titles": [
+        "Virgin Media O2 expands Zinkworks AI network monitoring partnership"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Virgin Media O2 is expanding its partnership with Zinkworks to roll out AI monitoring tools across its mobile network.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c067",
+      "headline": "Comcast restructuring to cost $1B+ in Q4 2026; ~1,000 layoffs by Dec 31",
+      "section_hint": null,
+      "urls": [
+        "https://www.fierce-network.com/broadband/2026-layoff-tracker"
+      ],
+      "sources": [
+        "Fierce Network"
+      ],
+      "titles": [
+        "Comcast restructuring to cost $1B+ in Q4 2026; ~1,000 layoffs by Dec 31"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Comcast's Q4 2026 restructuring charge expected to exceed $1B; roughly 1,000 layoffs slated to take effect by Dec 31, 2026.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c070",
+      "headline": "Skydance plans to bundle Paramount+ and HBO Max in early 2027",
+      "section_hint": null,
+      "urls": [
+        "https://www.mediaweek.com.au/streaming-2/skydance-to-bundle-paramount-and-hbo-max-in-2027"
+      ],
+      "sources": [
+        "Mediaweek"
+      ],
+      "titles": [
+        "Skydance plans to bundle Paramount+ and HBO Max in early 2027"
+      ],
+      "published": "2026-11",
+      "age_hours": null,
+      "summary": "Skydance (new Paramount owner) plans an early-2027 bundle of Paramount+ and HBO Max; pricing not yet announced.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c074",
+      "headline": "BCG: 'Who Will Pay the $2.6 Trillion AI Infrastructure Bill?'",
+      "section_hint": null,
+      "urls": [
+        "https://www.bcg.com/about/corporate-newsroom/the-ai-brief"
+      ],
+      "sources": [
+        "BCG"
+      ],
+      "titles": [
+        "BCG: 'Who Will Pay the $2.6 Trillion AI Infrastructure Bill?'"
+      ],
+      "published": "2026-10",
+      "age_hours": null,
+      "summary": "BCG analysis frames a $2.6T AI infrastructure funding gap question, asking who ultimately pays for the build-out given uncertain near-term AI monetization.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-21-c075",
+      "headline": "CrowdStrike agrees to acquire Zscaler for $43.9 billion",
+      "section_hint": null,
+      "urls": [
+        "https://paasa.com/blog/cybersecurity-in-2026-consolidation-ai-agents-platform-war.md"
+      ],
+      "sources": [
+        "Industry newsletter"
+      ],
+      "titles": [
+        "CrowdStrike agrees to acquire Zscaler for $43.9 billion"
+      ],
+      "published": "2026-11",
+      "age_hours": null,
+      "summary": "CrowdStrike's pending $43.9B acquisition of Zscaler, announced November 2026, is among the largest cybersecurity platform deals on record, part of a wave of AI-agent-security and identity-governance consolidation.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    }
+  ]
+}
