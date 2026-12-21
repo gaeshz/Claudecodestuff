@@ -60,6 +60,16 @@ Aim for genuine breadth: primary announcements, analyst/consulting research, and
 serious independent analysis - not just wire copy.
 
 ### 3. Load continuity context from the Artifact
+- **Preflight check first:** `read_db` `get` `meta/latest`. If this comes back
+  `artifact not found` / `invalid_argument: no such artifact` (rather than an
+  empty/missing-document result), the Artifact itself is gone or no longer
+  shared with this account - continuity **and** publish will both fail for
+  the same reason. Don't keep retrying the same URL. Immediately notify
+  whoever owns the routine (not just log it), then carry on through
+  discovery/synthesis/validation as normal and use the step 13 **FALLBACK**
+  (commit `.tmp/edition_<date>.json` + a `PUBLISH_FAILED.md` explaining the
+  exact error, push a branch, open a PR) instead of step 11. See "Edge cases
+  & lessons learned" below (2026-12-21 entry).
 - `Artifact` `read_db` `get` `meta/latest` -> last edition date.
 - `read_db` `list` on `threads` (`query.limit` 200) -> open storylines with their
   timelines and summaries. Keep these in context; you match today's stories against them
@@ -252,3 +262,16 @@ existing trend, or (b) a client is more likely to raise this month.
 - **`write_db` from a scheduled cloud run** is the one link not yet proven end-to-end. If it
   fails, capture the exact error and fall back to committing `.tmp/edition_<date>.json` to
   the repo for a manual publish.
+- **The Artifact itself can disappear or lose its sharing grant - check this *before*
+  spending the run on discovery/synthesis.** On the 2026-12-21 run, the URL in
+  `.artifact_url` returned `artifact not found` from both `Artifact read` and
+  `ArtifactData get/list` (and the artifact didn't show up in `Artifact list scope=all`
+  either) - meaning it was deleted or unshared, not just a transient `write_db` hiccup.
+  This breaks continuity (step 3) and publish (step 11) identically, so a single cheap
+  `read_db get meta/latest` at the very start of step 3 tells you which failure mode
+  you're in. When it's "artifact not found": every thread in that edition has to start
+  fresh (no prior threads/editions are readable, so `trend` can only be justified from
+  *within* that day's own candidate set per `config/scoring.yaml`'s corroboration/
+  structural-driver criteria - not from multi-edition history), and the fallback branch's
+  `PUBLISH_FAILED.md` should say so explicitly so the next run that regains access treats
+  that edition's threads as a fresh baseline rather than confirmed continuations.
