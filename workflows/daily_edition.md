@@ -252,3 +252,17 @@ existing trend, or (b) a client is more likely to raise this month.
 - **`write_db` from a scheduled cloud run** is the one link not yet proven end-to-end. If it
   fails, capture the exact error and fall back to committing `.tmp/edition_<date>.json` to
   the repo for a manual publish.
+- **2026-12-22 run: the artifact was unreachable from the scheduled session, not just
+  `write_db`.** `get_artifact`, `read_artifact`, every `db_get`/`db_list` read, and
+  `list_artifacts()` (which returned zero artifacts total for the account) all failed with
+  `not found`. `db_write` briefly surfaced the real reason before falling back to the same
+  generic refusal: `"The user does not own this artifact."` This means the scheduled
+  session's Claude.ai identity is not the same identity (or does not have share access) as
+  whatever account owns `af38e52a-e04f-4904-ad6d-92ebdd13993e`. This is an account/sharing
+  configuration problem, not a transient `write_db` error — it will reproduce on every future
+  run until the artifact is shared with (or the scheduled task is bound to) the right
+  account. See `PUBLISH_FAILED.md` on the `edition/<date>` fallback branch for the full
+  call-by-call evidence from the day this was discovered. **Before assuming `write_db` is
+  just flaky again, run `list_artifacts()` first** - if it comes back empty, this is the
+  account-identity issue recurring, not a one-off write failure, and no amount of retrying
+  the publish step will fix it.
