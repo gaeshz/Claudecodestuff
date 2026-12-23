@@ -252,3 +252,14 @@ existing trend, or (b) a client is more likely to raise this month.
 - **`write_db` from a scheduled cloud run** is the one link not yet proven end-to-end. If it
   fails, capture the exact error and fall back to committing `.tmp/edition_<date>.json` to
   the repo for a manual publish.
+- **The Artifact database can be inaccessible for *reads* too, not just `write_db`.** On the
+  2026-12-23 run, `get_artifact`, `read_artifact`, `db_get`, and `db_list` all returned a bare
+  `not found` for the URL in `.artifact_url`, and `list_artifacts` showed zero artifacts for
+  the account at all (not just zero matches) - this looks like an account/workspace/sharing
+  issue on the Artifact platform side, not a bug in this repo's tools. When this happens, step
+  3 (continuity) cannot run either, so there is no way to check new thread slugs against
+  existing ones before publishing. The fallback in that case: build the edition anyway with
+  every thread marked `new`, say so explicitly in `PUBLISH_FAILED.md`, and tell whoever
+  manually publishes to check each new thread slug against the live `threads/` collection for
+  a collision before writing it, rather than assuming the run's `threads[]` array is complete
+  history. Retry the read once before concluding it is a real outage and not a transient blip.
