@@ -252,3 +252,14 @@ existing trend, or (b) a client is more likely to raise this month.
 - **`write_db` from a scheduled cloud run** is the one link not yet proven end-to-end. If it
   fails, capture the exact error and fall back to committing `.tmp/edition_<date>.json` to
   the repo for a manual publish.
+- **The Artifact can be unreachable, not just `write_db`.** On the 2026-12-24 run, `get_artifact`,
+  `db_get`, `db_list` and `describe_capabilities` on the slug in `.artifact_url` all returned
+  `not found`, and `list_artifacts` returned an empty list for this session's account entirely -
+  i.e. the account this scheduled routine runs as cannot see the artifact at all, not even to
+  read `meta/latest` or `threads`. Treat this the same as a `write_db` failure: don't get stuck
+  retrying reads, don't stall the run trying to "fix" access mid-run, go straight to the FALLBACK
+  (commit `.tmp/edition_<date>.json` + a `PUBLISH_FAILED.md` describing the exact error to branch
+  `edition/<date>`, push, open a PR) and finish with a normal end-of-run report. If this recurs,
+  the likely cause is `.artifact_url` pointing at an artifact owned by a different account than
+  the one the scheduled task fires into - worth checking directly rather than re-diagnosing from
+  inside the run each time.
