@@ -252,3 +252,17 @@ existing trend, or (b) a client is more likely to raise this month.
 - **`write_db` from a scheduled cloud run** is the one link not yet proven end-to-end. If it
   fails, capture the exact error and fall back to committing `.tmp/edition_<date>.json` to
   the repo for a manual publish.
+- **The Artifact can be unreachable for *reads* too, not just `write_db`.** On the
+  2026-12-25 run, `get_artifact`, `db_get`, and `db_list` all returned `not found` for the
+  slug in `.artifact_url`, and the artifact did not appear in `list_artifacts` (owned or
+  shared) at all - not a write failure, a total access failure. When this happens, step 3
+  (continuity: `meta/latest`, existing `threads`, recent `editions`) is also impossible, so
+  every story that day has no real thread history to match against and every thread gets
+  created as `status: "new"` by default, even if a matching thread already exists in the
+  (unreachable) database. Treat "every `read_db`/`db_get`/`db_list` call also fails, and the
+  artifact is absent from `list_artifacts`" as a distinct, more serious failure mode from
+  "writes fail" - it means access itself is broken (wrong account, revoked share, deleted
+  artifact, or a stale slug), not a transient write issue, and no retry within the run will
+  fix it. Follow the same FALLBACK (commit + PR), but say explicitly in `PUBLISH_FAILED.md`
+  that continuity was also unavailable and the new-vs-reused thread matching should be
+  re-checked by a human for duplicates before publishing, once access is restored.
