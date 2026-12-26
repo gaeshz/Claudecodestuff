@@ -252,3 +252,39 @@ existing trend, or (b) a client is more likely to raise this month.
 - **`write_db` from a scheduled cloud run** is the one link not yet proven end-to-end. If it
   fails, capture the exact error and fall back to committing `.tmp/edition_<date>.json` to
   the repo for a manual publish.
+- **2026-12-26: the Artifact at `.artifact_url` was completely inaccessible to this
+  session's `claude-artifacts` connector** - not a `write_db`-only failure as the
+  workflow previously assumed, but a full read+write outage from the very first
+  continuity step. `get_artifact`, `read_artifact`, `db_get` and `db_list` all
+  returned `not found`, and `list_artifacts` (no query) returned zero artifacts for
+  this account entirely. A direct test `db_write` returned `"The call did not run.
+  The user does not own this artifact ... set page_facts to 'this artifact belongs
+  to somebody other than the user' ... Then send the call again"`; retrying with
+  that exact `page_facts` value still returned `not found`. This is an
+  **account/connector-scope mismatch** (the artifact belongs to a different
+  account than the one this scheduled routine's connector authenticates as), not a
+  transient glitch - do not spend time retrying reads/writes against it in a future
+  run; go straight to the FALLBACK (commit `.tmp/edition_<date>.json` +
+  `PUBLISH_FAILED.md` to an `edition/<date>` branch and open a PR) and flag it to a
+  human immediately, since only someone with access to the artifact's owning
+  account can fix this (share it with this routine's account, or re-point
+  `.artifact_url`/`README.md` at an artifact it does own).
+- **When continuity can't be read** (as above), every thread in that day's edition
+  ends up marked `new` even for storylines that are obviously long-running in the
+  real world. `config/scoring.yaml`'s second trend-promotion criterion ("multiple
+  independent developments point the same direction within ~2 weeks") can still
+  fire from a single day's search results alone if several independent sources
+  corroborate each other - use that to promote to `trend` on a first tracked entry
+  rather than defaulting every thread to `one_day`/`new`. Once DB access is
+  restored, sanity-check new threads against the live `threads/*` collection for
+  duplicates before trusting this edition's thread IDs going forward.
+- **`normalize_dedupe.py`'s default `--max-age-days 6` is too tight when
+  `search_hits_<date>.json` is hand-compiled from `WebSearch` summaries rather than
+  fed by `fetch_rss.py`'s near-real-time feed items.** WebSearch results for a given
+  topic often surface the single best explainer/announcement for a story that
+  "happened" days or weeks earlier even though it is still the freshest, most
+  authoritative source available that day. On 2026-12-26 the default window kept
+  only 5 of 23 clusters; `--max-age-days 30` kept 23. Default to a wider window
+  (20-30 days) whenever `search_hits_<date>.json` is agent-compiled rather than
+  RSS-sourced, and rely on the agent's own "is this still new and not already
+  covered" judgment (step 5) rather than the age cutoff to do the real filtering.
