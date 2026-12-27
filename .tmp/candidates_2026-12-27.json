@@ -1,0 +1,853 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T12:09:47.734080+00:00",
+  "params": {
+    "similarity": 82,
+    "max_age_days": 6,
+    "limit": 70,
+    "per_section": 10
+  },
+  "counts": {
+    "input_items": 56,
+    "kept_items": 34,
+    "clusters": 34,
+    "shortlist": 10,
+    "dropped_already_seen": 0,
+    "dropped_too_old": 22,
+    "multi_source_clusters": 0
+  },
+  "shortlist": [
+    {
+      "cluster_id": "2026-12-27-c000",
+      "headline": "Jensen Huang testifies before Congress on export controls; chip export rules pushed toward codification in law",
+      "section_hint": null,
+      "sources": [
+        "TechInsights 'Chip Observer'"
+      ],
+      "corroboration": 1,
+      "age_hours": null,
+      "score": 2.5,
+      "summary": "Congress moves to write chip export-control policy into statute rather than leave it to executive-branch discretion; EU's dual-use list update took effect Nov 20; EU unveils €525M European Chip Design Platform.",
+      "urls": [
+        "https://techinsights.com/ja/node/62015"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-27-c001",
+      "headline": "SIA: October global semiconductor sales $182.7B, up 5.9% MoM; equipment billings hit third straight record quarter",
+      "section_hint": null,
+      "sources": [
+        "SIA / SEMI"
+      ],
+      "corroboration": 1,
+      "age_hours": null,
+      "score": 2.5,
+      "summary": "Broad-based strength across the chip supply chain even as downstream customers report they can't get enough finished product due to PCB and substrate constraints.",
+      "urls": [
+        "https://www.semiconductors.org/latest-news/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-27-c002",
+      "headline": "Linux Foundation 2026 State of Tech Talent: AI security/risk-management capability gap at 57% of orgs",
+      "section_hint": null,
+      "sources": [
+        "Linux Foundation"
+      ],
+      "corroboration": 1,
+      "age_hours": null,
+      "score": 2.5,
+      "summary": "97% of organizations plan AI implementation; net hiring effect projected +31% overall, +60% for AI-specific roles; security/privacy now the top adoption barrier at 48%.",
+      "urls": [
+        "https://www.linuxfoundation.org/hubfs/Research%20Reports/LFTraining_Tech_Talent_Report_Global_2026_web.pdf"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-27-c003",
+      "headline": "Broadcom's custom AI chip business: 75% of $22.3B quarterly AI revenue, 2027 forecast raised to $125B",
+      "section_hint": null,
+      "sources": [
+        "Android Headlines"
+      ],
+      "corroboration": 1,
+      "age_hours": null,
+      "score": 2.5,
+      "summary": "Broadcom now serving three ASIC customers, expects four in 2027; Counterpoint projects ~60% custom-AI-chip market share by 2027; Google reportedly trimmed some 2027 TPU orders with Broadcom ~20% (unconfirmed).",
+      "urls": [
+        "https://www.androidheadlines.com/2026/12/broadcom-custom-ai-chips-four-ai-labs-2027.html"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-27-c004",
+      "headline": "AlixPartners: hybrid usage/outcomes-based SaaS pricing could reach 40% of software revenue by 2026",
+      "section_hint": null,
+      "sources": [
+        "AlixPartners"
+      ],
+      "corroboration": 1,
+      "age_hours": null,
+      "score": 2.5,
+      "summary": "Shift away from per-seat licensing as AI-native challengers chip at incumbents; SAP cloud backlog growth slowed to 16% from 25-28%; Salesforce shares down ~30% in 2026 amid 'SaaSpocalypse' narrative; Microsoft Cloud still up 29%, Azure up 40%.",
+      "urls": [
+        "https://www.alixpartners.com/insights/enterprise-software-technology-predictions-report-2026/strategic-implications/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-27-c005",
+      "headline": "UK government signs £146.8M in contracts with domestic AI chip startups Fractile, OLIX, Lumai",
+      "section_hint": null,
+      "sources": [
+        "TechInsights 'Chip Observer'"
+      ],
+      "corroboration": 1,
+      "age_hours": null,
+      "score": 2.5,
+      "summary": "UK procurement push to seed a domestic AI-silicon base outside the US/Taiwan/Korea/China axis.",
+      "urls": [
+        "https://techinsights.com/ja/node/62015"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-27-c006",
+      "headline": "Telecom capex pivots from coverage to fiber, spectrum and AI-RAN; global total flat-to-down",
+      "section_hint": null,
+      "sources": [
+        "TelecomLead / Dell'Oro"
+      ],
+      "corroboration": 1,
+      "age_hours": null,
+      "score": 2.5,
+      "summary": "Dell'Oro sees global telecom capex down ~2% in 2026; AT&T ~$23-24B/yr 2026-28; Verizon ~$16-16.5B; China Mobile capex down ~9.5% while AI-compute share of capex exceeds 35% at China Unicom; AT&T's $23B EchoStar spectrum buy now rivals annual capex in scale.",
+      "urls": [
+        "https://telecomlead.com/telecom-equipment/telecom-capex-2026-operators-shift-billions-from-coverage-to-spectrum-fiber-and-ai-networks-127716"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-27-c007",
+      "headline": "Moody's: hyperscalers hold ~$662B in signed-but-not-commenced data center lease commitments",
+      "section_hint": null,
+      "sources": [
+        "Moody's (reported)"
+      ],
+      "corroboration": 1,
+      "age_hours": null,
+      "score": 2.5,
+      "summary": "Off-balance-sheet lease exposure adds to on-balance-sheet capex; one estimate puts annual depreciation on 2026's ~$690B hyperscaler capex at $115-140B at 5-year asset lives; AI revenue-to-capex ratio estimated near 0.25x.",
+      "urls": [
+        "https://philippdubach.com/posts/ai-capex-arms-race-who-blinks-first/"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-27-c008",
+      "headline": "CISA flags 21 actively exploited flaws; ~132,000 exposed Cisco ASA/FTD hosts as of Dec 16",
+      "section_hint": null,
+      "sources": [
+        "The Hacker News"
+      ],
+      "corroboration": 1,
+      "age_hours": null,
+      "score": 2.5,
+      "summary": "Week's cyber roundup also covers a DOJ emergency-alert-system breach (NemesIIS exploit, AI-assisted per reporting), a GitHub enterprise data exposure (~4,300 internal repos, Dec 11), and a HashiCorp CI breach exposing Terraform/Vault signing infrastructure.",
+      "urls": [
+        "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+      ]
+    },
+    {
+      "cluster_id": "2026-12-27-c009",
+      "headline": "Indian IT: AI revenue share rising (TCS ~10%, Infosys ~10.5%) but overall growth stuck at 3-4%",
+      "section_hint": null,
+      "sources": [
+        "YourStory"
+      ],
+      "corroboration": 1,
+      "age_hours": null,
+      "score": 2.5,
+      "summary": "TCS cut 11,000+ staff in a single quarter even as it added AI revenue; clients using AI leverage to demand price cuts; mid-tier firms (Coforge, Persistent, Mphasis, LTIMindtree) outgrowing large incumbents burdened by legacy contracts.",
+      "urls": [
+        "https://yourstory.com/2026/12/indian-it-adapts-to-ai-reset"
+      ]
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "2026-12-27-c000",
+      "headline": "Jensen Huang testifies before Congress on export controls; chip export rules pushed toward codification in law",
+      "section_hint": null,
+      "urls": [
+        "https://techinsights.com/ja/node/62015"
+      ],
+      "sources": [
+        "TechInsights 'Chip Observer'"
+      ],
+      "titles": [
+        "Jensen Huang testifies before Congress on export controls; chip export rules pushed toward codification in law"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Congress moves to write chip export-control policy into statute rather than leave it to executive-branch discretion; EU's dual-use list update took effect Nov 20; EU unveils €525M European Chip Design Platform.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c001",
+      "headline": "SIA: October global semiconductor sales $182.7B, up 5.9% MoM; equipment billings hit third straight record quarter",
+      "section_hint": null,
+      "urls": [
+        "https://www.semiconductors.org/latest-news/"
+      ],
+      "sources": [
+        "SIA / SEMI"
+      ],
+      "titles": [
+        "SIA: October global semiconductor sales $182.7B, up 5.9% MoM; equipment billings hit third straight record quarter"
+      ],
+      "published": "2026-11",
+      "age_hours": null,
+      "summary": "Broad-based strength across the chip supply chain even as downstream customers report they can't get enough finished product due to PCB and substrate constraints.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c002",
+      "headline": "Linux Foundation 2026 State of Tech Talent: AI security/risk-management capability gap at 57% of orgs",
+      "section_hint": null,
+      "urls": [
+        "https://www.linuxfoundation.org/hubfs/Research%20Reports/LFTraining_Tech_Talent_Report_Global_2026_web.pdf"
+      ],
+      "sources": [
+        "Linux Foundation"
+      ],
+      "titles": [
+        "Linux Foundation 2026 State of Tech Talent: AI security/risk-management capability gap at 57% of orgs"
+      ],
+      "published": "2026-02",
+      "age_hours": null,
+      "summary": "97% of organizations plan AI implementation; net hiring effect projected +31% overall, +60% for AI-specific roles; security/privacy now the top adoption barrier at 48%.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c003",
+      "headline": "Broadcom's custom AI chip business: 75% of $22.3B quarterly AI revenue, 2027 forecast raised to $125B",
+      "section_hint": null,
+      "urls": [
+        "https://www.androidheadlines.com/2026/12/broadcom-custom-ai-chips-four-ai-labs-2027.html"
+      ],
+      "sources": [
+        "Android Headlines"
+      ],
+      "titles": [
+        "Broadcom's custom AI chip business: 75% of $22.3B quarterly AI revenue, 2027 forecast raised to $125B"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Broadcom now serving three ASIC customers, expects four in 2027; Counterpoint projects ~60% custom-AI-chip market share by 2027; Google reportedly trimmed some 2027 TPU orders with Broadcom ~20% (unconfirmed).",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c004",
+      "headline": "AlixPartners: hybrid usage/outcomes-based SaaS pricing could reach 40% of software revenue by 2026",
+      "section_hint": null,
+      "urls": [
+        "https://www.alixpartners.com/insights/enterprise-software-technology-predictions-report-2026/strategic-implications/"
+      ],
+      "sources": [
+        "AlixPartners"
+      ],
+      "titles": [
+        "AlixPartners: hybrid usage/outcomes-based SaaS pricing could reach 40% of software revenue by 2026"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "Shift away from per-seat licensing as AI-native challengers chip at incumbents; SAP cloud backlog growth slowed to 16% from 25-28%; Salesforce shares down ~30% in 2026 amid 'SaaSpocalypse' narrative; Microsoft Cloud still up 29%, Azure up 40%.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c005",
+      "headline": "UK government signs £146.8M in contracts with domestic AI chip startups Fractile, OLIX, Lumai",
+      "section_hint": null,
+      "urls": [
+        "https://techinsights.com/ja/node/62015"
+      ],
+      "sources": [
+        "TechInsights 'Chip Observer'"
+      ],
+      "titles": [
+        "UK government signs £146.8M in contracts with domestic AI chip startups Fractile, OLIX, Lumai"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "UK procurement push to seed a domestic AI-silicon base outside the US/Taiwan/Korea/China axis.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c006",
+      "headline": "Telecom capex pivots from coverage to fiber, spectrum and AI-RAN; global total flat-to-down",
+      "section_hint": null,
+      "urls": [
+        "https://telecomlead.com/telecom-equipment/telecom-capex-2026-operators-shift-billions-from-coverage-to-spectrum-fiber-and-ai-networks-127716"
+      ],
+      "sources": [
+        "TelecomLead / Dell'Oro"
+      ],
+      "titles": [
+        "Telecom capex pivots from coverage to fiber, spectrum and AI-RAN; global total flat-to-down"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Dell'Oro sees global telecom capex down ~2% in 2026; AT&T ~$23-24B/yr 2026-28; Verizon ~$16-16.5B; China Mobile capex down ~9.5% while AI-compute share of capex exceeds 35% at China Unicom; AT&T's $23B EchoStar spectrum buy now rivals annual capex in scale.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c007",
+      "headline": "Moody's: hyperscalers hold ~$662B in signed-but-not-commenced data center lease commitments",
+      "section_hint": null,
+      "urls": [
+        "https://philippdubach.com/posts/ai-capex-arms-race-who-blinks-first/"
+      ],
+      "sources": [
+        "Moody's (reported)"
+      ],
+      "titles": [
+        "Moody's: hyperscalers hold ~$662B in signed-but-not-commenced data center lease commitments"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "Off-balance-sheet lease exposure adds to on-balance-sheet capex; one estimate puts annual depreciation on 2026's ~$690B hyperscaler capex at $115-140B at 5-year asset lives; AI revenue-to-capex ratio estimated near 0.25x.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c008",
+      "headline": "CISA flags 21 actively exploited flaws; ~132,000 exposed Cisco ASA/FTD hosts as of Dec 16",
+      "section_hint": null,
+      "urls": [
+        "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "titles": [
+        "CISA flags 21 actively exploited flaws; ~132,000 exposed Cisco ASA/FTD hosts as of Dec 16"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Week's cyber roundup also covers a DOJ emergency-alert-system breach (NemesIIS exploit, AI-assisted per reporting), a GitHub enterprise data exposure (~4,300 internal repos, Dec 11), and a HashiCorp CI breach exposing Terraform/Vault signing infrastructure.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c009",
+      "headline": "Indian IT: AI revenue share rising (TCS ~10%, Infosys ~10.5%) but overall growth stuck at 3-4%",
+      "section_hint": null,
+      "urls": [
+        "https://yourstory.com/2026/12/indian-it-adapts-to-ai-reset"
+      ],
+      "sources": [
+        "YourStory"
+      ],
+      "titles": [
+        "Indian IT: AI revenue share rising (TCS ~10%, Infosys ~10.5%) but overall growth stuck at 3-4%"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "TCS cut 11,000+ staff in a single quarter even as it added AI revenue; clients using AI leverage to demand price cuts; mid-tier firms (Coforge, Persistent, Mphasis, LTIMindtree) outgrowing large incumbents burdened by legacy contracts.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c010",
+      "headline": "Micron HBM4 fully allocated for 2026 as memory shortage spills into conventional DRAM",
+      "section_hint": null,
+      "urls": [
+        "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/01/ai-memory-boom-squeezes-legacy-dram-supply-pushing-prices-higher"
+      ],
+      "sources": [
+        "S&P Global"
+      ],
+      "titles": [
+        "Micron HBM4 fully allocated for 2026 as memory shortage spills into conventional DRAM"
+      ],
+      "published": "2026-01",
+      "age_hours": null,
+      "summary": "Capacity tilting toward HBM squeezes legacy DRAM supply, pushing consumer and enterprise memory prices higher across the board.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c011",
+      "headline": "Volkswagen developing its own chip family to reduce dependence on chipmaker roadmaps",
+      "section_hint": null,
+      "urls": [
+        "https://techinsights.com/ja/node/62015"
+      ],
+      "sources": [
+        "TechInsights 'Chip Observer'"
+      ],
+      "titles": [
+        "Volkswagen developing its own chip family to reduce dependence on chipmaker roadmaps"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Automaker vertical-integration move echoing hyperscaler custom-silicon strategy, aimed at insulating VW from fab-allocation and pricing cycles.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c012",
+      "headline": "IDC: enterprise application market approaching $700B, growth 'creeping' not accelerating",
+      "section_hint": null,
+      "urls": [
+        "https://idc.com/resource-center/blog/saaspocalypse-catchy-title-flawed-premise"
+      ],
+      "sources": [
+        "IDC"
+      ],
+      "titles": [
+        "IDC: enterprise application market approaching $700B, growth 'creeping' not accelerating"
+      ],
+      "published": "2026-09",
+      "age_hours": null,
+      "summary": "Pushes back on 'SaaSpocalypse' framing; blended growth near 13% through H1 2026 despite narrative of AI-driven software collapse.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c013",
+      "headline": "McKinsey: demand for AI-skilled workers to outpace supply 2-4x through at least 2027",
+      "section_hint": null,
+      "urls": [
+        "https://www.computerworld.com/?p=4006931"
+      ],
+      "sources": [
+        "Computerworld / McKinsey"
+      ],
+      "titles": [
+        "McKinsey: demand for AI-skilled workers to outpace supply 2-4x through at least 2027"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "Skills gap concentrated in AI governance, security and operations roles rather than broad tech headcount; most surveys show employers still growing overall tech staff count.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c014",
+      "headline": "Amazon Trainium3 goes GA at re:Invent, first 3nm AWS chip; Marvell is design partner",
+      "section_hint": null,
+      "urls": [
+        "https://www.fool.com/investing/2026/10/14/as-big-tech-designs-its-own-ai-chips-the-companies"
+      ],
+      "sources": [
+        "The Motley Fool"
+      ],
+      "titles": [
+        "Amazon Trainium3 goes GA at re:Invent, first 3nm AWS chip; Marvell is design partner"
+      ],
+      "published": "2026-10",
+      "age_hours": null,
+      "summary": "Marvell designs for both AWS Trainium and Microsoft Maia; Nvidia still holds ~70% AI chip market share despite the custom-silicon push.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c015",
+      "headline": "Deloitte: only 15% of enterprises reach scaled, orchestrated multi-agent deployment",
+      "section_hint": null,
+      "urls": [
+        "https://www.deloitte.com/us/en/insights/industry/technology/path-to-agentic-transformation.html"
+      ],
+      "sources": [
+        "Deloitte"
+      ],
+      "titles": [
+        "Deloitte: only 15% of enterprises reach scaled, orchestrated multi-agent deployment"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "Most deployed agents still require human completion of tasks; scaled multi-agent orchestration remains rare even as pilot activity is widespread.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c016",
+      "headline": "VTT building €500M chip and quantum hub in Finland, largest project in its history",
+      "section_hint": null,
+      "urls": [
+        "https://techinsights.com/ja/node/62015"
+      ],
+      "sources": [
+        "TechInsights 'Chip Observer'"
+      ],
+      "titles": [
+        "VTT building €500M chip and quantum hub in Finland, largest project in its history"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Due for completion 2029; part of a broader European push for semiconductor and quantum sovereignty.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c017",
+      "headline": "US eases Nvidia export restrictions, H200 cleared for China under tight controls",
+      "section_hint": null,
+      "urls": [
+        "https://www.tomshardware.com/tech-industry/semiconductors/us-eases-nvidia-export-restrictions-h200-cleared-for-china-under-tight-controls"
+      ],
+      "sources": [
+        "Tom's Hardware"
+      ],
+      "titles": [
+        "US eases Nvidia export restrictions, H200 cleared for China under tight controls"
+      ],
+      "published": "2026-01",
+      "age_hours": null,
+      "summary": "BIS case-by-case review clears Nvidia H200/AMD MI325X exports to China subject to a 25% revenue-sharing fee; actual shipment volumes remain very low per Commerce testimony; Beijing import approval is a separate gatekeeper.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c018",
+      "headline": "Deloitte survey: grid/power capacity is the top data center build-out constraint",
+      "section_hint": null,
+      "urls": [
+        "https://datacenterknowledge.com/energy-power-supply/the-power-challenge-behind-hyperscale-ai-expansion"
+      ],
+      "sources": [
+        "Deloitte / Data Center Knowledge"
+      ],
+      "titles": [
+        "Deloitte survey: grid/power capacity is the top data center build-out constraint"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "72% of 120 power/data-center executives call grid capacity very/extremely challenging; large power transformers now average 128 weeks lead time; turbine makers sold out through 2029-31.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c019",
+      "headline": "Gaming M&A: EA's ~$55B leveraged buyout closes Aug 5; Q3 2026 deal value hits $57.8B",
+      "section_hint": null,
+      "urls": [
+        "https://respawn.outlookindia.com/gaming/gaming-news/games-ma-surges-to-77b-as-console-revenue-climbs"
+      ],
+      "sources": [
+        "Outlook Respawn / Aream & Co"
+      ],
+      "titles": [
+        "Gaming M&A: EA's ~$55B leveraged buyout closes Aug 5; Q3 2026 deal value hits $57.8B"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "One of the largest leveraged buyouts in history; console hardware revenue fell 12% YoY in Q3, the largest decline in two years, even as overall 2026 gaming M&A approaches $77B and global industry revenue nears $216.9B (Newzoo).",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c020",
+      "headline": "RAM pricing crisis: DRAM/NAND contract prices roughly doubled entering December",
+      "section_hint": null,
+      "urls": [
+        "https://www.tomshardware.com/pc-components/dram/the-ram-pricing-crisis-has-only-just-started-team-group-gm-warns-says-problem-will-get-worse-in-2026-as-dram-and-nand-prices-double-in-one-month"
+      ],
+      "sources": [
+        "Tom's Hardware / TeamGroup"
+      ],
+      "titles": [
+        "RAM pricing crisis: DRAM/NAND contract prices roughly doubled entering December"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "TeamGroup GM says normalization unlikely before 2027-28; KB Securities forecasts Samsung blended HBM ASP up ~150% in 2027 as HBM4 mix grows.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c021",
+      "headline": "Forrester/Gartner: CIOs face an AI 'ambition gap' heading into 2027 budget cycles",
+      "section_hint": null,
+      "urls": [
+        "https://www.gartner.com/en/articles/cio-planning-for-2027"
+      ],
+      "sources": [
+        "Gartner"
+      ],
+      "titles": [
+        "Forrester/Gartner: CIOs face an AI 'ambition gap' heading into 2027 budget cycles"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "Execs expect AI to cut costs; CIOs report a different reality on realized ROI; Gartner recommends accountability guardrails and cost-allocation governance as agent usage scales.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c022",
+      "headline": "Frontier model race: five labs ship seven models in 11 days after a 22-day gap",
+      "section_hint": null,
+      "urls": [
+        "https://fourweekmba.com/ai-model-releases-december-2026-seven-in-11-days/"
+      ],
+      "sources": [
+        "FourWeekMBA"
+      ],
+      "titles": [
+        "Frontier model race: five labs ship seven models in 11 days after a 22-day gap"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "OpenAI GPT-6.3 Astra (Dec 11), Anthropic Claude Opus/Sonnet 5.6 (Dec 21), Google Gemini Titanium/Helium (mid-Dec), Mistral 5 Nano/Flash preview (Dec 17), DeepSeek V4.1 Flash (Dec 14) — compressed release cadence signals an accelerating competitive cycle.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c023",
+      "headline": "McKinsey TMT 2027 planning guide: AI infrastructure demand surged through 2026",
+      "section_hint": null,
+      "urls": [
+        "https://www.mckinsey.com/~/media/mckinsey/Featured%20Insights/2026%20Year%20in%20Review/pdfs/TMT%20compendium.pdf"
+      ],
+      "sources": [
+        "McKinsey"
+      ],
+      "titles": [
+        "McKinsey TMT 2027 planning guide: AI infrastructure demand surged through 2026"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Frames 2026 as the year AI scaled across enterprise operations; sets up 2027 as a year of accountability for returns on that infrastructure spend.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c024",
+      "headline": "AI infrastructure debt: $278.8B raised Jan-Nov 2026, two-track market emerging",
+      "section_hint": null,
+      "urls": [
+        "https://debtexplorer.whitecase.com/explorer/charticle/print/3704837"
+      ],
+      "sources": [
+        "White & Case / American Compute tracker"
+      ],
+      "titles": [
+        "AI infrastructure debt: $278.8B raised Jan-Nov 2026, two-track market emerging"
+      ],
+      "published": "2026-11",
+      "age_hours": null,
+      "summary": "Hyperscalers borrow investment-grade; smaller neoclouds turn to junk debt. High-yield AI infra bonds hit $26.6B in just Jan-Apr 2026, already double full-year 2025. Spreads on project bonds widened ~118bps over three months as investor appetite cools.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c025",
+      "headline": "Wingtech-Nexperia dispute escalates as public accusations widen the rift",
+      "section_hint": null,
+      "urls": [
+        "https://www.tomshardware.com/tech-industry/semiconductors/wingtech-nexperia-dispute-escalates-as-public-accusations-widen-the-rift"
+      ],
+      "sources": [
+        "Tom's Hardware"
+      ],
+      "titles": [
+        "Wingtech-Nexperia dispute escalates as public accusations widen the rift"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Ongoing Sino-Dutch standoff over chipmaker Nexperia continues to strain European auto-chip supply; Honda and Nissan cut production earlier amid the shortage.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c026",
+      "headline": "Rare earth shortages persist for chipmakers despite US-China trade truce",
+      "section_hint": null,
+      "urls": [
+        "https://www.tomshardware.com/tech-industry/semiconductors/chipmakers-still-suffering-from-rare-earth-shortages-says-report-us-china-trade-truce-apparently-still-hasnt-eased-pressures-despite-agreement-taking-place-in-october-last-year"
+      ],
+      "sources": [
+        "Tom's Hardware"
+      ],
+      "titles": [
+        "Rare earth shortages persist for chipmakers despite US-China trade truce"
+      ],
+      "published": "2026-11",
+      "age_hours": null,
+      "summary": "Yttrium especially constrained; shipments to the US rarely arrive per Chinese customs data; US-China critical minerals agreement set to expire Nov 10, status unclear; US weighing a strategic critical-minerals reserve.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c027",
+      "headline": "Alphabet's shift from ad-led company to full-stack AI platform business",
+      "section_hint": null,
+      "urls": [
+        "https://www.gate.com/blog/google-full-stack-ai"
+      ],
+      "sources": [
+        "Gate / analyst commentary"
+      ],
+      "titles": [
+        "Alphabet's shift from ad-led company to full-stack AI platform business"
+      ],
+      "published": "2026",
+      "age_hours": null,
+      "summary": "In-house TPUs, cloud, model and enterprise services positioned to extend growth beyond chatbot products while advertising still funds the transition.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c028",
+      "headline": "SIA warns Advanced Manufacturing Investment Credit expires at year-end",
+      "section_hint": null,
+      "urls": [
+        "https://semiconductors.org/latest-news/"
+      ],
+      "sources": [
+        "Semiconductor Industry Association"
+      ],
+      "titles": [
+        "SIA warns Advanced Manufacturing Investment Credit expires at year-end"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "SIA urges Congress to extend the 25% AMIC chip-investment tax credit before it lapses Dec 31, 2026, as Samsung/TSMC/Micron commit well over $400B combined to US fabs.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c029",
+      "headline": "Enterprise AI agent adoption: surveys diverge sharply on production use",
+      "section_hint": null,
+      "urls": [
+        "https://zapier.com/blog/ai-agents-survey/"
+      ],
+      "sources": [
+        "Zapier / NVIDIA survey data"
+      ],
+      "titles": [
+        "Enterprise AI agent adoption: surveys diverge sharply on production use"
+      ],
+      "published": "2026-11",
+      "age_hours": null,
+      "summary": "Zapier: 88% of enterprise leaders using/testing agents, 71% in production. Separate 120,000-respondent survey: only 8.6% have agents in production. Telecom leads industry adoption at 48% per NVIDIA data; governance and trust remain the top barrier.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c030",
+      "headline": "Layoffs.fyi: ~164,700 tech workers cut across 402 companies in 2026",
+      "section_hint": null,
+      "urls": [
+        "https://www.designnews.com/business/happy-holidays-you-ve-been-let-go"
+      ],
+      "sources": [
+        "Design News"
+      ],
+      "titles": [
+        "Layoffs.fyi: ~164,700 tech workers cut across 402 companies in 2026"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "AI cited as a direct or indirect factor in roughly two-thirds of 2026 tech layoffs; Challenger Gray puts announced US tech cuts at 178,450 through November, up 16% YoY.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c031",
+      "headline": "Subsea cable investment hits 20-year high as AI reshapes routes",
+      "section_hint": null,
+      "urls": [
+        "https://www.lightreading.com/cable-technology/2026-in-review-ai-is-redrawing-subsea-cable-map"
+      ],
+      "sources": [
+        "Light Reading"
+      ],
+      "titles": [
+        "Subsea cable investment hits 20-year high as AI reshapes routes"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "TeleGeography: new cables through 2029 valued above $16B; Google/Meta/Microsoft/Amazon fund ~75% of new builds and drive routing toward power-rich regions and direct DC-to-DC corridors.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c032",
+      "headline": "Amazon to back Vistra nuclear project in Pennsylvania",
+      "section_hint": null,
+      "urls": [
+        "https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania/"
+      ],
+      "sources": [
+        "Energy Connects"
+      ],
+      "titles": [
+        "Amazon to back Vistra nuclear project in Pennsylvania"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Amazon in talks on a purchase agreement to back an existing Vistra nuclear plant to help power AI data centers; terms not yet disclosed.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    },
+    {
+      "cluster_id": "2026-12-27-c033",
+      "headline": "Acquihire crackdown to reshape AI talent deals",
+      "section_hint": null,
+      "urls": [
+        "https://techbuzz.ai/articles/ftc-doj-target-reverse-acquihires-in-ai-talent-wars"
+      ],
+      "sources": [
+        "Tech Buzz"
+      ],
+      "titles": [
+        "Acquihire crackdown to reshape AI talent deals"
+      ],
+      "published": "2026-12",
+      "age_hours": null,
+      "summary": "Policy explicitly targets Microsoft, Google, Amazon and OpenAI talent-transfer structures used in 2024-2025 AI hiring wars.",
+      "corroboration": 1,
+      "cluster_size": 1,
+      "score": 2.5
+    }
+  ]
+}
