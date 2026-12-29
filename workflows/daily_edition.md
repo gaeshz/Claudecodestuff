@@ -252,3 +252,17 @@ existing trend, or (b) a client is more likely to raise this month.
 - **`write_db` from a scheduled cloud run** is the one link not yet proven end-to-end. If it
   fails, capture the exact error and fall back to committing `.tmp/edition_<date>.json` to
   the repo for a manual publish.
+- **Artifact access can fail totally, not just on `write_db`.** On the 2026-12-29 run,
+  every call against the bound artifact (`get_artifact`, `list_artifacts`, `db_whoami`,
+  `db_get`, `db_list`, and `db_write` even after the required
+  `page_facts: "this artifact belongs to somebody other than the user"` acknowledgment)
+  returned `not found`, starting at step 3 (continuity load) - the run never got as far
+  as a normal `write_db` attempt to fail. Treat **any** of these as the same signal:
+  capture the exact error for each call tried, skip straight to the `FALLBACK` (commit the
+  validated edition JSON + a `PUBLISH_FAILED.md` and open a PR) rather than waiting to see
+  if a later `write_db` also fails, and proceed through steps 4-10 without the ledger/
+  thread continuity (mark every thread `new` and flag in `PUBLISH_FAILED.md` that they need
+  manual reconciliation against the live site before publishing). Don't spend the run
+  re-trying the same call differently once `get_artifact` alone has already come back
+  `not found` - that already means the account this session runs as cannot see the
+  artifact at all, which no retry of `read_db`/`write_db` will fix.
