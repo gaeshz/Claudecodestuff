@@ -252,3 +252,14 @@ existing trend, or (b) a client is more likely to raise this month.
 - **`write_db` from a scheduled cloud run** is the one link not yet proven end-to-end. If it
   fails, capture the exact error and fall back to committing `.tmp/edition_<date>.json` to
   the repo for a manual publish.
+- **Verify the Artifact is reachable *before* spending the discovery/synthesis budget.**
+  On the 2026-12-30 run, `get_artifact`, `db_get`, `db_list` and `list_artifacts` (owned
+  and shared) all returned nothing for the slug in `.artifact_url` - the artifact was not
+  visible to this session's account at all, not a transient `write_db` failure. This was
+  only discovered at the continuity-read step (step 3), after which the run continued
+  through discovery/selection/validation anyway (so the day's analysis wasn't wasted) and
+  fell back to the branch+PR path at publish time. Next run: treat a `not found` on
+  `meta/latest` *and* an empty `list_artifacts` as a likely account/connector mismatch
+  (not "first edition ever") and flag it immediately rather than assuming continuity is
+  simply empty - a human needs to check which account the `claude-artifacts` connector is
+  bound to versus who owns the artifact at the `.artifact_url`.
