@@ -252,3 +252,15 @@ existing trend, or (b) a client is more likely to raise this month.
 - **`write_db` from a scheduled cloud run** is the one link not yet proven end-to-end. If it
   fails, capture the exact error and fall back to committing `.tmp/edition_<date>.json` to
   the repo for a manual publish.
+- **Root-caused on the 2026-12-31 run: a scheduled routine only gets the connectors saved on
+  the routine itself, not the ones connected to the account.** Every Artifact call
+  (`get_artifact`, `db_get`, `db_list`, and `db_write` even after acknowledging the
+  non-owner `page_facts` prompt) returned `not found`, and `list_artifacts` showed zero
+  artifacts for the account - even though the artifact at `.artifact_url` almost certainly
+  still exists. The cause: this routine's scheduled-task configuration has no Claude
+  Artifacts connector attached, so the session that runs it can't see artifacts at all,
+  regardless of what's connected on the account. **Fix:** open the routine at
+  `https://claude.ai/code/routines/<trigger_id>` and add the Claude Artifacts connector
+  under Connectors, then re-run. Until that's done, every scheduled run will build and
+  validate a correct edition and then fail identically at publish - check this *first*,
+  before re-diagnosing the Artifact tool itself.
