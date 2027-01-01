@@ -252,3 +252,19 @@ existing trend, or (b) a client is more likely to raise this month.
 - **`write_db` from a scheduled cloud run** is the one link not yet proven end-to-end. If it
   fails, capture the exact error and fall back to committing `.tmp/edition_<date>.json` to
   the repo for a manual publish.
+- **Artifact access can fail at the account level, not just the call level** - verified on
+  the 2027-01-01 run. Every `read_db`/`write_db`-equivalent call (`db_get`, `db_list`,
+  `db_write`) against the slug in `.artifact_url` returned `not found`, and `list_artifacts`
+  showed no artifacts at all for the account. A probe `db_write` then surfaced the real
+  cause: *"The call did not run. The user does not own this artifact"* - the Artifact exists
+  but belongs to a different account than the one the scheduled routine runs as, and isn't
+  shared with it. Retrying the write with the required `page_facts` acknowledgement still
+  resolved to `not found` (no access, not just no ownership). This is a **different failure
+  mode than a flaky `write_db` call**: continuity reads fail too, so the run has no thread
+  history or recent-edition context and must start cold (treat `threads` as empty, skip the
+  ledger, and proceed - do not block discovery or synthesis on it). If you hit this: don't
+  keep retrying `read_db`/`write_db` - go straight to the FALLBACK (commit the edition +
+  `PUBLISH_FAILED.md`, push, open a PR) and flag it loudly, since no amount of correct tool
+  use from the routine's account fixes an access/sharing problem - a human has to either
+  share/transfer the existing Artifact to that account or point `.artifact_url` at a new one
+  created under it.
